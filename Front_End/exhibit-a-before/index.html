@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cure They Hid - Deposition Exhibits</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-image: url('YOUR_BACKGROUND_IMAGE_URL_HERE');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        /* Dark overlay for text readability */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: -1;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .main-title {
+            font-size: 4em;
+            font-weight: bold;
+            color: #ff6b35;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            font-size: 1.8em;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+            margin-bottom: 15px;
+            font-weight: 300;
+        }
+
+        .description {
+            font-size: 1.3em;
+            color: #cccccc;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+            margin-bottom: 60px;
+            max-width: 800px;
+            line-height: 1.6;
+        }
+
+        .exhibits-container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .exhibit-button {
+            display: block;
+            width: 400px;
+            padding: 25px 40px;
+            background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+            color: white;
+            text-decoration: none;
+            border: none;
+            border-radius: 15px;
+            font-size: 1.4em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 8px 25px rgba(255,107,53,0.3);
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        .exhibit-button:hover {
+            background: linear-gradient(135deg, #ff8c42 0%, #ff6b35 100%);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(255,107,53,0.5);
+        }
+
+        .exhibit-button:active {
+            transform: translateY(-2px);
+        }
+
+        .exhibit-title {
+            font-size: 1.2em;
+            margin-bottom: 8px;
+        }
+
+        .exhibit-count {
+            font-size: 0.9em;
+            opacity: 0.9;
+            font-weight: normal;
+        }
+
+        .legal-notice {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #999;
+            font-size: 0.9em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+        }
+
+        @media (max-width: 768px) {
+            .main-title {
+                font-size: 2.5em;
+            }
+            
+            .subtitle {
+                font-size: 1.4em;
+            }
+            
+            .description {
+                font-size: 1.1em;
+                margin-bottom: 40px;
+            }
+            
+            .exhibit-button {
+                width: 300px;
+                padding: 20px 30px;
+                font-size: 1.2em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .main-title {
+                font-size: 2em;
+            }
+            
+            .exhibit-button {
+                width: 250px;
+                padding: 18px 25px;
+                font-size: 1.1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="main-title">The Cure They Hid</h1>
+        <h2 class="subtitle">"This ain't a song, it's a goddamn deposition"</h2>
+        <p class="description">
+            Documentary evidence of metabolic transformation through real food. 
+            The following exhibits demonstrate the systematic reversal of metabolic dysfunction 
+            that the medical establishment claims is impossible.
+        </p>
+        
+        <div class="exhibits-container">
+            <a href="exhibit-a.html" class="exhibit-button">
+                <div class="exhibit-title">Exhibit A: Before</div>
+                <div class="exhibit-count">The Decline - 47 Photos</div>
+            </a>
+            
+            <a href="exhibit-b.html" class="exhibit-button">
+                <div class="exhibit-title">Exhibit B: After</div>
+                <div class="exhibit-count">The Recovery - 32 Photos</div>
+            </a>
+            
+            <a href="exhibit-c.html" class="exhibit-button">
+                <div class="exhibit-title">Exhibit C: Food Evidence</div>
+                <div class="exhibit-count">Real Food Documentation - 957 Photos</div>
+            </a>
+        </div>
+        
+        <div class="legal-notice">
+            Supporting evidence to the deposition: "The Cure They Hid"
+        </div>
+    </div>
+</body>
+</html>

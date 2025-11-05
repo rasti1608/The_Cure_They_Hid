@@ -1,0 +1,419 @@
+{
+	"language": {
+	  "code": "sk",
+	  "name": "Slovenčina",
+	  "emoji": "🇸🇰",
+	  "image": "sk.png",
+	  "order": 2
+	},
+  "content": {
+    "site": {
+      "title": "Liek, ktorý ukryli",
+      "subtitle": "\"Toto nie je pieseň, to je zasraná výpoveď\"",
+      "description": "Toto nie je zábava. Toto je svedectvo. Toto sú dôkazy.",
+      "copyright": "© TheCureTheyHid.com, 2025"
+    },
+    "nav": {
+      "backToMain": "← SPÄŤ NA HLAVNÚ"
+    },
+	"toxicDefinition": {
+	      "title": "☢️ TOXICKÉ: Prečo Používam Toto Slovo",
+	      "content": [
+	        "Tieto jedlá obsahujú zlúčeniny, ktoré:",
+	        "• Opakovane zvyšujú inzulín (<strong>metabolický jed</strong>)",
+	        "• Vytvárajú návykové zmeny v chémii mozgu",
+	        "• Poháňajú chronický zápal",
+	        "• Narúšajú hormonálnu rovnováhu",
+	        "• Kŕmia rakovinové bunky",
+	        "",
+	        "Toto nie je prehnané — je to čistá <strong>biochémia</strong>.",
+	        "",
+	        "Tieto jedlá nie sú len prázdne — sú umelo skonštruované. Otočte etiketu a vyzerá to ako <strong>chemická sada</strong>: Alginát sodný, maltodextrín, mono- a diglyceridy, propionát vápenatý, TBHQ, oxid titaničitý, karagenan, umelé maslo aróma, \"prírodné arómy\" — čokoľvek to znamená. Prečo by ste to jedli? Kde v prírode to rastie?",
+	        "",
+	        "Vaše telo s týmto narába ako s toxínmi:",
+	        "• Vaša pečeň pracuje nadčas, aby to spracovala",
+	        "• Vaše bunky absorbujú stres",
+	        "• Váš metabolizmus sa postupne rozpadá",
+	        "",
+	        "<strong>Tieto ultra-spracované potraviny sú HLAVNOU príčinou moderných epidémií chronických chorôb</strong>: <span style=\"color: #e74c3c;\">cukrovka typu 2, ADHD, Alzheimerova choroba, kardiovaskulárne choroby, rakoviny</span> atď., ktoré explodovali za posledných 50 rokov — a teraz postihujú čím ďalej mladšie a mladšie generácie — a teraz? <strong>TERAZ IDÚ PO NAŠICH DEŤOCH!</STRONG> Tieto choroby existovali aj predtým, ale nikdy na takých katastrofálnych úrovniach.",
+	        "",
+	        "Preto ich nazývam <span style=\"color: #e74c3c;\"><strong>TOXICKÉ</strong></span>. Pretože to je presne to, čo sú — a presne to, čo robia."
+	      ]
+	    },
+    "home": {
+      "videoSection": {
+        "title": "Podporná Dokumentácia",
+        "description": "Kompletná výpoveď vysvetľujúca, ako bola táto transformácia dosiahnutá a prečo je to dôležité.",
+        "buttonText": "📋 ČÍTAŤ MEMORANDUM"
+      },
+      "exhibits": {
+        "title": "Dokumentárne Dôkazy",
+        "exhibitA": {
+          "title": "DÔKAZ A: PRED",
+          "subtitle": "ÚPADOK<br>~45 FOTOGRAFIÍ"
+        },
+        "exhibitB": {
+          "title": "DÔKAZ B: PO", 
+          "subtitle": "ZOTAVENIE<br>~32 FOTOGRAFIÍ"
+        },
+        "exhibitC": {
+          "title": "DÔKAZ C: DÔKAZY O JEDLE",
+          "subtitle": "SKRYTÝ LIEK<br>~958 FOTOGRAFIÍ"
+        },
+		"exhibitD": {
+		          "title": "DÔKAZ D: NIKDY NEJESŤ",
+		          "subtitle": "KLAMSTVO, KTORÉ VÁM NAKŔMILI<br>~323 FOTOGRAFIÍ - ☢️  <span class=\"toxic-link\"> TOXIC</span> JEDLÁ"
+		        },
+        "note": "Tieto dôkazy podporujú výpoveď a vizuálne dokumentujú transformáciu dosiahnutú nasledovaním princípov uvedených v memorande."
+      },
+      "transcript": {
+        "title": "ČÍTAŤ ÚPLNÝ PREPIS VÝPOVEDE",
+        "description": "Nefiltrované. Necenzurované. Kompletné texty \"Liek, ktorý ukryli - Zobuďte Sa Do Riti!\"",
+        "buttonText": "📄 ZOBRAZIŤ PREPIS"
+      },
+"feedback": {
+  "title": "FEEDBACK",
+  "text": "Myslíš, že je to super? Myslíš, že je to blbosť? Tak či onak - chcem to počuť.<br>📧 <a href=\"mailto:IronRUST@TheCureTheyHid.com\" style=\"color: #e67e22; text-decoration: none;\"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>𝕏 <a href=\"https://x.com/IronRUST_X\" target=\"_blank\" style=\"color: #e67e22; text-decoration: none;\"><strong>@IronRUST_X</strong></a>"
+}
+    },
+    "memorandum": {
+      "title": "LIEK, KTORÝ UKRYLI",
+      "subtitle": "Živá Výpoveď",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Zrieknutie sa zodpovednosti:</span> Len aby bolo jasné, nemám žiadne spojenie so žiadnym z autorov alebo vydavateľov, ktorí sú spomenutí. Nedostávam za to zaplatené, nie som podporovaný ani nijako spojený. Toto sú jednoducho knihy, ktoré mi zapôsobili. Dávali zmysel. Pomohli mi preprogramovať to, ako vidím jedlo, zdravie a pravdu. Nepropagujem ich, len sa delím o to, čo fungovalo, pretože to zmenilo všetko pre mňa.",
+      "sections": {
+        "whatThis": {
+          "title": "Čo Je Tento Dokument",
+          "content": [
+            "Toto nie je typický príbeh \"zákulisia\". Toto je kontext pre každého, kto videl video a myslel si: <span class=\"strong-text\">\"Kto je tento chlap a odkiaľ sa to vzalo?\"</span>",
+            "To, čo ste počuli, nebola len pieseň o zdraví a výžive. <span class=\"strong-text\">Bola to výpoveď zo žitej zkúsenosti</span>, pravda získaná cez žitú transformáciu a nie len výskum, ale stelesňovanie. Každý riadok pochádzal zo žitej znalosti, nie z Googlu. Každé tvrdenie bolo testované v mojom vlastnom tele, nie v laboratóriu.",
+            "Ak ste tu, pravdepodobne chcete vedieť skutočný príbeh. Tu je."
+          ]
+        },
+        "truthBehind": {
+          "title": "🔍 Pravda Za Piesňou",
+          "content": [
+            "<span class=\"strong-text\">Táto pieseň nebola naplánovaná.</span>",
+            "Keď som začal svoju transformáciu pred približne 2 rokmi, hudba ani nebola na mojom radare. Nevedel som, že dokážem vytvoriť niečo takéto. Pieseň prišla neskôr, oveľa neskôr, keď som konečne mal niečo skutočné na povedanie a objavil som, že mám spôsob, ako to povedať.",
+            "<span class=\"strong-text\">Každé meno, ktoré spomeniem v piesni? Žil som s ich hlasmi roky.</span>",
+            "Nevyskúmal som týchto doktorov, aby som ich mohol spomenúť. Čítal som ich knihy, absorboval ich podcasty a nechal som ich múdrosť preformovať to, ako zmýšľam o jedle, zdraví a pravde. A mohlo by sa uviesť oveľa viac, ale toto sú základné kamene mojej transformácie."
+          ],
+          "booksIntro": "Kľúčové knihy, ktoré formovali moju transformáciu (všetky prečítané dlho predtým, ako ma napadla myšlienka na pieseň):",
+          "books": [
+            "<span class=\"strong-text\">Metabolical</span> - Dr. Robert Lustig",
+            "<span class=\"strong-text\">Young Forever</span> - Dr. Mark Hyman",
+            "<span class=\"strong-text\">Why We Get Sick</span> - Dr. Ben Bikman",
+            "<span class=\"strong-text\">Good Energy</span> - Casey Means"
+          ],
+          "note": "Budem úprimný, nečítal som Cancer as a Metabolic Disease od Dr. Thomasa Seyfriedu, hoci som absorboval hodiny jeho rozhovorov a rozumiem jeho prístupu.",
+          "conclusion": [
+            "<span class=\"strong-text\">Počúval som možno niekoľko stoviek hodín všetkých týchto veľkých bojovníkov.</span>",
+            "Takže keď som sa konečne posadil písať, slová nepochádzali z výskumu. Pochádzali <span class=\"strong-text\">z môjho vnútra. Z ponorenia sa. Zo žitej pravdy.</span>"
+          ]
+        },
+        "howItBegan": {
+          "title": "🔥 Tu je, ako to všetko začalo, moment, ktorý zmenil všetko:",
+          "content": [
+            "Všetko začalo jedným momentom. Podcastom, ktorý ma zastavil natvrdo.",
+            "Dr. Mark Hyman bol hosťom v <em>Tucker Carlson Tonight</em> (Sezóna 3, Epizóda 29), ktorý sa vysielal na Fox Nation niekedy v marci 2023.",
+            "Pozrel Tuckerovi do očí a povedal niečo ako:",
+            "<em>\"Viete, čo je hlavný spúšťač rakoviny?\"</em><br><em>\"Cukor.\"</em>",
+            "A to bolo všetko.<br>Ten jediný moment rozlomil všetko.<br>Nikdy na to nezabudnem.",
+            "Pokračoval vo vysvetľovaní, že <span class=\"strong-text\">rafinované sacharidy, škroby, múka, spracované obilniny sa nelíšia od cukru.</span> V skutočnosti, často horšie. <span class=\"strong-text\">Pre vaše telo sú to všetko cukry.</span>",
+            "Vtedy mi to došlo.<br>Myslel som si, že vyhýbanie sa chlebu je o tom, aby som vyzeral dobre.<br>Zrazu som si uvedomil, toto nie je o márnosti.<br>Toto je o prežití.<br>Toto je o chronických chorobách explodujúcich všade.<br>Toto je o rakovine.",
+            "Ten jeden rozhovor ma priviedol k Young Forever, kde Hyman opakuje stále dokola:",
+            "\"Škrob je cukor. Škrob je cukor. Múka je cukor.\"",
+            "Dokonca sa v knihe zastaví, aby sa ospravedlnil za to, ako často to hovorí, ale potom vysvetlí, že je to príliš dôležité na to, aby to nepovedal.<br>A má pravdu.<br>Tie kapitoly som prehrával znova a znova. Bolo to, akoby mi niekto konečne rozlomil lebku a nalial do nej pravdu.",
+            "Ale bola tam ešte jedna veta, ktorá zasiahla rovnako tvrdo: \"Jedlo nie je ako liek. Jedlo JE liek.\"",
+            "Vtedy mi všetko kliklo. Toto nie je o diétach. Toto je o liečení. Toto je o používaní jedla ako lieku, akým malo vždy byť.",
+            "Ale to bol len začiatok.",
+            "Stal som sa posadnutým. Začal som kopať hlbšie do sveta, o ktorom som ani nevedel, že existuje.",
+            "To ma priviedlo k Dr. Lustigovi a jeho knihe Metabolical, ktorá odhalila dve masívne pravdy:",
+            "Jedlo neovplyvňuje len váhu, ale riadi takmer každú chronickú chorobu.",
+            "Klamali nás. Systematicky. Potravinársky priemysel, korporácie, dokonca časti zdravotníckeho systému.",
+            "Nie sú to len zlé voľby. Je to navrhnutý zmätok. Návykový dizajn. Zisk nad pravdou.",
+            "Potom prišiel Ben Bikman, prvá osoba, ktorá ma skutočne naučila, čo je inzulín.<br>Čo robí.<br>Prečo je to dôležité.<br>A ako kontrola inzulínu je kľúčom ku všetkému.<br>Nieto nikoho na celom svete lepšieho v tejto téme a keď tomu raz rozumiete, nič už nevyzerá rovnako.",
+            "Thomas Seyfried mi ukázal, čo rakovina skutočne je - nie záhada, ako nám hovorili, ale metabolický rozklad.<br>A Good Energy od Casey Means pridala ďalší pohľad na porozumenie metabolického zdravia.",
+            "Každá kniha.<br>Každý doktor.<br>Každá pravda.<br>Nebolo to len učenie, bolo to deprogramovanie.",
+            "Počúval som mnoho ďalších brilantných hlasov v tejto oblasti, ale toto sú základní myslitelia, ktorí otočili môj celý svet.",
+            "Lustig. Hyman. Bikman.<br>Nevyjednávateľné.",
+            "Seyfried tam tiež patrí, jednoducho preto, že rakovina nie je len smola. Je metabolická.",
+            "Sú aj iní a mohol by som vymenovať viac. Ale toto sú tí, ktorí postavili základ, na ktorom teraz stojím."
+          ]
+        },
+        "transformation": {
+          "title": "💪 Transformácia",
+          "content": [
+            "<span class=\"strong-text\">V auguste končím 51. Táto transformácia sa nestala v mojich 20 alebo 30, ale skôr sa stala v mojich neskorých 40.</span>",
+            "<span class=\"strong-text\">Fotografie hovoria sami za seba:</span>"
+          ],
+          "bulletPoints": [
+            "<span class=\"strong-text\">Pred:</span> Počas môjho života",
+            "<span class=\"strong-text\">Po:</span> 49+"
+          ],
+          "content2": [
+            "<span class=\"strong-text\">Toto sú skutočné fotografie. Neupravené. Žiadne filtre, žiadny Photoshop. To som ja.</span>",
+            "<span class=\"strong-text\">Transformácia trvala menej ako rok.</span>"
+          ],
+          "noBulletPoints": [
+            "Žiadne steroidy",
+            "Žiadne prášky", 
+            "Žiadne doplnky",
+            "Žiadne platené programy",
+            "Žiadne \"biohacky\""
+          ],
+          "content3": [
+            "<span class=\"strong-text\">Len skutočné jedlo, varené doma a princípy, ktoré títo dokori učia už roky.</span>",
+            "<span class=\"strong-text\">Toto je prvýkrát v živote, čo mám viditeľné brucho.</span>",
+            "Nie prvýkrát od univerzity, nie najlepšie ako som kedy vyzeral, ale <span class=\"strong-text\">prvýkrát. Vôbec.</span>",
+            "A mám 50+.",
+            "Ale nešlo o honbu za sixpackom. To bol len vedľajší efekt. To, čo sa zmenilo, bola moja energia, môj um, môj vzťah k jedlu, moje chápanie pravdy.",
+            "<span class=\"strong-text\">Toto nebola kozmetická zmena. Bolo to metabolické znovuzrodenie.</span>"
+          ]
+        },
+        "foodLies": {
+          "title": "🍎 Klamstvá O Jedle A Skutočná Náprava",
+          "content": [
+            "<span class=\"strong-text\">Tu je, čo som sa naučil: Musíte ísť na 100%.</span>",
+            "To je to, čo vám nikto nepovie. Ľudia hovoria, že idem do extrémov, a možno pre nich áno. Ale úprimne, tento \"extrém\" je spôsob, akým by všetci mali jesť.",
+            "Väčšina ľudí už žije v extrémoch, len v zlom smere. Nazývajú moje návyky intenzívnymi, zatiaľ čo jedia semienka olejov, cukor, obilniny a tabletky, akoby to bolo normálne.",
+            "<span class=\"strong-text\">Roky som bol ako oni.</span> Aj keď som sa pokúšal schudnúť alebo byť zdravší, a aj som, viackrát, ale bolo to neustále trápenie. Vždy hladný, vždy bojujúci s jedlom. Pretože som si vždy nechal otvorené zadné dvere. Pretože som nerozumel princípom:"
+          ],
+          "principlesList": [
+            "\"No... trochu chleba je v poriadku\"",
+            "\"Len jeden kúsok tu a tam\"",
+            "\"Som väčšinou čistý, len nie úplne\""
+          ],
+          "content2": [
+            "Ale to <em>\"len trochu\"</em> ma držalo v pasci. Pretože pokiaľ stále nechávate cukor a škrob zvyšovať váš inzulín, stále ste v cykle závislosti - nárast, pád, hlad. Znova a znova."
+          ],
+          "quote": "Pripomína mi to rozhovor s alkoholikom, ktorý hovorí: \"Ó, prestal som, len si dám pár panákov denne.\"",
+          "content3": [
+            "Tam som bol zaseknutý roky. Ale keď som sa úplne zbavil toho smetia, vtedy som sa konečne oslobodil.",
+            "<span class=\"strong-text\">Nielen štíhly. Jasný.</span>",
+            "A s tou jasnosťou prišlo niečo, čo som nikdy nečakal: <span class=\"strong-text\">skutočná sýtosť.</span> Nie tá, ktorá prichádza z prejedania sa, ale tá, kde ste jednoducho... dobrí. Spokojní. Vyvážení. <span class=\"strong-text\">Nie hladní po celý čas.</span>",
+            "Predtým som vždy bojoval s jedlom. Vždy som myslel na ďalší kúsok. Teraz? Netrpím. Nehladnem. Žijem a stále nepriberam.",
+            "<span class=\"strong-text\">Vaše telo stále chce rásť.</span> Len ho musíte prestať otravovať a začať ho kŕmiť na to, na čo je skutočne stvorené.",
+            "Hovoria vám, že keď máte 40 alebo 50, ide to len z kopca. \"Už nemôžete naberať svalovinu.\" \"Je príliš neskoro.\" \"Len sa sústreďte na udržanie.\"",
+            "<span class=\"strong-text\">TO JE HOVADINA!</span>",
+            "Nabudoval som viac svaloviny na chrbte, rukách a hrudi za posledných 18-24 mesiacov ako za posledných 20 rokov."
+          ]
+        },
+        "rage": {
+          "title": "🔥 Zúrivosť, Ktorá To Spustila",
+          "content": [
+            "<span class=\"strong-text\">To, čo ma donútilo konečne napísať túto pieseň, nebola teória. Bola to bolesť.</span>",
+            "<span class=\"strong-text\">Sledovanie mojich rodičov, ako chradnú.</span>",
+            "Obaja v 70-tich. Môj otec má nadváhu, cukrovku 2. typu, je preživší rakoviny hrubého čreva. Moja mama smerovala tou istou cestou.",
+            "<span class=\"strong-text\">Desať tabliet, trikrát denne. Každý.</span>",
+            "Veria, že to je len starnutie, stále si myslia, že som extrémny, ale ja som ten, ktorý chodí, ktorý sa hýbe, ktorý žije.",
+            "<span class=\"strong-text\">Moja mama nedávno schudla okolo 40 libier, a nie preto, že by som ju trénoval, ale preto, že začala dávať pozor. Obaja to robili. Pomaly začali počúvať, čo hovorím, vidieť, ako žijem, a robiť svoje vlastné malé zmeny. Donútil som ich oboch chodiť namiesto jazdy jeden blok. Ale čo je dôležitejšie, začali sledovať, čo si dávajú do úst.</span> Nie dokonale. Nie úplne. Ale je to začiatok. A to je všetko. Len si uvedomiť, že <span class=\"strong-text\">jedlo je základom - že to, čo jete, je dôležitejšie ako čokoľvek iné - je už obrovská výhra.</span> Či to budú dodržiavať úplne alebo nie, aspoň to teraz vidia.",
+            "<span class=\"strong-text\">Ale pravda?</span> Je to stále ako pokus vytiahnuť niekoho z potápajúcej sa lode, ktorý už prijal utopenie.",
+            "<span class=\"strong-text\">To ma konečne zapálilo.</span> Pretože nie som nahnevaný len za seba. Som nahnevaný za každého, komu klamali.",
+            "Sú to milióny ľudí, ktorým hovoria: <em>\"Takto vyzerá starnutie.\"</em>",
+            "<span class=\"strong-text\">Nie. Nevyzerá.</span>",
+            "A preto som napísal tú pieseň. Nie preto, že som mal plán. Nie preto, že som chcel pozornosť. Pretože som bol do riti nahnevaný a nemal som kam inde dať ten oheň."
+          ]
+        },
+        "whyDeposition": {
+          "title": "⚖️ Prečo Táto Pieseň Nie Je Pieseň, Ale Je To Výpoveď",
+          "content": [
+            "<span class=\"strong-text\">Mohol som to urobiť o čomkoľvek.</span>",
+            "A najpravdepodobnejšie budem.",
+            "Je toho toľko, čo vidím v tomto svete, v tomto systéme, v sebe - čo sa musí povedať.",
+            "Ale toto si ma vybralo.",
+            "<span class=\"strong-text\">Pretože necitujem len vedu. Som jej výsledkom.</span>",
+            "Každý riadok v tejto piesni je niečo, čo som žil. Každé tvrdenie je niečo, čo som testoval. Každý doktor, ktorého spomeniem, je niekto, kto doslova zmenil môj život.",
+            "<span class=\"strong-text\">Toto nie je zábava. To je svedectvo.</span>"
+          ]
+        },
+        "whatsNext": {
+          "title": "🚀 Čo Ďalej",
+          "content": [
+            "<span class=\"strong-text\">Ak ste sa dostali až sem, už kladiete správne otázky.</span>",
+            "Možno ste celé desaťročia bojovali s tými istými klamstvami, ktorým som veril. Možno ste unavení z boja s vlastným telom. Možno sledujete niekoho, koho milujete, ako chradne na tabletách, a pýtate sa, či existuje iná cesta.",
+            "<span class=\"strong-text\">Existuje.</span>",
+            "<span class=\"strong-text\">Začnite s doktormi a knihami, ktorých spomeniem a ukážem vo videu.</span> Nie preto, že vám to hovorím, ale preto, že mi zachránili život. Ich slová sa stali mojou mapou von z klietky.",
+            "<span class=\"strong-text\">A tu je to, čo robí toto odlišné od každého iného príbehu transformácie, ktorý ste videli:</span>",
+            "<span class=\"strong-text\">Nepredávam vám nič. Žiadne programy, žiadne doplnky, žiadny koučing, žiadne jedálne plány. Len pravdu a knihy, ktoré zmenili môj život.</span>",
+            "<span class=\"strong-text\">Každá iná stránka ako táto končí s \"Zaregistrujte sa na môj program za 297 dolárov\" alebo \"Kúpte si môj balík doplnkov.\" Hovorím vám, aby ste šli čítať knihy od doktorov, ktorí to hovoria už roky.</span>",
+            "<span class=\"strong-text\">To je všetko. To je celý obchodný model. Kúpte si nejaké knihy. Začnite sa učiť. Začnite žiť.</span>",
+            "<span class=\"strong-text\">Žiadne kraviny. Žiadne triky. Žiadny zisk z vašej bolesti.</span>",
+            "<span class=\"strong-text\">Je to skutočné a autentické.</span>",
+            "<span class=\"strong-text\">Čítajte knihy. Počúvajte podcasty. Spochybňujte všetko, čo vám povedali o jedle, zdraví a starnutí.</span>",
+            "A pamätajte: <span class=\"strong-text\">vaše telo sa stále chce liečiť.</span> Len ho musíte prestať otravovať a začať ho kŕmiť pravdou.",
+            "<span class=\"strong-text\">Navštívte znovu dôkazy. Všetko je tam.</span>",
+            "<span class=\"strong-text\">Fotografie. Transformácia. Výsledky.</span>",
+            "<span class=\"strong-text\">Toto nie je teória. Toto sú dôkazy.</span>"
+          ]
+        },
+        "closing": {
+          "title": "💖 Záverečná Správa",
+          "content": [
+            "<span class=\"strong-text\">Aj keby sa toto nikdy nestalo virálnym, nikdy nedosiahlo milióny, ak to má jeden skutočný dopad, stačí to.</span>",
+            "Ak jedna osoba uvidí toto video a pomyslí si: <em>\"Počkaj... tento chlap má 50+ a urobil toto?\"</em> a potom pôjde hlbšie a objaví Lustiga, Hymana, Bikmana, alebo dokonca začne čítať knihy, ktoré napísali...",
+            "Potom to urobilo rozdiel. Potom som nerobil len hluk. <span class=\"strong-text\">Urobil som zmenu.</span>",
+            "A preto bolo pre mňa tak ľahké vytvoriť túto pieseň takým spôsobom, pretože nebola nútená. Prišla z niečoho skutočného.",
+            "<span class=\"strong-text\">A ak vás to tvrdo zasiahne, ak to rezonuje viac, ako ste čakali, najmä pre tých, ktorí už túto pravdu poznajú... preto. Pretože to neprišlo zo scenára. Prišlo to zo mňa. Z môjho srdca. Zo žitého ohňa.</span>",
+            "<span class=\"strong-text\">Toto nie je len skladba. To je ZASRANÁ VÝPOVEĎ transformácie!</span>",
+            "<span class=\"strong-text\">Pravda na vás čaká. Jediná otázka je: ste pripravení ísť na 100%?</span>"
+          ],
+          "signature": [
+            "<em>IronRUST</em>",
+            "<em>Živý Dôkaz, Že Nikdy Nie Je Neskoro</em>"
+          ]
+        }
+      }
+    },
+    "exhibits": {
+      "exhibitA": {
+        "title": "DÔKAZ A: FOTOGRAFIE PRED",
+        "subtitle": "45 Fotografií - Úpadok",
+        "photoLabel": "Fotografia Pred",
+        "ageLabel": "(Moje Mladšie Roky)"
+      },
+      "exhibitB": {
+        "title": "DÔKAZ B: FOTOGRAFIE PO", 
+        "subtitle": "32 Fotografií - Zotavenie",
+        "photoLabel": "Fotografia Po",
+        "ageLabel": "(Vek 49-50)"
+      },
+      "exhibitC": {
+        "title": "DÔKAZ C: SKRYTÝ LIEK",
+        "subtitle": "958 Fotografií – To, Čo Nechcú, Aby Ste Videli",
+		  "label": {
+		    "shop": "🛒 Ako nakupujem",
+		    "storeWalk": "📷 Prechádzka cez obchod",
+		    "meat": "🥩 Skutočné mäso, ktoré kupujem",
+		    "seafood": "🐟 Čisté morské plody",
+		    "cheese": "🧀 Syry, ktorým verím",
+		    "yogurt": "🥛 Najlepší jogurt, aký som našiel",
+		    "eggs": "🥚 Vajcia, ktoré vždy jem",
+		    "oils": "🛢️ Dobré oleje, ktoré používam",
+		    "butter": "🧈 Maslo namiesto margarínu",
+		    "fruit": "🍎 Prírodné ovocie",
+		    "berries": "🫐 Čerstvé bobule",
+		    "nuts": "🥜 Orechy a semienka",
+		    "avocado": "🥑 Avokádo – zdravý tuk",
+		    "steak": "🍖 Steak z trávy kŕmeného dobytka",
+		    "liver": "🩸 Hovädzia pečeň – výživová bomba",
+		    "rawMilk": "🥛 Surové alebo plnotučné mlieko",
+		    "simpleMeal": "🍽️ Jednoduché domáce jedlo",
+		    "pantry": "📦 Moje základné potraviny",
+		    "grill": "🔥 Grilovaná dokonalosť",
+		    "breakfast": "🍳 Moje skutočné raňajky",
+		    "hydration": "💧 Čo pijem každý deň",
+		    "cleanSnack": "🍗 Čisté občerstvenie (domáce)",
+		    "homemade": "🏡 Varené doma",
+		    "saturday": "🎯 Sobota – nákup potravín",
+		    "tcho": "🍫 Horka Čokoláda 85%+"
+		  },
+        "description": [
+          "Ľudia sa vždy pýtali, \"Tak čo ješ?\" Tak som začal dokumentovať všetko.",
+          "Liek nikdy nebol v tabletách alebo receptoch. Skrýval sa na očiach — na vašom tanieri.",
+          "Toto je to: takmer dva roky skutočných jedál. Žiadne filtre. Žiadne hádanie. Len dôkazy."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Zrieknutie sa zodpovednosti:</span> Nie som spojený so žiadnou zo značiek zobrazených na týchto fotografiách. Nedostávam od nich žiadnu kompenzáciu. Toto sú len produkty, ktoré som náhodou používal, na základe svojich vlastných rozhodnutí v tom čase. Žiadne sponzorstvá. Žiadne propagácie. Len skutočné jedlo a úplná transparentnosť.",
+        "photoLabel": "Fotografia Jedla"
+      },
+		"exhibitD": {
+		        "title": "DÔKAZ D: TOXICKÉ JEDLÁ",
+		        "subtitle": "323 Fotografií – Klamstvo, Ktorým Vás Kŕmili",
+				  "label": {
+				    "sugarDrinks": "🥤 Sladené nápoje",
+				    "cereal": "🌾 Ranné cereálie (toxické)",
+				    "processedMeat": "🥓 Spracované mäsové výrobky",
+				    "candy": "🍬 Cukríky a sladkosti",
+				    "bakery": "🧁 Cukrárske svinstvo",
+				    "chips": "🍟 Čipsy a snacky",
+				    "seedOils": "🛢️ Oleje zo semien",
+				    "frozen": "🥶 Mrazené spracované jedlá",
+				    "fastFood": "🍔 Fast foodový odpad",
+				    "veganFake": "🌱 Falošné vegánske mäso",
+				    "fakeMeat": "🧪 Laboratórne alebo falošné mäso",
+				    "colorants": "🎨 Umelé farbivá",
+				    "additives": "⚠️ Konzervanty a prísady",
+				    "bread": "🥖 Biely chlieb",
+				    "iceCream": "🍨 Zmrzlina s kukuričným sirupom",
+				    "desserts": "🍰 Ultra-sladké dezerty",
+				    "pizza": "🍕 Kupovaná pizza",
+				    "instant": "⏱️ Instantné jedlá",
+				    "sauces": "🥫 Omáčky plné cukru",
+				    "energyBars": "🧃 Proteínové/energetické tyčinky",
+				    "sportsDrink": "🥵 Športové nápoje",
+				    "baby": "🍼 Detská výživa plná cukru",
+				    "marketing": "🧠 Zavádzajúce etikety",
+				    "cafe": "☕ Sladené nápoje z kaviarne",
+				    "lowFat": "📉 Nízko-tučné klamstvá",
+				    "fakeYogurt": "🍓 Jogurt plný cukru",
+				    "gmo": "🌽 GMO kukuričné snacky",
+				    "diet": "🧪 Diétne produkty (falošná veda)",
+				    "supplements": "💊 Hypovaný doplnok stravy",
+				    "microwave": "📡 Mikrovlnný odpad",
+				    "barbecueSauce": "🔥 BBQ omáčka plná cukru"
+				  },				
+				"description": [
+				  "\"100%\", ktoré som spomenul v memorande, potrebuje objasnenie — a preto som vytvoril túto sekciu. Nejde o hladovanie a trápenie. Ide o pochopenie toho, čo NEJESŤ. Veľa ľudí sa sústreďuje na pokus pridať \"správne\" jedlá, zatiaľ čo si stále nechávajú niektoré z toxických — a to nikdy nefunguje.<br><br>",
+				  "Nejde o kopírovanie presne toho, čo jem. Ide o jednu vec: odstránenie metabolického jedu, ktorý vás drží v pasci. Pokiaľ stále jete rafinované sacharidy, cukor a ultra-spracované svinstvo, ste na háčiku. Stále kŕmite závislosť. Stále ste uväznení v inzulínovom cykle.",
+				  "A nemyslite si, že jedenie hrstky čučoriedok alebo nahodenie nejakých \"antioxidantov\" na vrch to vyruší. Môžete jesť všetky bobule a chia semienka, koľko chcete — ak neodstránite toxické veci, nezáleží na tom. Nič sa nezmení.",
+				  "100% znamená, že túto vec úplne vylúčite — takže sa vaše telo môže konečne resetovať, zotaviť a oslobodiť.<br><br>Až keď je jed preč, môže vás skutočné jedlo začať liečiť.",
+				  "Poznámka: Všetky tieto fotografie som urobil na jednej ceste do miestneho obchodu s potravinami. Myslel som, že to bude trvať 15-20 minút. Zmenilo sa to na viac ako hodinu. Zabudol som, že tieto uličky vôbec existujú — pretože už do nich nechodím. Moja obvyklá cesta je v tvare U: zelenina, mäso, mliečne výrobky, hotovo. Ale prechádzka cez stred obchodu ukázala jasne — aspoň 80%, možno 90%, je ultra-spracované, návykové svinstvo. Keď som začal, nemohol som prestať. Bolo to všade. Keby som fotografoval len to, čo skutočne kupujem, trvalo by to päť minút."
+				],
+		        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">ZRIEKNUTIE SA ZODPOVEDNOSTI:</span> Táto sekcia je založená na mojej osobnej skúsenosti, výskume a zdravotnej ceste. Jedlá zobrazené tu sú produkty, ktoré sa osobne rozhodujem vyhýbať — úplne — na základe toho, čo som sa naučil a ako ma ovplyvnili. Toto nie je lekárska rada. Nie som lekár. Nehovorím vám, čo musíte robiť. Ukazujem vám, čo som odstránil zo svojho života — pretože to všetko pre mňa zmenilo. Označenia \"toxické\" a \"nikdy\" odzrkadľujú môj osobný postoj k týmto položkám. Nejde o útok na konkrétne značky. Ide o odhalenie vzorov — ultra-spracované, rafinované, návykové jedlá, ktoré ma držali chorého a uväzneného. To, čo sa rozhodnete s týmito informáciami robiť, je úplne na vás.",
+		        "photoLabel": "Toxické Jedlo",
+		        "warningLabel": "☢️  TOXICKÉ 🚫 NIKDY"
+		      }
+    },
+    "transcript": {
+      "title": "LIEK, KTORÝ UKRYLI",
+      "subtitle": "Úplný Prepis Výpovede", 
+      "description": "Nefiltrované. Necenzurované. Kompletné texty \"Liek, ktorý ukryli - Zobuďte Sa Do Riti!\"",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Zrieknutie sa zodpovednosti:</span> Akákoľvek spoločnosť alebo produkt spomenutý v týchto textoch sa používa výlučne ako príklad širších priemyselných vzorov. Nič tu nie je myslené na vyzdvihnutie jednej značky alebo entity. Toto je protest proti systémovému klamstvu — nie osobný útok.",
+      "sections": {
+        "doctorsCut": "Doktorský Strih - Úvodná Výpoveď",
+        "primaryEvidence": "Primárne Dôkazy - Klamstvo", 
+        "declaration": "Vyhlásenie Odporu",
+        "cancerTestimony": "Svedectvo O Rakovine - Metabolická Pravda",
+        "politicalChallenge": "Politická Výzva - MAHA Zodpovednosť",
+        "finalDeclaration": "Finálne Vyhlásenie Vojny",
+        "closingStatement": "Záverečná Výpoveď",
+        "extendedEvidence": "Rozšírené Dôkazy - Klamstvo O Obilninách",
+        "systemicCorruption": "Systémová Korupcia - Obchodný Model",
+        "callToAwakening": "Výzva Na Prebúdzanie",
+        "finalEvidence": "Finálne Dôkazy - Obhajoba Skutočného Jedla"
+      },
+      "lyrics": {
+        "doctorsCut": "Áno,\n\nTOTO NIE JE PIESEŇ, TO JE ZASRANÁ VÝPOVEĎ!\nPre každý život zničený falošným jedlom, falošnou vedou a podkúpenými lekármi.\nToto je pre tých, ktorých sa snažili udržať chorých...\nZasrane sme sa prebudili a ideme rýchlo.",
+        "primaryEvidence": "Kŕmili nás klamstvami od kolísky po pohotovosť,\nCukrové bomby vo vašich cereáliách, sladká smrť v pohári.\n\"Kalória je kalória\" áno, povedzte to vede,\nZatiaľ čo stavali miliardobé tróny na metabolickom násilí.\n\nLustig to zlomil prvý \"To svinstvo je priamo jed.\"\nFruktóza zasahuje pečeň ako bourbon kvapkajúci, bez varovania.\n\"Len to odbehnite,\" povedali, tak ste to pili, verili ste tomu.\nTeraz ste diabetickí, depresívni a porazení.\n\nHyman zdvihol vlajku \"jedlo nás zabíja nenápadne,\"\nZatiaľ čo Kellogg's zbohatol robiac jed vyzerajúci zdravo.\nBikman hodil pravdu, inzulín je duch v miestnosti,\nAle váš doktor je zaseknutý v '92, škrabkajúc zmar.",
+        "declaration": "Nebojím sa kričať, že je to zločin\nBerú výplaty zatiaľ čo otravujú vašu myseľ!\nToto nie je smola, to je navrhnutá choroba!\nTeraz sme zasrane vzhore, počujte nás kričať!\n\nNebojím sa vziať boj\nNa systém kŕmiaci rakovinu každú zasranú noc!\nNie sme váš dobytok, nie sme vaše ovce.\nMáme dosť vašich klamstiev, teraz behávame po uliciach.",
+        "cancerTestimony": "Seyfried hodil bombu, rakovina nie je osud.\nJe to metabolický kolaps, ktorý ste pomohli zorganizovať.\nVybombardovali ste naše bunky cukrom, zabili ste mitochondrie načisto,\nPotom ste obvinili naše gény nie, do riti s tou rutinou.\n\nGlukóza. Glutamín. To je rakovinový vysokooktánový.\nVyhladovať beštiu. Prerušiť šnúru. Hodiť plameň.\nPredávate chemo ako Skittles a nazývate to starostlivosť,\nZatiaľ čo skutočné liečby hniú, pochované, obnažené.\n\nPôst zabíja nádory fakty, je to dokázané.\nPovedzte to vo vedení, sledujte Big Pharma ako sa rozzúri.\nRadšej by ste trpeli ako pôstiť jeden deň,\nPretože vyliečení ľudia im neplatia.",
+        "politicalChallenge": "Teraz RFK má kreslo, mikrofón, volant\nTrump mu dal moc, tak aký je skutočný deal?\nSľúbili ste očistu, MAHA revolúciu\nAle kde je spravodlivosť, nie len riešenie?\n\nNazvali ste Red 40 \"jedom\" áno, tak švihnite sekerou!\nPrestaňte s tlačovkami a začnite hádzať fakty.\nBobby, nestaňte sa duchom v obleku a kravate\nHlasovali sme za vojnu, nie viac kompromisných klamstiev.",
+        "finalDeclaration": "Nebojíme sa zapáliť zápalku!\nOdhaliť podvod, spáliť šaržu!\nLustig, Bikman, Hyman, Means\nPravdiví bojovníci sa nekľačia pred kráľovnami ani kráľmi!\n\nNebojíme sa zlomiť reťaz\nMetabolickí bojovníci zrodení z bolesti!\nRakovina. Cukrovka. ADHD.\nKažde zasrané klamstvo, čo predali, SA OSLOBODZUJEME!",
+        "closingStatement": "Nikdy nechceli, aby ste boli zdraví, chceli, aby ste boli slabí.\nChorí, závislí, otupení a príliš unavení na hovorenie.\nAle teraz to vidíme. Každý zasraný ťah.\nA nevracame sa späť, prelomujeme sa.\n\nIDEME DO TOHO!",
+        "extendedEvidence": "Nazvali to \"celozrnné,\" ale je to zasraný trik,\nOdstrániť vlákninu, zvýšiť krv, sledovať ako váš systém ochorí.\nMúka nie je jedlo, je to škrob v prestrojení,\nMení sa na cukor tak rýchlo, že vám zčernejú oči.\n\nMark Hyman to rozložil \"Cukor a škrob, rovnaká cesta,\"\nVedúca priamo do inzulínového pekla a diabetického kódu.\nNie je to len koláč, je to váš sendvič, váš toast,\nMyslíte si, že je to zdravé jedlo? Nie, je to metabolický duch.\n\nLustig ukázal vedu, rafinované obilniny sa zapália,\nMitochondrie sa dusia, zápal vzlietne.\nNie je to \"kalória je kalória,\" to je zasraný podvod,\nBiela múka udiera tvrdšie ako cukor, nesúc rakovinu ďalej.\n\nCítite sa unavení? Hmlistí? Nemôžete stratiť brucho?\nTo nie je vek, to je spracované jedlo vo vašom čreve.\nMúka je len cukor nesúci zdravú tvár,\nÚnosí váš hlad, drží vás na mieste.",
+        "systemicCorruption": "Calley & Casey Means to povedali priamo bez ústupu,\n\"Dokori profitujú keď ste chorí, nie keď jete.\"\nLobovali školské obedy s fluorescenčným svinstvom,\nPotom nám chudobným povedali \"nemôžeme si dovoliť\" skutočnú desiatu.\n\nAle teraz predávajú doplnky, aký je to deal?\nBojujete proti systému alebo len robíte svoje jedlo?\nVeľké jedlo predáva semienka olejov bahno a hovorí, že je to \"vyvážené a chytré,\"\nZatiaľ čo naše deti dosahujú pubértu mladé a rodiny sa rozpadajú.\n\nJe to systémové, je to zmanipulované, je to zasraný útok,\nA vy sa stále čudujete, prečo sa nemôžete vrátiť?\nPoďme sa VRÁTIŤ!",
+        "callToAwakening": "Cítite sa zlomení? Nie ste. Boli ste zradení.\nMiliardármi hrajúcimi Boha v laboratóriu plnom čepelí.\nPotravinovými pyramídami kúpenými a politikami pokrútenými,\nBielymi plášťami so sponzormi, najali si vaše zdravie.\n\nToto nie je o diéte, to je vojna za vašu vôľu,\nKde falošné jedlo zabíja pomaly a ticho môže zabiť.\nAle láme to ticho, s pravdou v našich žilách,\nŽiadne viac škrobové pasce, žiadne viac inzulínové reťaze.",
+        "finalEvidence": "Vystrašili vašu mamu z kŕmenia vajíčkami,\nPovedali, že cholesterol zabíja, ale lámu vám nohy.\nStatin na raňajky, Ozempic na život,\nFalošné opravy zatiaľ čo brúsia nôž.\n\nAle pravda je vonku teraz žĺtky sú králi,\nPrírodný multivitamín, nabitý krídlami.\nCholín pre mozog, proteín pre oheň,\nTen žĺtok poháňa bojovníkov, nie korporátnych klamárov.\n\nDemonizovali mäso, tlačili rastliny v krabici,\nAle tie sójové oleje zabíjajú zatiaľ čo radia akcie.\nBen Bikman to povedal, nebojte sa tuku,\nBojte sa zasraného inzulínu, ktorý má v rukách palicu.\n\n100% trávo-kŕmené, to je kód,\nKde kravy sa túlajú slobodne a živiny explodujú.\nNie jed z výkrmní pumpovaný obilninami,\nAle železo, zinok, B12 v každej žile.\n\nProteín buduje svalovinu, je to život, je to oprava,\nAle hovoria vašim deťom, že červené mäso je nočná mora?\nNie!... to je vymývanie mozgu na tanieri,\nZatiaľ čo 1 z 3 detí teraz nesie chronickú váhu.\n\nPotrebujeme steak. Potrebujeme silu. Potrebujeme pravdu na vidličke,\nNie ružové sliz a semienka olej lisovaný v tme.\nČervené mäso nie je zloduch, bol to liek,\nPre silu, pre zameranie, pre čistú budúcnosť.\n\nTak smažte tie vajíčka, opekajte ten ribeye,\nVychovávajte svoje deti silné, nenechajte hovadiny letieť.\nPretože zatiaľ čo tlačia cereálie preplnené klamstvom,\nZnovuzískavame naše zdravie.\n\nTeraz zlomte cyklus a podajte tie zasrané vajíčka.\nPretože som to urobil ja a vy budete ďalší!"
+      }
+    },
+    "ui": {
+      "navigation": {
+        "first": "⏮ Prvá",
+        "previous": "◀ Predchádzajúca", 
+        "next": "Ďalšia ▶",
+        "last": "Posledná ⏭",
+        "page": "Strana",
+        "of": "z",
+        "photos": "Fotografií",
+        "subtitleNote": "To, čo nechcú, aby si videl"
+      },
+      "modal": {
+        "close": "×",
+        "prevArrow": "◀",
+        "nextArrow": "▶"
+      },
+      "buttons": {
+        "backToMain": "◀ Späť Na Hlavnú"
+      }
+    }
+  }
+}

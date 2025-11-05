@@ -1,0 +1,420 @@
+{
+	"language": {
+	  "code": "ha",
+	  "name": "Hausa",
+	  "emoji": "🇳🇬",
+	  "image": "ng.png",
+	  "order": 30
+	},
+  "content": {
+    "site": {
+      "title": "Maganin Da Suka Boye",
+      "subtitle": "\"Wannan ba waƙa ba ne, wannan shaida ce mai rai\"",
+      "description": "Wannan ba nishaɗi ba ne. Wannan shaida ce. Wannan hujja ce.",
+      "copyright": "© TheCureTheyHid.com, 2025"
+    },
+    "nav": {
+      "backToMain": "← KOMA SHAFIN FARKO"
+    },
+    "toxicDefinition": {
+      "title": "☢️  GUBA: Me Ya Sa Nake Amfani Da Wannan Kalma",
+      "content": [
+        "Waɗannan abinci suna ɗauke da mahaɗan da:",
+        "• Suna ɗaga insulin akai-akai (<strong>gubar metabolism</strong>)",
+        "• Suna ƙirƙirar canje-canjen kwakwalwa masu jaraba", 
+        "• Suna jagorantar kumburi na kullum",
+        "• Suna lalata daidaiton hormones",
+        "• Suna ciyar da kwayoyin ciwon daji",
+        "",
+        "Wannan ba karkata ba ne — wannan <strong>biochemistry</strong> ne.",
+        "",
+        "Waɗannan abinci ba kawai wofi ba ne — an ƙirƙira su. Juya alamar kuma kamar <strong>kayan kimiyya</strong> yake: Sodium alginate, maltodextrin, mono- da diglycerides, calcium propionate, TBHQ, titanium dioxide, carrageenan, dandano batir na roba, \"dandano na dabi'a\" — ko menene wannan ke nufi. Me ya sa za ku ci wannan? A ina a dabi'a wannan ya tsiro?",
+        "",
+        "Jikinku yana ɗaukar waɗannan abubuwa a matsayin guba:",
+        "• Hantarku na yin aiki sosai don sarrafa su",
+        "• Kwayoyinku suna sha damuwa", 
+        "• Metabolism ɗinku yana lalacewa a hankali",
+        "",
+        "<span class=\"strong-text\">Waɗannan abinci masu sarrafawa ne babban abin da ke haifar da annobar cututtukan zamani na kullum</span>: <span style=\"color: #e74c3c;\">Ciwon sukari iri na 2, ADHD, Alzheimer's, cututtukan zuciya da jijiyoyi, da yawan ciwon daji</span> da ya fashe a cikin shekaru 50 da suka wuce — kuma yanzu suna kai wa ƙananan zuriyoyi — kuma yanzu? <strong>YANZU SUNA KAI WA YARANMU!</strong> Waɗannan cututtuka sun kasance a da, amma ba a waɗannan matakan bala'i ba.",
+        "",
+        "Shi ya sa nake kiran su <span style=\"color: #e74c3c;\"><strong>GUBA</strong></span>. Domin wannan ainihin abin da suke — da ainihin abin da suke yi."
+      ]
+    },
+    "home": {
+      "videoSection": {
+        "title": "Takardun Goyo Baya",
+        "description": "Cikakkiyar shaida da ta bayyana yadda aka samu wannan canji da kuma dalilin da ya sa yana da muhimmanci.",
+        "buttonText": "📋 KARANTA TAKARDA"
+      },
+      "exhibits": {
+        "title": "Hujjojin Takarda",
+        "exhibitA": {
+          "title": "HUJJA A: KAFIN",
+          "subtitle": "FAƊUWA<br>~45 HOTUNA"
+        },
+        "exhibitB": {
+          "title": "HUJJA B: BAYAN", 
+          "subtitle": "FARFAƊO<br>~32 HOTUNA"
+        },
+        "exhibitC": {
+          "title": "HUJJA C: HUJJAR ABINCI",
+          "subtitle": "MAGANIN DA AKA BOYE<br>~958 HOTUNA"
+        },
+        "exhibitD": {
+          "title": "HUJJA D: KAR KU TAƁA CI",
+          "subtitle": "ƘARYAN DA SUKA CI MUKU<br>~323 HOTUNA - ☢️  <span class=\"toxic-link\">GUBA</span> ABINCI"
+        },
+        "note": "Waɗannan hujjoji suna goyan bayan shaida kuma suna ba da takardun gani na canjin da aka samu ta hanyar bin ƙa'idodin da aka ambata a cikin takarda."
+      },
+      "transcript": {
+        "title": "KARANTA CIKAKKIYAR SHAIDA",
+        "description": "Ba tace. Ba gyara. Cikakkun kalmomi na \"Maganin Da Suka Boye - Ku Farka!\"",
+        "buttonText": "📄 DUBA RUBUTUN"
+      },
+"feedback": {
+  "title": "FEEDBACK",
+  "text": "Kana tunanin yana da kyau? Kana tunanin shirme ne? Ko ta yaya - ina son ji.<br>📧 <a href=\"mailto:IronRUST@TheCureTheyHid.com\" style=\"color: #e67e22; text-decoration: none;\"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>𝕏 <a href=\"https://x.com/IronRUST_X\" target=\"_blank\" style=\"color: #e67e22; text-decoration: none;\"><strong>@IronRUST_X</strong></a>"
+}
+    },
+    "memorandum": {
+      "title": "MAGANIN DA SUKA BOYE",
+      "subtitle": "Shaida Mai Rai",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Sanarwa:</span> Don a fayyace, ba ni da alaƙa da kowane marubucin ko mawallafin da aka ambata. Ba na karɓar kuɗi, goyon baya ko haɗuwa ta kowane hanya. Waɗannan littattafai ne kawai waɗanda suka fahimta a gare ni. Sun yi aiki. Sun taimaka wajen sake tsara yadda nake kallon abinci, lafiya, da gaskiya. Ba na tallata su, ina raba abin da ya yi aiki kawai, domin ya canza komai a gare ni.",
+      "sections": {
+        "whatThis": {
+          "title": "Menene Wannan Takarda",
+          "content": [
+            "Wannan ba labarin \"bayan fage\" na yau da kullun ba ne. Wannan abin da ya faru ne ga duk wanda ya kalli bidiyon ya yi tunani: <span class=\"strong-text\">\"Wane ne wannan mutum, kuma daga ina wannan ya fito?\"</span>",
+            "Abin da kuka ji ba waƙa kawai game da lafiya da abinci ba ne. <span class=\"strong-text\">Wannan shaida ce ta gogewa mai rai</span>, gaskiyar da aka samu ta hanyar rayuwa ba kawai bincike ba, amma aiwatarwa. Kowane layi ya fito daga ilimin mai rai, ba daga Google ba. Kowane da'awa an gwada shi a cikin jikina, ba a cikin dakin gwaji ba.",
+            "Idan kuna nan, tabbas kuna son sanin ainihin labarin. Ga shi."
+          ]
+        },
+        "truthBehind": {
+          "title": "🔍 Gaskiyar Da Ke Bayan Waƙar",
+          "content": [
+            "<span class=\"strong-text\">Ba a shirya wannan waƙar ba.</span>",
+            "Lokacin da na fara canjina kimanin shekaru 2 da suka wuce, kiɗa ba ya cikin hankalina kwata-kwata. Ban san za in iya ƙirƙira irin wannan abu ba. Waƙar ta zo daga baya, da yawa daga baya, lokacin da a ƙarshe na sami abin gaske don cewa kuma na gano ina da hanyar fada shi.",
+            "<span class=\"strong-text\">Kowane suna da na ambata a waƙar? Na rayu da muryoyinsu na tsawon shekaru.</span>",
+            "Ban yi bincike game da waɗannan likitoci don ambaton sunayensu ba. Na karanta littattafansu, na sha podcastinsu, kuma na bar hikimoyinsu su sake tsara yadda nake tunanin abinci, lafiya, da gaskiya. Kuma ana iya lissafa da yawa, amma waɗannan su ne ginshiƙi na canjina."
+          ],
+          "booksIntro": "Muhimman littattafan da suka tsara canjina (duk an karanta su tun da dadewa kafin tunanin waƙa ya shiga kaina):",
+          "books": [
+            "<span class=\"strong-text\">Metabolical</span> - Dokta Robert Lustig",
+            "<span class=\"strong-text\">Young Forever</span> - Dokta Mark Hyman",
+            "<span class=\"strong-text\">Why We Get Sick</span> - Dokta Ben Bikman",
+            "<span class=\"strong-text\">Good Energy</span> - Casey Means"
+          ],
+          "note": "Gaskiya, ban karanta Cancer as a Metabolic Disease na Dokta Thomas Seyfried ba, ko da yake na ji awanni na hirarsa kuma na fahimci hanyarsa.",
+          "conclusion": [
+            "<span class=\"strong-text\">Na saurari waɗannan jarumawa masu girma na ɗaruruwan awanni watakila.</span>",
+            "Don haka lokacin da na zauna na rubuta a ƙarshe, kalmomin ba su fito daga bincike ba. Sun fito daga <span class=\"strong-text\">cikina. Daga nutse. Daga gaskiya mai rai.</span>"
+          ]
+        },
+        "howItBegan": {
+          "title": "🔥 Haka ya fara duka, lokacin da ya canza komai:",
+          "content": [
+            "Duka ya fara da lokaci ɗaya. Podcast da ya dakatar da ni.",
+            "Dokta Mark Hyman ya kasance baƙo a <em>Tucker Carlson Tonight</em> (Season 3, Episode 29), wanda aka watsa a Fox Nation a watan Maris 2023.",
+            "Ya kalli Tucker a idanu ya ce wani abu kamar:",
+            "<em>\"Ka san abin da ke haifar da ciwon daji na farko?\"</em><br><em>\"Sukari.\"</em>",
+            "Kuma shi ke nan.<br>Wannan lokaci guda ya farfasa komai.<br>Ba zan manta da shi ba.",
+            "Ya ci gaba yana bayyana cewa <span class=\"strong-text\">carbohydrate masu tacewa, sitaci, gari, hatsi mai sarrafa ba su bambanta da sukari ba.</span> A gaskiya, sau da yawa sun fi muni. <span class=\"strong-text\">Ga jikinku, duk sukari ne.</span>",
+            "A can ya buge ni.<br>A da na yi tunanin kaucewa burodi don kyakkyawan kamanni.<br>Nan take na gane, wannan ba game da son rai ba ne.<br>Wannan game da rayuwa ne.<br>Wannan game da cututtukan da suke fashewa ko'ina.<br>Wannan game da ciwon daji ne.",
+            "Wannan hira guda ta kai ni Young Forever, inda Hyman ya sake ambata akai-akai:",
+            "\"Sitaci sukari ne. Sitaci sukari ne. Gari sukari ne.\"",
+            "Har ya tsaya a littafin ya nemi gafara saboda yawaitar faɗin wannan, amma ya bayyana cewa yana da muhimmanci sosai ba za a faɗa ba.<br>Kuma ya yi gaskiya.<br>Na sake sauraron waɗannan babi akai-akai. Kamar a ƙarshe wani ya fasa kwanyata ya zuba gaskiya a ciki.",
+            "Amma akwai wani layi da ya bugi da ƙarfi: \"Abinci ba kamar magani ba ne. Abinci shi ne magani.\"",
+            "A can duka ya danna. Wannan ba game da cin abinci ba ne. Wannan game da warkarwa ne. Wannan game da amfani da abinci a matsayin maganin da ya kamata ya kasance ko da yaushe.",
+            "Amma wannan kawai farkon ne.",
+            "Na zama mai sha'awar. Na fara tono zurfi a cikin duniyar da ban san tana wanzuwa ba.",
+            "Wannan ya kai ni ga Dokta Lustig da littafinsa Metabolical, wanda ya buɗe gaskiya biyu manya:",
+            "Abinci ba ya shafar nauyi kawai, amma yana jagorantar kusan kowane cututtuka na kullum.",
+            "An yi mana ƙarya. A tsari. Ta kamfanonin abinci, ta kamfanoni, har ma ta sassa na tsarin likitanci.",
+            "Ba kawai zaɓuɓɓuka marasa kyau ba. Wannan ruɗewar injiniya ce. Ƙirar jaraba. Riba akan gaskiya.",
+            "Sai Ben Bikman ya zo, mutum na farko da ya koye mini ainihin menene insulin.<br>Abin da yake yi.<br>Me ya sa yana da muhimmanci.<br>Da kuma yadda sarrafa insulin mabuɗin komai ne.<br>Babu wanda ya fi shi kyau a duk duniya a kan wannan batu kuma in kun fahimci shi, babu abin da zai yi kama da dā.",
+            "Thomas Seyfried ya nuna mini ainihin menene ciwon daji - ba sirrin da suka gaya mana ba, amma rushewar metabolism.<br>Kuma Good Energy na Casey Means ya ƙara wani hangen nesa kan fahimtar lafiyar metabolism.",
+            "Kowane littafi.<br>Kowane likita.<br>Kowane gaskiya.<br>Wannan ba kawai koyo ba ne, wannan deprogramming ne.",
+            "Na ji sauran muryoyi masu haske da yawa a wannan fanni, amma waɗannan su ne masu tunanin tushe waɗanda suka juyar da dukkan duniyata.",
+            "Lustig. Hyman. Bikman.<br>Ba za a iya yin shawarwari ba.",
+            "Seyfried ma yana cikin wannan, kawai domin ciwon daji ba kawai rashin sa'a ba ne. Metabolism ne.",
+            "Akwai wasu, kuma zan iya ambaton ƙarin sunaye. Amma waɗannan su ne waɗanda suka gina tushen da nake tsaye a kai yanzu."
+          ]
+        },
+        "transformation": {
+          "title": "💪 Canjin",
+          "content": [
+            "<span class=\"strong-text\">Zan cika shekaru 51 a wannan Agusta. Wannan canji bai faru a shekarun 20 ko 30 na ba, amma ya faru a ƙarshen shekarun 40.</span>",
+            "<span class=\"strong-text\">Hotunan suna magana da kansu:</span>"
+          ],
+          "bulletPoints": [
+            "<span class=\"strong-text\">Kafin:</span> A duk rayuwata",
+            "<span class=\"strong-text\">Bayan:</span> 49+"
+          ],
+          "content2": [
+            "<span class=\"strong-text\">Waɗannan hotuna na gaske ne. Ba a gyara su ba. Babu tacewa, babu Photoshop. Wannan ni ne.</span>",
+            "<span class=\"strong-text\">Canjin ya ɗauki ƙasa da shekara guda.</span>"
+          ],
+          "noBulletPoints": [
+            "Babu steroids",
+            "Babu foda", 
+            "Babu kari",
+            "Babu shirye-shiryen kuɗi",
+            "Babu \"biohacks\""
+          ],
+          "content3": [
+            "<span class=\"strong-text\">Abinci na gaske kawai, dafa a gida da ƙa'idodin da waɗannan likitoci suka koyar da su shekaru.</span>",
+            "<span class=\"strong-text\">Wannan shi ne karo na farko a rayuwata da na ga abs na.</span>",
+            "Ba karo na farko ba tun jami'a, ba mafi kyawun kamanni da na samu ba, amma <span class=\"strong-text\">karo na farko. Kwata-kwata.</span>",
+            "Kuma ina cikin shekarun 50.",
+            "Amma wannan ba game da bin six-pack ba ne. Wannan kawai sakamako ne. Abin da ya canza shi ne kuzarina, hankalina, dangantakara da abinci, fahimtata na gaskiya.",
+            "<span class=\"strong-text\">Wannan ba canjin kamanni ba ne. Wannan haihuwar sake metabolism ne.</span>"
+          ]
+        },
+        "foodLies": {
+          "title": "🍎 Karya Na Abinci Da Ainihin Mafita",
+          "content": [
+            "<span class=\"strong-text\">Abin da na koyo: Dole ku je 100%.</span>",
+            "Wannan abin da babu wanda yake gaya muku. Mutane suna cewa ina zuwa matsananci, kuma watakila a gare su, ina zuwa. Amma gaskiya, wannan \"matsananci\" shi ne yadda kowa ya kamata ya ci abinci.",
+            "Yawancin mutane sun riga sun rayu cikin matsananci, kawai a hanyar da ba ta dace ba. Suna kiran halayena da tsanani yayin da suke cin mai iri, sukari, hatsi, da kwayoyi kamar al'ada ne.",
+            "<span class=\"strong-text\">Tsawon shekaru, na kasance kamar su.</span> Ko da lokacin da nake ƙoƙarin rage nauyi ko zama mai lafiya, kuma na yi, sau da yawa, amma azaba ce ta ci gaba. Kullum yunwa, kullum yaƙi da abinci. Domin kullum ina barin ƙofar baya a buɗe. Domin ban fahimci ƙa'idodin ba:"
+          ],
+          "principlesList": [
+            "\"Da kyau... ɗan burodi ba komai\"",
+            "\"Cizo ɗaya kawai nan da can\"",
+            "\"Ni mai tsabta ne galibi, kawai ba gaba ɗaya ba\""
+          ],
+          "content2": [
+            "Amma wannan <em>\"kaɗan kawai\"</em> shine abin da ya makale ni. Domin muddin har yanzu kuna barin sukari da sitaci su ɗaga insulin ɗinku, har yanzu kuna cikin sake zagayowar jaraba, hawan, faɗuwa, yunwa. Akai-akai."
+          ],
+          "quote": "Yana tunatar da ni da yin magana da mashayi da yake cewa: \"Oh na daina, yanzu ina shan 'yan harbi kawai a rana.\"",
+          "content3": [
+            "A can na makale shekaru. Amma lokacin da na bar datti gaba ɗaya, a can na 'yantu a ƙarshe.",
+            "<span class=\"strong-text\">Ba kawai siriri ba. Tsabta.</span>",
+            "Kuma tare da wannan bayani ya zo abin da ban taɓa tsammani ba: <span class=\"strong-text\">ainihin ƙoshi.</span> Ba irin da ke fitowa daga cika kanvu ba, amma irin da ku kawai... lafiya. Gamshi. Daidai. <span class=\"strong-text\">Ba kullum yunwa ba.</span>",
+            "A da, kullum ina yaƙi da abinci. Kullum ina tunanin cizo na gaba. Yanzu? Ba na wahala. Ba na jin yunwa. Ina raye kuma har yanzu ba na ƙara nauyi.",
+            "<span class=\"strong-text\">Jikinku har yanzu yana son girma.</span> Ku kawai daina guba masa ku fara ciyar da shi don abin da aka ƙirƙira shi da gaske.",
+            "Suna gaya muku lokacin da kuka kai 40 ko 50, komai yana ƙasa. \"Ba za ku iya gina tsoka ba.\" \"Ya makara.\" \"Ku mai da hankali kan kiyayewa kawai.\"",
+            "<span class=\"strong-text\">WANNAN BANZA!</span>",
+            "Na gina tsoka fiye a bayata, hannuna, da ƙirjina a cikin watanni 18-24 da suka wuce fiye da na yi a cikin shekaru 20 da suka wuce."
+          ]
+        },
+        "rage": {
+          "title": "🔥 Fushin Da Ya Kunna Wannan",
+          "content": [
+            "<span class=\"strong-text\">Abin da ya sa na rubuta wannan waƙa a ƙarshe ba ka'ida ba ne. Ciwo ne.</span>",
+            "<span class=\"strong-text\">Kallon iyayena suna bushewa.</span>",
+            "Dukkansu biyu suna cikin shekarun 70. Babana yana da nauyi mai yawa, ciwon sukari iri na 2, ya tsira daga ciwon daji na hanji. Mahaifiyata tana kan hanyar da ta yi.",
+            "<span class=\"strong-text\">Kwayoyi goma, sau uku a rana. Kowannensu.</span>",
+            "Sun yi imani cewa wannan tsufa ne kawai, har yanzu suna tunanin ni ne mai tsanani, amma ni ne wanda ke tafiya, mai motsi, mai rai.",
+            "<span class=\"strong-text\">Mahaifiyata ta rage kusan fam 40 kwanan nan, kuma ba saboda na ba ta horaswa ba, amma saboda ta fara lura. Dukkansu biyun sun yi. A hankali, sun fara sauraron abin da nake faɗa, ganin yadda nake rayuwa, kuma suna yin ƙananan canje-canje da kansu. Na lallashi su biyun su yi tafiya maimakon tuƙi na guda ɗaya. Amma mafi muhimmanci, sun fara lura da abin da suke sa a bakinsu.</span> Ba cikakke ba. Ba gaba ɗaya ba. Amma sun fara. Kuma wannan komai ne. Kawai gane cewa <span class=\"strong-text\">abinci shine tushe - abin da kuke ci ya fi komai muhimmanci - wannan riga babban nasara ne.</span> Ko sun bi dukan hanyar ko a'a, aƙalla yanzu suna gani.",
+            "<span class=\"strong-text\">Amma gaskiya?</span> Har yanzu kamar ƙoƙarin cire wani daga jirgin da ke nutsewa wanda ya karɓi nutsewa.",
+            "<span class=\"strong-text\">Wannan shine abin da ya kunna wuta a ƙarshe.</span> Domin ba ni kaɗai nake fushi ba. Ina fushi ga duk waɗanda aka yi musu ƙarya.",
+            "Miliyoyin mutane da ake gaya musu: <em>\"Haka tsufa take kama.\"</em>",
+            "<span class=\"strong-text\">A'a. Ba haka ba.</span>",
+            "Kuma shi ya sa na rubuta waƙar. Ba saboda ina da shiri ba. Ba saboda ina son hankali ba. Domin na fusata sosai kuma babu wani wurin ajiye wuta."
+          ]
+        },
+        "whyDeposition": {
+          "title": "⚖️ Me Ya Sa Wannan Waƙa Ba Waƙa Ba Ne, Amma Shaida Ce",
+          "content": [
+            "<span class=\"strong-text\">Zan iya yin wannan game da komai.</span>",
+            "Kuma mai yuwuwa, zan yi.",
+            "Akwai abubuwa da yawa da nake gani a wannan duniya, a wannan tsarin, a cikina - da suke buƙatar a faɗa.",
+            "Amma wannan ya zaɓe ni.",
+            "<span class=\"strong-text\">Domin ba kawai ina nakalto kimiyya ba. Ni ne sakamakonsa.</span>",
+            "Kowane layi a wannan waƙar abu ne da na rayu da shi. Kowane da'awa abu ne da na gwada. Kowane likita da na ambata mutum ne da ya canza rayuwata a zahiri.",
+            "<span class=\"strong-text\">Wannan ba nishaɗi ba ne. Wannan shaida ce.</span>"
+          ]
+        },
+        "whatsNext": {
+          "title": "🚀 Menene Na Gaba",
+          "content": [
+            "<span class=\"strong-text\">Idan kun isa nan, tuni kuna tambaya tambayoyi masu kyau.</span>",
+            "Watakila kun yi ta gwagwarmaya da irin ƙaryan da na yi imani da su tsawon shekarun da suka wuce. Watakila kun gaji da yaƙi da jikinku. Watakila kuna kallon wani da kuke so yana bushewa akan kwayoyi kuna tunanin ko akwai wata hanya.",
+            "<span class=\"strong-text\">Akwai.</span>",
+            "<span class=\"strong-text\">Fara da likitoci da littattafan da na ambata na nuna a bidiyo.</span> Ba saboda ina gaya muku ba, amma saboda sun cece rayuwata. Kalmomin su sun zama taswira na ta fita daga keji.",
+            "<span class=\"strong-text\">Kuma wannan shine abin da ya bambanta shi da kowane labarin canji da kuka gani:</span>",
+            "<span class=\"strong-text\">Ba na sayar muku komai. Babu shirye-shirye, babu kari, babu horaswa, babu tsare-tsaren abinci. Gaskiya kawai da littattafan da suka canza rayuwata.</span>",
+            "<span class=\"strong-text\">Kowane gidan yanar gizo kamar wannan yana ƙarewa da \"Yi rajista ga shirina na $297\" ko \"Siyi karin na.\" Ina gaya muku ku je karanta littattafan likitoci da suka yi ta faɗin wannan tsawon shekaru.</span>",
+            "<span class=\"strong-text\">Shi ke nan. Wannan duk tsarin kasuwanci ne. Siyi wasu littattafai. Fara koyo. Fara rayuwa.</span>",
+            "<span class=\"strong-text\">Babu banza. Babu dabara. Babu riba daga zafin ku.</span>",
+            "<span class=\"strong-text\">Wannan na gaske ne kuma na asali.</span>",
+            "<span class=\"strong-text\">Karanta littattafai. Saurari podcasts. Yi tambaya game da duk abin da aka gaya muku game da abinci, lafiya, da tsufa.</span>",
+            "Kuma ku tuna: <span class=\"strong-text\">jikinku har yanzu yana son warkarwa.</span> Ku kawai daina guba masa ku fara ciyar da shi da gaskiya.",
+            "<span class=\"strong-text\">Koma ga hujjoji. Duk hujjoji suna nan.</span>",
+            "<span class=\"strong-text\">Hotuna. Canji. Sakamako.</span>",
+            "<span class=\"strong-text\">Wannan ba ka'ida ba ne. Wannan hujja ce.</span>"
+          ]
+        },
+        "closing": {
+          "title": "💖 Saƙon Ƙarshe",
+          "content": [
+            "<span class=\"strong-text\">Ko da wannan bai taɓa zama viral ba, bai taɓa kai miliyoyin ba, idan ya yi tasiri na gaske guda ɗaya, wannan ya isa.</span>",
+            "Idan mutum guda ya ga wannan bidiyo ya yi tunani: <em>\"Jira... wannan mutum yana cikin shekarun 50 kuma ya yi wannan?\"</em> sa'an nan ya zurfafa, ya gano Lustig, Hyman, Bikman, ko ma ya fara karanta littattafan da suka rubuta...",
+            "To ya yi bambanci. To ban yi hayaniya kawai ba. <span class=\"strong-text\">Na yi canji.</span>",
+            "Kuma wannan shine dalilin da ya sa ya zama sauƙi a gare ni in ƙirƙira wannan waƙar ta wannan hanyar, domin ba a tilasta ba. Ya fito daga wani abu na gaske.",
+            "<span class=\"strong-text\">Kuma idan ya buge ku da ƙarfi, idan ya fi abin da kuke tsammani, musamman ga waɗanda sun riga sun san wannan gaskiyar... wannan ne dalilin. Domin bai fito daga rubutu ba. Ya fito daga gare ni. Daga zuciyata. Daga wuta mai rai.</span>",
+            "<span class=\"strong-text\">Wannan ba waƙa kawai ba ne. Wannan SHAIDA MAI RAI CE NA CANJI!</span>",
+            "<span class=\"strong-text\">Gaskiya tana jiran ku. Tambayar kawai ita ce: shin kuna shirye ku je 100%?</span>"
+          ],
+          "signature": [
+            "<em>IronRUST</em>",
+            "<em>Hujja Mai Rai Cewa Ba Ya Makara</em>"
+          ]
+        }
+      }
+    },
+    "exhibits": {
+      "exhibitA": {
+        "title": "HUJJA A: HOTUNAN KAFIN",
+        "subtitle": "45 Hotuna - Faɗuwa",
+        "photoLabel": "Hoton Kafin",
+        "ageLabel": "(Shekarun Kuruciyata)"
+      },
+      "exhibitB": {
+        "title": "HUJJA B: HOTUNAN BAYAN", 
+        "subtitle": "32 Hotuna - Farfaɗo",
+        "photoLabel": "Hoton Bayan",
+        "ageLabel": "(Shekaru 49-50)"
+      },
+      "exhibitC": {
+        "title": "HUJJA C: MAGANIN DA AKA BOYE",
+        "subtitle": "958 Hotuna – Abin Da Ba Su Son Ku Gani",
+        "label": {
+          "shop": "🛒 Yadda Nake Kasuwanci",
+          "storeWalk": "📷 Yawo A Kantin Abinci",
+          "meat": "🥩 Naman Gaske Da Nake Siya",
+          "seafood": "🐟 Zaɓin Kifin Da Ya Dace",
+          "cheese": "🧀 Cukuwar Da Na Yarda",
+          "yogurt": "🥛 Mafi Kyawun Yogurt Da Na Samu",
+          "eggs": "🥚 Kwayoyin Da Kullum Nake Ci",
+          "oils": "🛢️ Mayen Masu Kyau Da Nake Amfani",
+          "butter": "🧈 Man Shanu Maimakon Margarine",
+          "fruit": "🍎 'Ya'yan Itace Na Halitta",
+          "berries": "🫐 Berries Masu Sabo",
+          "nuts": "🥜 Goro Da Iri",
+          "avocado": "🥑 Avocado - Mai Lafiya",
+          "steak": "🍖 Nama",
+          "100steak": "🍖 Nama 100% Na Ciyawa",
+          "liver": "🩸 Hanta - Gidan Abinci Mai Ƙarfi",
+          "rawMilk": "🥛 Madarar Danyar Ko Ta Cikakke",
+          "simpleMeal": "🍽️ Abinci Mai Sauƙi Na Gida",
+          "pantry": "📦 Kayan Muhimmanci Na Pantry",
+          "grill": "🔥 Gasasshen Kamala",
+          "breakfast": "🍳 Ainihin Abincin Safe Na",
+          "hydration": "💧 Abin Da Nake Sha Kullum",
+          "cleanSnack": "🍗 Abinci Mai Tsabta (Na Gida)",
+          "homemade": "🏡 Dafaffen Gida",
+          "saturday": "🎯 Sayayyar Asabar",
+          "tcho": "🍫 Dark Chocolate 85%+"
+        },
+        "description": [
+          "Mutane kullum suna tambaya, \"To me kuke ci?\" Don haka na fara rubuta komai.",
+          "Maganin bai taɓa kasancewa a cikin kwayoyi ko takardar likita ba. Ya ɓoye a gaban ku - a cikin farantin ku.",
+          "Ga shi: kusan shekaru biyu na abinci na gaske. Babu tacewa. Babu zato. Hujja kawai."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Sanarwa:</span> Ba ni da alaƙa da kowane alamar kasuwanci da aka nuna a waɗannan hotuna. Ba na karɓar komai daga gare su. Waɗannan kawai kayayyakin da na yi amfani da su, bisa ga zaɓina na sirri a lokacin. Babu tallafi. Babu talla. Abinci na gaske da cikakken gaskiya kawai.",
+        "photoLabel": "Hoton Abinci"
+      },
+      "exhibitD": {
+        "title": "HUJJA D: ABINCI MAI GUBA",
+        "subtitle": "323 Hotuna – Abin Da Suka Ciyar Da Ku Don Ku Kasance Marasa Lafiya",
+        "label": {
+          "sugarDrinks": "🥤 Ruwan Sukari",
+          "cereal": "🌾 Hatsin Safe (Mai Guba)",
+          "processedMeat": "🥓 Naman Da Aka Sarrafa",
+          "candy": "🍬 Alewa Da Kayan Zaƙi",
+          "bakery": "🧁 Datti Na Bakery",
+          "chips": "🍟 Chips Da Abinci",
+          "seedOils": "🛢️ Man Iri",
+          "frozen": "🥶 Abinci Mai Daskarewa Da Aka Sarrafa",
+          "fastFood": "🍔 Datti Abinci Mai Sauri",
+          "veganFake": "🌱 Naman Vegan Na Karya",
+          "fakeMeat": "🧪 Naman Lab Ko Na Karya",
+          "colorants": "🎨 Launuka Na Roba",
+          "additives": "⚠️ Masu Kiyayewa Da Abubuwan Ƙari",
+          "bread": "🥖 Burodin Da Aka Tace",
+          "iceCream": "🍨 Ice Cream Da Corn Syrup",
+          "desserts": "🍰 Kayan Zaƙi Masu Yawa",
+          "pizza": "🍕 Pizza Na Kantin",
+          "instant": "⏱️ Abincin Nan Take",
+          "sauces": "🥫 Miya Mai Boye Sukari",
+          "energyBars": "🧃 Sandunan Protein/Kuzari",
+          "sportsDrink": "🥵 Ruwan Wasanni",
+          "baby": "🍼 Abincin Yara Mai Sukari",
+          "marketing": "🧠 Alamomi Masu Ruɗewa",
+          "cafe": "☕ Ruwan Cafe Mai Sukari",
+          "lowFat": "📉 Ƙaryan Mai Kaɗan",
+          "fakeYogurt": "🍓 Yogurt Cike Da Sukari",
+          "gmo": "🌽 Abinci Na Masara GMO",
+          "diet": "🧪 Kayayyakin Diet (Kimiyyar Karya)",
+          "supplements": "💊 Tallafin Kari",
+          "microwave": "📡 Datti Microwave",
+          "barbecueSauce": "🔥 BBQ Sauce Cike Da Sukari"
+        },
+        "description": [
+          "\"100%\" da na ambata a cikin memorandum yana buƙatar bayani — kuma wannan shine dalilin da ya sa na ƙirƙira wannan sashe. Ba game da yunwa da wahala ba ne. Game da fahimtar abin da ba za a ci ba. Mutane da yawa suna ƙoƙarin ƙara abinci \"masu kyau\" yayin da har yanzu suna riƙe da wasu masu guba — kuma wannan bai taɓa aiki ba.<br><br>",
+          "Wannan ba game da kwafin ainihin abin da nake ci ba ne. Game da abu ɗaya ne: cire gubar metabolism da ke tsare ku. Muddin har yanzu kuna cin carbohydrates da aka tace, sukari, da datti na ultra-processed, kuna cikin ƙugiya. Har yanzu kuna ciyar da jaraba. Har yanzu kuna kama a cikin zagayowar insulin.",
+          "Kuma kar ku yi tunanin cin ɗan blueberries ko jefa 'antioxidants' sama zai soke shi. Kuna iya cin duk berries da chia seeds da kuke so — idan ba ku cire abubuwan guba ba, ba ya damu. Komai bai canza ba.",
+          "100% yana nufin kun bar waɗannan abubuwa gaba ɗaya — don jikinku ya iya sake saitawa, farkawa, da samun 'yanci.<br><br>Sai in guba ta tafi kawai abinci na gaske zai iya fara warkar da ku.",
+          "Sani: Na ɗauki duk waɗannan hotuna a tafiya ɗaya zuwa kantin abincina na kusa. Na yi tunanin zai ɗauki minti 15-20. Ya zama sama da awa ɗaya. Na manta waɗannan hanyoyi sun kasance — saboda ba na zuwa wurin kuma. Tafiyata ta yau da kullun U ce: kayan lambu, nama, kiwo, na gama. Amma tafiya ta tsakiyar kantin ya bayyana — aƙalla 80%, watakila 90%, datti ne da aka sarrafa na ultra-processed, mai jaraba. Da zarar na fara, ban iya dainawa ba. Yana ko'ina. Idan na ɗauki hotunan abin da nake siye ne kawai, da ya ɗauki minti biyar."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">SANARWA:</span> Wannan sashe ya dogara ne akan gogewa na, bincike, da tafiyar lafiya na. Abincin da aka nuna a nan kayayyakin da na zaɓi in guje wa ne — gaba ɗaya — bisa ga abin da na koya da yadda suka shafe ni. Wannan ba shawarar likita ba ne. Ni ba likita ba ne. Ba ina gaya muku abin da dole ku yi ba. Ina nuna ku abin da na cire daga rayuwata — saboda ya canza komai a gare ni. Alamomin \"guba\" da \"ba za a taɓa\" suna nuna matsayina na sirri akan waɗannan abubuwa. Ba game da kai hari kan alamomi na musamman ba. Game da fallasa alamu ne — abinci masu sarrafa ultra-processed, masu tacewa, masu jaraba waɗanda suka sa ni ciwo da makale. Abin da za ku yi da wannan bayanin ya rage gare ku gaba ɗaya.",
+        "photoLabel": "Abinci Mai Guba",
+        "warningLabel": "☢️  GUBA 🚫 KWATA-KWATA"
+      }
+    },
+    "transcript": {
+      "title": "MAGANIN DA SUKA BOYE",
+      "subtitle": "Cikakken Rubutun Shaida", 
+      "description": "Ba tace. Ba gyara. Cikakkun kalmomi na \"Maganin Da Suka Boye - Ku Farka!\"",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Sanarwa:</span> Duk wani kamfani ko samfur da aka ambata a cikin waɗannan kalmomi ana amfani da su kawai a matsayin misali na fa'idodin masana'antu masu faɗi. Babu komai a nan da nufin ware alamar kasuwanci ko mahaluki guda ɗaya. Wannan zanga-zanga ce a kan yaudarar tsari - ba harin mutum ɗaya ba.",
+      "sections": {
+        "doctorsCut": "Yankan Likita - Sanarwar Farawa",
+        "primaryEvidence": "Babban Shaida - Yaudara", 
+        "declaration": "Sanarwar Juriya",
+        "cancerTestimony": "Shaidar Ciwon Daji - Gaskiyar Metabolism",
+        "politicalChallenge": "Kalubalin Siyasa - Lissafin MAHA",
+        "finalDeclaration": "Sanarwar Yaki ta Karshe",
+        "closingStatement": "Sanarwar Karshe",
+        "extendedEvidence": "Babban Shaida - Yaudarar Hatsi",
+        "systemicCorruption": "Lalacewar Tsari - Tsarin Kasuwanci",
+        "callToAwakening": "Kiran Farkawa",
+        "finalEvidence": "Shaida ta Karshe - Gaskiyar Abinci Na Gaske"
+      },
+      "lyrics": {
+        "doctorsCut": "Eh,\n\nWANNAN BA WAƘA BA NE WANNAN SHAIDA CE MAI RAI!\nDon kowane rai da aka lalata da abinci na ƙarya, kimiyyar ƙarya, da likitoci da aka siya.\nWannan don waɗanda suka yi ƙoƙarin kiyaye su ciwo...\nMun farka kuma muna zuwa da sauri.",
+        "primaryEvidence": "Sun ciyar da mu ƙarya daga jariri zuwa gaggawa,\nBama-bamai sukari a cikin cereals ɗinku mutuwa mai daɗi a tulun.\n\"Calorie shi ne calorie\" eh, faɗa wa kimiyya,\nYayin da suke gina kursiyin biliyoyin akan tashin hankali na metabolism.\n\nLustig ya karye shi na farko \"Wannan abu duba guba ne.\"\nFructose yana bugi hanta kamar ɗigon bourbon, ba tabbatar ba.\n\"Gudu kawai ya kau da shi,\" suka ce don haka kun sha, kun yi imani.\nYanzu kuna da ciwon sukari, damuwa, kuma kun kasa cin nasara.\n\nHyman ya ɗaga tuta \"abinci yana kashe mu a ɓoye,\"\nYayin da Kellogg's ya yi arziki ta hanyar sanya guba ya zama kamar lafiya.\nBikman ya jefa gaskiya - insulin wuya ne a ɗaki,\nAmma likitan ku ya makale a '92, yana rubuta halaka.",
+        "declaration": "Ba na jin tsoron yin ihu wannan laifi ne\nSuna karɓar kuɗi yayin da suke guba da hankalin ku!\nWannan ba rashin sa'a ba ne wannan cututtuka ne da aka ƙera!\nMun farka yanzu ku ji kururuwarmu!\n\nBa na jin tsoron kai yaƙi\nZuwa tsarin da ke ciyar da ciwon daji kowane dare!\nBa mu shanunku ba ne ba mu tumakinku ba ne.\nMun gama da ƙaryarku yanzu muna gudu a tituna.",
+        "cancerTestimony": "Seyfried ya jefa bam - ciwon daji ba kaddara ba ne.\nWannan rushewar metabolism ne da kuka tsara.\nKun lalata kwayoyinmu da sukari, kun kashe mitochondria tsabta,\nSa'an nan kuka zargi kwayoyin halittarmu - a'a, ku manta da wannan tsari.\n\nGlucose. Glutamine. Wannan shi ne man fetur na ciwon daji.\nKu yunƙure dabbar. Ku yanke igiya. Ku kashe wuta.\nKuna sayar da chemo kamar Skittles kuna kira shi kulawa,\nYayin da magunguna na gaske suna ruɓa, a binne, a ƙwace.\n\nAzumi yana kashe ciwon daji - gaskiya, an tabbatar.\nFaɗa haka a ɗakin taro ku ga Big Pharma ta fusata.\nSuna son ku sha wahala fiye da azumin kwana ɗaya,\nDomin mutanen da suka warke ba sa biyan su kuɗi.",
+        "politicalChallenge": "Yanzu RFK yana da kujera, yana da mic, yana da sitiyaring\nTrump ya ba shi iko to menene ainihin yarjejeniyar?\nKun yi alkawarin tsarkakewa, juyin juya halin MAHA\nAme ina adalci, ba kawai mafita ba?\n\nKun kira Red 40 \"guba\" eh, to ku kada gatari!\nKu daina taron manema labarai ku fara jefa gaskiya.\nBobby, kar ku zama fatalwa a riga da taji\nMun zaɓi yaƙi ba ƙarin ƙaryar sulhu ba.",
+        "finalDeclaration": "Ba mu jin tsoron kunna ashana!\nKu fallasa damfara ku kone rukuni!\nLustig, Bikman, Hyman, Means\nJaruman gaskiya ba sa durƙusa ga sarakuniya ko sarakuna!\n\nBa mu jin tsoron karya sarƙa\nJaruman metabolism da aka haifa daga ciwo!\nCiwon daji. Ciwon sukari. ADHD.\nKowane ƙarya da suka sayar MUN 'YANTU!",
+        "closingStatement": "Ba su taɓa son ku zama lafiya ba sun son ku zama marasa ƙarfi.\nMasu cuta, masu jaraba, marasa jin daɗi, kuma sun gaji sosai don magana.\nAmma muna gani yanzu. Kowane motsi.\nKuma ba za mu koma ba muna fasa.\n\nMU TAFI!",
+        "extendedEvidence": "Sun kira shi \"hatsi cikakke,\" amma wannan dabara ce,\nKu cire fiber, ku ɗaga jini ku ga tsarin ku ya yi rashin lafiya.\nGari ba abinci ba ne wannan sitaci mai rufe fuska ne,\nYana zama sukari da sauri har idanunku za su yi duhu.\n\nMark Hyman ya karye shi \"Sukari da sitaci, hanya ɗaya,\"\nKai tsaye zuwa jahannaman insulin da lambar ciwon sukari.\nBa kawai kek ba ne wannan sandwich ɗinku ne, toast ɗinku,\nKuna tunanin abincin lafiya ne? A'a, wannan fatalwar metabolism ne.\n\nLustig ya nuna kimiyya - hatsi masu tacewa suna konewa,\nMitochondria suna shakkewa, kumburi yana tashi.\nBa \"calorie shi ne calorie\" ba ne, wannan dabara ce,\nFarin gari yana bugawa da ƙarfi fiye da sukari, yana kawo ciwon daji.\n\nKuna jin gajiya? Duhu? Ba ku iya rage ciki?\nBa wannan shekaru ba ne, wannan abinci da aka sarrafa a cikin hanjinku.\nGari sukari ne kawai sanye da fuskar lafiya,\nYana ƙwace yunwar ku, yana kiyaye ku a wurin.",
+        "systemicCorruption": "Calley da Casey Means sun faɗa kai tsaye ba ja da baya,\n\"Likitoci suna samun riba lokacin da kuke ciwo, ba lokacin da kuke ci ba.\"\nSun yi shawagi ga abincin makaranta da sharar fluorescent,\nSa'an nan suka gaya wa talakawa \"ba za ku iya biyan\" abinci na gaske ba.\n\nAmma yanzu suna sayar da kari, menene labarin?\nKuna yaƙi da tsarin ko kawai kuna yin abincin ku?\nBabban abinci yana sayar da laka mai iri kuma yana cewa \"daidai da hankali,\"\nYayin da yaranmu suna isa balaga da wuri, iyalai kuma suna rushewa.\n\nWannan tsari ne, an yi damfara, wannan hari ne,\nKuma har yanzu kuna mamakin me ya sa ba za ku iya komawa ba?\nMu yi tsalle!",
+        "callToAwakening": "Kuna jin karye? Ba ku ba. An ci amanar ku.\nTa wurin masu biliyoyin da suke wasan Allah a cikin dakin gwaji mai cike da raina.\nTa wurin pyramid na abinci da aka saya da manufofin da aka karkata,\nTa wurin fararen riguna masu masu tallafawa sun yi rajistar lafiyar ku.\n\nWannan ba game da cin abinci ba ne wannan yaƙi ne don nufin ku,\nInda abinci na ƙarya yana kashewa a hankali kuma shiru zai iya kashewa.\nAmma muna karya wannan shirun, da gaskiya a cikin jijiyoyinmu,\nBa ƙarin tarko sitaci, ba ƙarin sarƙoƙin insulin.",
+        "finalEvidence": "Sun tsorata mahaifiyar ku daga ba da kwai,\nSun ce cholesterol yana kashewa amma suna karya ƙafafunku.\nStatin da safe, Ozempic har abada,\nMaganin ƙarya yayin da suke kaifi wuka.\n\nAmma gaskiya ta fito yanzu - yolk sarki ne,\nMultivitamin na dabi'a, cike da fuka-fuki.\nCholine don kwakwalwa, furotin don wuta,\nWannan yolk yana ba da man fetur ga mayaƙa, ba masu ƙarya na kamfani ba.\n\nSun yi shaitan nama, suka tura tsire-tsire a cikin akwatuna,\nAmma waɗannan mayen soya suna kashewa yayin da suke jera hannun jari.\nBen Bikman ya ce kar ku ji tsoron kitse,\nKu ji tsoron insulin da ke girgiza sandar.\n\n100% mai kiwo a ciyawa wannan shi ne code,\nInda shanu ke tafiya 'yanci, kuma abubuwan gina jiki suna fashewa.\nBa gubar gonaki da ke cike da hatsi ba,\nAmma ƙarfe, zinc, B12 a kowane jijiya.\n\nFurotin yana gina tsoka wannan rayuwa ce, wannan gyarawa ce,\nAmma suna gaya wa yaranku cewa naman ja mafarki ne?\nA'a!... wannan wanke kwakwalwa ne a faranti,\nYayin da 1 cikin 3 yara yanzu suna ɗauke da nauyi na kullum.\n\nMuna buƙatar nama. Muna buƙatar ƙarfi. Muna buƙatar gaskiya a cokali mai yatsu,\nBa ruwan hoda da man iri da aka matse a duhu ba.\nNaman ja ba mugu ba ne ya kasance magani,\nDon ƙarfi, don mayar da hankali, don makomar da ba ta da ƙazanta.\n\nDon haka ku soya waɗannan kwai, ku gasa wannan ribeye,\nKu girma yaranku da ƙarfi, kar ku bar banza ya tashi.\nDomin yayin da suke tura cereal cike da yaudara,\nMuna dawo da lafiyarmu.\n\nYanzu ku karya sake zagayowar ku ba da kwai.\nDomin na yi wannan kuma ku ne na gaba!"
+      }
+    },
+    "ui": {
+      "navigation": {
+        "first": "⏮ Na Farko",
+        "previous": "◀ Na Baya", 
+        "next": "Na Gaba ▶",
+        "last": "Na Ƙarshe ⏭",
+        "page": "Shafi",
+        "of": "na",
+        "photos": "Hotuna",
+  		"subtitleNote": "Abin Da Ba Su Son Ku Gani"
+      },
+      "modal": {
+        "close": "×",
+        "prevArrow": "◀",
+        "nextArrow": "▶"
+      },
+      "buttons": {
+        "backToMain": "◀ Koma Shafin Farko"
+      }
+    }
+  }
+}

@@ -1,0 +1,420 @@
+{
+	"language": {
+	  "code": "sw",
+	  "name": "Kiswahili",
+	  "emoji": "🇰🇪",
+	  "image": "ke.png",
+	  "order": 31
+	},
+  "content": {
+    "site": {
+      "title": "Dawa Walilioficha",
+      "subtitle": "\"Hii si wimbo, ni ushahidi wa maisha\"",
+      "description": "Hii si burudani. Ni ushahidi. Ni ushahidi.",
+      "copyright": "© TheCureTheyHid.com, 2025"
+    },
+    "nav": {
+      "backToMain": "← RUDI UKURASA WA MSINGI"
+    },
+    "toxicDefinition": {
+      "title": "☢️  SUMU: Kwa Nini Natumia Neno Hili",
+      "content": [
+        "Vyakula hivi vina misombo ambayo:",
+        "• Inaongeza insulin mara kwa mara (<strong>sumu ya kimtambo</strong>)",
+        "• Inaunda mabadiliko ya kemikali ya ubongo yanayoleta ulevezi", 
+        "• Inaongoza uvimbe wa muda mrefu",
+        "• Inaharibu usawa wa hormoni",
+        "• Inalizia seli za saratani",
+        "",
+        "Hii si kubanduka — ni <strong>biochemistry</strong>.",
+        "",
+        "Vyakula hivi si tu tupu — vimeundwa. Pindua lebo na inaonekana kama <strong>seti ya kemikali</strong>: Sodium alginate, maltodextrin, mono- na diglycerides, calcium propionate, TBHQ, titanium dioxide, carrageenan, ladha ya siagi ya bandia, \"ladha za asili\" — hata hicho kinachomaanisha. Kwa nini ungekula hivyo? Ni wapi asili ambapo kilioka?",
+        "",
+        "Mwili wako unashughulikia vitu hivi kama sumu:",
+        "• Ini yako inafanya kazi zaidi kuvisindika",
+        "• Seli zako zinayumba msongo", 
+        "• Metabolism yako inaharibiwa polepole",
+        "",
+        "<strong>Vyakula hivi vya kiwandani ndio viosababishi vikuu vya janga la magonjwa ya kisasa ya muda mrefu</strong>: <span style=\"color: #e74c3c;\">Kisukari cha aina ya 2, ADHD, Alzheimer's, magonjwa ya moyo na mishipa, na viwango vya saratani</span> ambavyo vimelipuka katika miaka 50 iliyopita — na sasa vinakabili vizazi vijana na vijana zaidi — na sasa? <strong>SASA WANALENGA WATOTO WETU!</strong> Magonjwa haya yalikuwepo zamani, lakini kamwe katika viwango hivi vya maafa.",
+        "",
+        "Ndiyo maana nawaita <span style=\"color: #e74c3c;\"><strong>SUMU</strong></span>. Kwa sababu hicho ndicho kile walivyo — na kile hasa wanachofanya."
+      ]
+    },
+    "home": {
+      "videoSection": {
+        "title": "Nyaraka za Msaada",
+        "description": "Ushahidi kamili unaoeleza jinsi mabadiliko haya yalivyopatikana na kwa nini ni muhimu.",
+        "buttonText": "📋 SOMA HATI"
+      },
+      "exhibits": {
+        "title": "Ushahidi wa Kiandishi",
+        "exhibitA": {
+          "title": "USHAHIDI A: KABLA",
+          "subtitle": "KUPOROMOKA<br>~45 PICHA"
+        },
+        "exhibitB": {
+          "title": "USHAHIDI B: BAADA", 
+          "subtitle": "UPONYAJI<br>~32 PICHA"
+        },
+        "exhibitC": {
+          "title": "USHAHIDI C: USHAHIDI WA CHAKULA",
+          "subtitle": "DAWA ILIYOFICHWA<br>~958 PICHA"
+        },
+        "exhibitD": {
+          "title": "USHAHIDI D: KAMWE MSILE",
+          "subtitle": "UONGO WALIOKULISHA<br>~323 PICHA - ☢️  <span class=\"toxic-link\">SUMU</span> ZA CHAKULA"
+        },
+        "note": "Ushahidi huu unaunga mkono uthibitisho na hutoa nyaraka za kuona za mabadiliko yaliyopatikana kwa kufuata kanuni zilizotajwa katika hati."
+      },
+      "transcript": {
+        "title": "SOMA USHAHIDI KAMILI",
+        "description": "Bila kuchuja. Bila kuhariri. Maneno kamili ya \"Dawa Walilioficha - Amkeni!\"",
+        "buttonText": "📄 ANGALIA MAANDIKO"
+      },
+"feedback": {
+  "title": "MAONI",
+  "text": "Unafikiri ni poa? Unafikiri ni ujinga? Haijalishi - nataka kusikia.<br>📧 <a href=\"mailto:IronRUST@TheCureTheyHid.com\" style=\"color: #e67e22; text-decoration: none;\"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>𝕏 <a href=\"https://x.com/IronRUST_X\" target=\"_blank\" style=\"color: #e67e22; text-decoration: none;\"><strong>@IronRUST_X</strong></a>"
+}
+    },
+    "memorandum": {
+      "title": "DAWA WALILIOFICHA",
+      "subtitle": "Ushahidi wa Maisha",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Kanusho:</span> Ili kuwa wazi, sina uhusiano na yoyote wa waandishi au wachapishaji waliotajwa. Sipati malipo, uthibitisho au kuunganishwa kwa namna yoyote. Hii ni vitabu tu ambavyo vilinifaa. Vilifanya kazi. Vilisaidia kuunda upya jinsi ninavyoona chakula, afya, na ukweli. Siviangazi, ninashiriki tu kile kilichofanya kazi, kwa sababu kilibadilisha kila kitu kwangu.",
+      "sections": {
+        "whatThis": {
+          "title": "Hii Hati ni Nini",
+          "content": [
+            "Hii si hadithi ya kawaida ya \"nyuma ya onyesho.\" Hii ni muktadha kwa yeyote aliyeona video na kufikiri: <span class=\"strong-text\">\"Huyu mtu ni nani, na hii imetoka wapi?\"</span>",
+            "Kile mlichosikia hakukuwa wimbo tu kuhusu afya na lishe. <span class=\"strong-text\">Huu ulikuwa ushahidi wa uzoefu wa maisha</span>, ukweli uliopatikana kupitia kuishi na si tu utafiti, bali utendaji. Kila mstari umetoka katika maarifa ya maisha, si kutoka Google. Kila dai limejaribiwa katika mwili wangu mwenyewe, si katika maabara.",
+            "Ikiwa mko hapa, labda mnataka kujua hadithi ya kweli. Hii hapa."
+          ]
+        },
+        "truthBehind": {
+          "title": "🔍 Ukweli Nyuma ya Wimbo",
+          "content": [
+            "<span class=\"strong-text\">Wimbo huu haukupangwa.</span>",
+            "Nilipanza mabadiliko yangu miaka 2 iliyopita, muziki haukuwa hata katika radar yangu. Sikujua ningeweza kuunda kitu kama hiki. Wimbo ulikuja baadaye, baada ya muda mrefu, nilipokuwa na kitu cha kweli cha kusema na kugundua nina njia ya kukisema.",
+            "<span class=\"strong-text\">Kila jina nililotaja katika wimbo? Nimeishi na sauti zao kwa miaka.</span>",
+            "Sikufanya utafiti kuhusu madaktari hawa ili nitaje majina yao. Nilisoma vitabu vyao, nilisikiza podcasts zao, na kuruhusu hekima yao kuunda upya jinsi ninavyofikiri kuhusu chakula, afya, na ukweli. Na kunaweza kuorodhesha zaidi, lakini hawa ndio msingi wa mabadiliko yangu."
+          ],
+          "booksIntro": "Vitabu muhimu vilivyounda mabadiliko yangu (vyote vilisomwa muda mrefu kabla ya wazo la wimbo kuingia aklini mwangu):",
+          "books": [
+            "<span class=\"strong-text\">Metabolical</span> - Dkt. Robert Lustig",
+            "<span class=\"strong-text\">Young Forever</span> - Dkt. Mark Hyman",
+            "<span class=\"strong-text\">Why We Get Sick</span> - Dkt. Ben Bikman",
+            "<span class=\"strong-text\">Good Energy</span> - Casey Means"
+          ],
+          "note": "Kwa ukweli, sijasoma Cancer as a Metabolic Disease ya Dkt. Thomas Seyfried, ingawa nimesikiza masaa ya mahojiano yake na kuelewa mbinu yake.",
+          "conclusion": [
+            "<span class=\"strong-text\">Nimesikiza mashujaa hawa wakuu kwa mamia ya masaa labda.</span>",
+            "Kwa hivyo nilipoketi kuandika mwishowe, maneno hayakutoka utafitini. Yalikuja kutoka <span class=\"strong-text\">ndani yangu. Kutoka kuzama. Kutoka ukweli wa maisha.</span>"
+          ]
+        },
+        "howItBegan": {
+          "title": "🔥 Hivi ndivyo yote yalianza, wakati ulioibadilisha kila kitu:",
+          "content": [
+            "Yote yalianza na wakati mmoja. Podcast iliyonisimamisha.",
+            "Dkt. Mark Hyman alikuwa mgeni katika <em>Tucker Carlson Tonight</em> (Msimu wa 3, Kipindi cha 29), ambacho kilirushwa kwenye Fox Nation mwezi wa Machi 2023.",
+            "Alimtazama Tucker machoni na kusema kitu kama:",
+            "<em>\"Je, unajua nini kinachosababisha saratani zaidi?\"</em><br><em>\"Sukari.\"</em>",
+            "Na hiyo tu.<br>Wakati huo mmoja ulivunja kila kitu.<br>Sitausahau kamwe.",
+            "Aliendelea kueleza kwamba <span class=\"strong-text\">carbohydrates zilizosafishwa, wanga, unga, nafaka zilizochakatwa hazitofautiani na sukari.</span> Kwa kweli, mara nyingi ni mbaya zaidi. <span class=\"strong-text\">Kwa mwili wako, zote ni sukari.</span>",
+            "Hapo ndipo iliniuma.<br>Zamani nilidhani kuepuka mkate ni kwa ajili ya kuonekana vizuri.<br>Ghafla niligundua, hii si kuhusu ubepari.<br>Hii ni kuhusu maisha.<br>Hii ni kuhusu magonjwa ya muda mrefu yanayolipuka kila mahali.<br>Hii ni kuhusu saratani.",
+            "Mahojiano hayo yalinipeleka Young Forever, ambapo Hyman anarudia mara kwa mara:",
+            "\"Wanga ni sukari. Wanga ni sukari. Unga ni sukari.\"",
+            "Hata akasimama katika kitabu kuomba msamaha kwa kusema hili mara nyingi, lakini kisha akaeleza ni muhimu sana kisikasemwe.<br>Na anasema kweli.<br>Nilirudia sura hizo mara kwa mara. Ilikuwa kama mtu amevunja fuvu langu mwishowe na kumwaga ukweli ndani.",
+            "Lakini kulikuwa na mstari mwingine ambao ulipiga kwa nguvu sawa: \"Chakula si kama dawa. Chakula ni dawa.\"",
+            "Hapo kila kitu kilicheza. Hii si kuhusu lishe. Hii ni kuhusu uponyaji. Hii ni kuhusu kutumia chakula kama dawa ambayo ilikuwa imekusudiwa kuwa kila wakati.",
+            "Lakini huo ulikuwa mwanzo tu.",
+            "Niliwa na obsession. Nikaanza kuchimba kirefu katika ulimwengu ambao sikujua ulikuwepo.",
+            "Hilo likanitia kwa Dkt. Lustig na kitabu chake Metabolical, ambacho kilifunua ukweli mkuu miwili:",
+            "Chakula hakiathiri tu uzito, bali kinaongoza karibu kila ugonjwa wa muda mrefu.",
+            "Tumeambiwa uwongo. Kwa utaratibu. Na tasnia ya chakula, na makampuni, hata na sehemu za mfumo wa kimatibabu.",
+            "Si tu uchaguzi mbaya. Huu ni uchanganyiko wa kihandisi. Muundo wa ulevezi. Faida juu ya ukweli.",
+            "Kisha Ben Bikman akaja, mtu wa kwanza aliyenifundisha kwa kweli insulin ni nini.<br>Inafanya nini.<br>Kwa nini ni muhimu.<br>Na jinsi kudhibiti insulin ni ufunguo wa kila kitu.<br>Hakuna mtu bora kuliko yeye katika ulimwengu wote katika mada hii na mara moja unapoelewa, hakuna kitu kinachopendelea kuwa kama awali.",
+            "Thomas Seyfried alinionyesha saratani ni nini kwa kweli - si fumbo walilootuambia, bali kuvunjika kwa metabolism.<br>Na Good Energy ya Casey Means iliongeza mtazamo mwingine wa kuelewa afya ya metabolism.",
+            "Kila kitabu.<br>Kila daktari.<br>Kila ukweli.<br>Haikuwa tu kujifunza, hii ilikuwa deprogramming.",
+            "Nimesikiza sauti nyingine za mng'aro nyingi katika uwanda huu, lakini hawa ndio wanafikra wa msingi ambao walipindua ulimwengu wangu wote.",
+            "Lustig. Hyman. Bikman.<br>Haiwezekani kujadiliana.",
+            "Seyfried pia anafaa, tu kwa sababu saratani si bahati mbaya. Ni ya metabolic.",
+            "Kuna wengine, na ninaweza kutaja majina zaidi. Lakini hawa ndio waliojengapo msingi ambao ninasimama juu yake sasa."
+          ]
+        },
+        "transformation": {
+          "title": "💪 Mabadiliko",
+          "content": [
+            "<span class=\"strong-text\">Nitajaza miaka 51 Agosti hii. Mabadiliko haya hayakutokea katika miaka yangu ya 20 au 30, bali yalifanyika mwishoni mwa miaka ya 40.</span>",
+            "<span class=\"strong-text\">Picha zinazungumza zenyewe:</span>"
+          ],
+          "bulletPoints": [
+            "<span class=\"strong-text\">Kabla:</span> Maisha yangu yote",
+            "<span class=\"strong-text\">Baada:</span> 49+"
+          ],
+          "content2": [
+            "<span class=\"strong-text\">Hizi ni picha za kweli. Hazijahaririwa. Hakuna kuchuja, hakuna Photoshop. Hii ni mimi.</span>",
+            "<span class=\"strong-text\">Mabadiliko yalichukua chini ya mwaka mmoja.</span>"
+          ],
+          "noBulletPoints": [
+            "Hakuna steroids",
+            "Hakuna viunga", 
+            "Hakuna vinyongezaji",
+            "Hakuna mipango ya malipo",
+            "Hakuna \"biohacks\""
+          ],
+          "content3": [
+            "<span class=\"strong-text\">Chakula halisi tu, kilichopikwa nyumbani na kanuni ambazo madaktari hawa wamefundisha kwa miaka.</span>",
+            "<span class=\"strong-text\">Hii ni mara ya kwanza maishani mwangu nimeona misuli ya tumbo.</span>",
+            "Si mara ya kwanza tangu chuo kikuu, si mzuri zaidi niliyeonekana, bali <span class=\"strong-text\">mara ya kwanza. Kamwe.</span>",
+            "Na niko katika miaka ya 50.",
+            "Lakini hii haikuwa kuhusu kufuatia six-pack. Hiyo ilikuwa athari tu za upande. Kile kilichobadilika ni nishati yangu, akili yangu, uhusiano wangu na chakula, uelewa wangu wa ukweli.",
+            "<span class=\"strong-text\">Hii haikuwa mabadiliko ya urembo. Hii ilikuwa kuzaliwa upya kwa metabolism.</span>"
+          ]
+        },
+        "foodLies": {
+          "title": "🍎 Uongo wa Chakula na Suluhisho la Kweli",
+          "content": [
+            "<span class=\"strong-text\">Kile nilichojifunza: Lazima uende 100%.</span>",
+            "Hiyo ndiyo kitu hakuna anayekuambia. Watu wanasema ninenda kupita kiasi, na labda kwao, ninenda. Lakini kwa ukweli, \"kupita kiasi\" huku ndiko kila mtu anapaswa kula.",
+            "Watu wengi tayari wanaishi katika kipimo cha juu, tu kuelekea upande mbaya. Wanaita tabia zangu kali wakati wao wanakula mafuta ya mbegu, sukari, nafaka, na vidonge kama vile ni kawaida.",
+            "<span class=\"strong-text\">Kwa miaka, nilikuwa kama wao.</span> Hata nilipojaribu kupunguza uzito au kuwa na afya, na nilifanya, mara kadhaa, lakini ilikuwa mateso ya mfululizo. Kila wakati nina njaa, kila wakati nikipigana na chakula. Kwa sababu kila wakati niliwaacha mlango wa nyuma wazi. Kwa sababu sikuelewa kanuni:"
+          ],
+          "principlesList": [
+            "\"Sawa... mkate kidogo ni sawa\"",
+            "\"Mdomo mmoja tu hapa na pale\"",
+            "\"Ni safi mara nyingi, tu si kabisa\""
+          ],
+          "content2": [
+            "Lakini <em>\"kidogo tu\"</em> hicho ndicho kilichonisonga. Kwa sababu mradi tu unavyoruhusu sukari na wanga kuongeza insulin yako, bado uko katika mzunguko wa ulevezi, ongezeko, kuanguka, njaa. Mara kwa mara."
+          ],
+          "quote": "Inanikumbusha kuzungumza na mlevi anayesema: \"Oh nimeacha, sasa ninanywa tu risasi chache kwa siku.\"",
+          "content3": [
+            "Pale niliposonga kwa miaka. Lakini nilipoyaacha kabisa takataka, hapo ndipo nilipokuwa huru mwishowe.",
+            "<span class=\"strong-text\">Si mkonda tu. Safi.</span>",
+            "Na pamoja na uwazi huo ulikuja kitu ambacho sikukitarajia: <span class=\"strong-text\">utoshelevu wa kweli.</span> Si aina inayotoka kujaza mwenyewe, bali aina ambayo wewe tu... uko sawa. Umeridhika. Umeongozeka. <span class=\"strong-text\">Si kila wakati una njaa.</span>",
+            "Zamani, kila wakati nilikuwa nikipigana na chakula. Kila wakati nikifikiri kuhusu mdomo ujao. Sasa? Sijaumia. Sina njaa. Niko hai na bado siongezei uzito.",
+            "<span class=\"strong-text\">Mwili wako bado unataka kukua.</span> Lazima tu uache kuudunga sumu na uanze kuulisha kwa kile ambacho umeumbwa kwa kweli.",
+            "Wanakuambia mara moja unapofika 40 au 50, kila kitu kinashuka. \"Huwezi kujenga misuli tena.\" \"Umechelewa sana.\" \"Zingatia tu kudumisha.\"",
+            "<span class=\"strong-text\">HIYO NI UPUZI!</span>",
+            "Nimejenga misuli zaidi katika mgongo, mikono, na kifua changu katika miezi 18-24 iliyopita kuliko nilivyofanya katika miaka 20 iliyopita."
+          ]
+        },
+        "rage": {
+          "title": "🔥 Hasira Iliyowasha Hii",
+          "content": [
+            "<span class=\"strong-text\">Kile kilichonilazimisha kuandika wimbo huu mwishowe sikuwa nadharia. Ilikuwa maumivu.</span>",
+            "<span class=\"strong-text\">Kuwaona wazazi wangu wakinyauka.</span>",
+            "Wote wawili wako katika miaka ya 70. Baba yangu ana uzito wa ziada, kisukari cha aina ya 2, ameokoka kutoka saratani ya utumbo. Mama yangu alikuwa katika njia ile ile.",
+            "<span class=\"strong-text\">Vidonge kumi, mara tatu kwa siku. Kila mmoja.</span>",
+            "Wanaamini hiyo ni uzee tu, bado wanafikiri mimi ni wa kupita kiasi, lakini mimi ndiye ninayetembea, ninayehamahama, ninayeishi.",
+            "<span class=\"strong-text\">Mama yangu amepunguza pauni 40 hivi karibuni, na si kwa sababu nilimpa mafunzo, bali kwa sababu alianza kuzingatia. Wote wawili walifanya. Taratibu, walianza kusikia ninachosema, kuona jinsi ninavyoishi, na kufanya mabadiliko madogo wenyewe. Niliwashawishi wote wawili watembee badala ya kuendesha gari block moja. Lakini muhimu zaidi, walianza kuangalia kinachoweka katika vinywa vyao.</span> Si kikamilifu. Si kabisa. Lakini wameanza. Na hiyo ni kila kitu. Tu kutambua kwamba <span class=\"strong-text\">chakula ndio msingi - kile unachokula ni muhimu kuliko chochote kingine - hiyo tayari ni ushindi mkuu.</span> Iwe watafuata njia yote au la, angalau sasa wanaona.",
+            "<span class=\"strong-text\">Lakini ukweli?</span> Bado ni kama kujaribu kumvuta mtu kutoka kwenye mashua inayozama ambaye amekubali kuzama.",
+            "<span class=\"strong-text\">Hiyo ndiyo iliyowasha moto mwishowe.</span> Kwa sababu si tu nimekasirika kwa ajili yangu. Nimekasirika kwa ajili ya wote walioambiwa uwongo.",
+            "Mamilioni ya watu wanaoambiwa: <em>\"Hivi ndivyo uzee unavyopendelea kuwa.\"</em>",
+            "<span class=\"strong-text\">Hapana. Si hivyo.</span>",
+            "Na hiyo ndiyo sababu niliandika wimbo. Si kwa sababu nilikuwa na mpango. Si kwa sababu nilitaka umakini. Kwa sababu nilikasirika sana na hakukuwa na mahali pengine pa kuweka moto."
+          ]
+        },
+        "whyDeposition": {
+          "title": "⚖️ Kwa Nini Wimbo Huu si Wimbo, Bali ni Ushahidi",
+          "content": [
+            "<span class=\"strong-text\">Ningeweza kufanya hii kuhusu chochote.</span>",
+            "Na kwa uwezekano, nitafanya.",
+            "Kuna mengi ninayoyaona katika ulimwengu huu, katika mfumo huu, ndani yangu - ambayo yanahitaji kusemwa.",
+            "Lakini hii ilichangu.",
+            "<span class=\"strong-text\">Kwa sababu si tu ninanukilisha sayansi. Mimi ni matokeo yake.</span>",
+            "Kila mstari katika wimbo huu ni kitu nilicho nacho. Kila dai ni kitu nilichojaribu. Kila daktari nilyemtaja ni mtu aliyebadilisha maisha yangu kwa kweli.",
+            "<span class=\"strong-text\">Hii si burudani. Hii ni ushahidi.</span>"
+          ]
+        },
+        "whatsNext": {
+          "title": "🚀 Nini Kijacho",
+          "content": [
+            "<span class=\"strong-text\">Ikiwa mmefika hapa, tayari mnauliza maswali sahihi.</span>",
+            "Labda mmepigana na uongo huo huo nilioamini kwa miongo. Labda mmechoka kupigana na miili yenu. Labda mnamuona mtu mnaympenda akinyauka kwa vidonge na kujiuliza kama kuna njia nyingine.",
+            "<span class=\"strong-text\">Ipo.</span>",
+            "<span class=\"strong-text\">Anzeni na madaktari na vitabu nilivyovitaja na kuonyesha katika video.</span> Si kwa sababu ninawaambia, bali kwa sababu waliokoa maisha yangu. Maneno yao yalikuwa ramani yangu ya kutoka gerezani.",
+            "<span class=\"strong-text\">Na hiki ndicho kinakifanya kitofautiane na kila hadithi ya mabadiliko mliyoona:</span>",
+            "<span class=\"strong-text\">Siwauzii chochote. Hakuna mipango, hakuna vinyongezaji, hakuna mafunzo, hakuna mipango ya chakula. Ukweli tu na vitabu vilivyobadilisha maisha yangu.</span>",
+            "<span class=\"strong-text\">Kila tovuti nyingine kama hii inaishia na \"Jiandikishe katika mpango wangu wa $297\" au \"Nunua vinyongezaji vyangu.\" Ninawaambia mwende msomee vitabu vya madaktari ambao wamekuwa wakisema hivi kwa miaka.</span>",
+            "<span class=\"strong-text\">Hiyo tu. Hiyo ndiyo muundo wa biashara wote. Nunueni vitabu vingine. Anzeni kujifunza. Anzeni kuishi.</span>",
+            "<span class=\"strong-text\">Hakuna upuzi. Hakuna ujanja. Hakuna faida kutoka maumivu yenu.</span>",
+            "<span class=\"strong-text\">Ni halisi na halali.</span>",
+            "<span class=\"strong-text\">Someni vitabu. Sikilizeni podcasts. Hojini kila kitu mlichoambiwa kuhusu chakula, afya, na uzee.</span>",
+            "Na kumbukeni: <span class=\"strong-text\">mwili wenu bado unataka kupona.</span> Mnahitaji tu kuacha kuudunga sumu na kuanza kuulisha ukweli.",
+            "<span class=\"strong-text\">Rejeni ushahidi. Ushahidi wote upo hapo.</span>",
+            "<span class=\"strong-text\">Picha. Mabadiliko. Matokeo.</span>",
+            "<span class=\"strong-text\">Hii si nadharia. Hii ni ushahidi.</span>"
+          ]
+        },
+        "closing": {
+          "title": "💖 Ujumbe wa Mwisho",
+          "content": [
+            "<span class=\"strong-text\">Hata kama hii haiwezi kuwa viral, haiwezi kufikia mamilioni, ikiwa inafanya athari moja ya kweli, hiyo inatosha.</span>",
+            "Ikiwa mtu mmoja ataona video hii na kufikiri: <em>\"Subiri... huyu mtu yupo katika miaka ya 50 na amefanya hivi?\"</em> kisha azame zaidi, na kugundua Lustig, Hyman, Bikman, au hata kuanza kusoma vitabu walivyoandika...",
+            "Basi imefanya tofauti. Basi sikufanya kelele tu. <span class=\"strong-text\">Nilifanya mabadiliko.</span>",
+            "Na hiyo ndiyo sababu ilikuwa rahisi kwangu kuunda wimbo huu kwa njia hii, kwa sababu haukulazimishwa. Ulikuja kutoka kwa kitu cha kweli.",
+            "<span class=\"strong-text\">Na ikiwa inawagonga kwa nguvu, ikiwa inasikika zaidi ya mlivyotarajia, hasa kwa wale mnaofahamu ukweli huu... hiyo ndiyo sababu. Kwa sababu haujakuja kutoka hati. Ulikuja kutoka kwangu. Kutoka moyoni mwangu. Kutoka moto wa maisha.</span>",
+            "<span class=\"strong-text\">Hii si tu track. Hii ni USHAHIDI WA MAISHA wa mabadiliko!</span>",
+            "<span class=\"strong-text\">Ukweli unawasubiri. Swali pekee ni: je, mko tayari kwenda 100%?</span>"
+          ],
+          "signature": [
+            "<em>IronRUST</em>",
+            "<em>Ushahidi wa Maisha Kwamba Haikuchelewa</em>"
+          ]
+        }
+      }
+    },
+    "exhibits": {
+      "exhibitA": {
+        "title": "USHAHIDI A: PICHA ZA KABLA",
+        "subtitle": "45 Picha - Kuporomoka",
+        "photoLabel": "Picha ya Kabla",
+        "ageLabel": "(Miaka ya Ujana)"
+      },
+      "exhibitB": {
+        "title": "USHAHIDI B: PICHA ZA BAADA", 
+        "subtitle": "32 Picha - Uponyaji",
+        "photoLabel": "Picha ya Baada",
+        "ageLabel": "(Umri 49-50)"
+      },
+      "exhibitC": {
+        "title": "USHAHIDI C: DAWA ILIYOFICHWA",
+        "subtitle": "958 Picha – Wasicho Kutaka Mwone",
+        "label": {
+          "shop": "🛒 Jinsi Ninavyonunua",
+          "storeWalk": "📷 Kuzunguka Duka",
+          "meat": "🥩 Nyama Halisi Ninayonunua",
+          "seafood": "🐟 Chaguzi za Samaki Safi",
+          "cheese": "🧀 Chizi Ninayoiamini",
+          "yogurt": "🥛 Yoghurt Bora Niliyopata",
+          "eggs": "🥚 Mayai Ninayokula Kila Wakati",
+          "oils": "🛢️ Mafuta Mazuri Nitumayo",
+          "butter": "🧈 Siagi Badala ya Margarine",
+          "fruit": "🍎 Matunda Asili",
+          "berries": "🫐 Tufaha Mbichi",
+          "nuts": "🥜 Njugu na Mbegu",
+          "avocado": "🥑 Parachichi - Mafuta ya Afya",
+          "steak": "🍖 Nyama ya Ng'ombe",
+          "100steak": "🍖 Nyama 100% ya Majani",
+          "liver": "🩸 Ini - Jengo la Virutubisho",
+          "rawMilk": "🥛 Maziwa Ghafi au Kamili",
+          "simpleMeal": "🍽️ Chakula Rahisi cha Nyumbani",
+          "pantry": "📦 Vifaa vya Msingi vya Jikoni",
+          "grill": "🔥 Ukamilifu wa Kuchomea",
+          "breakfast": "🍳 Chakula changu cha Asubuhi",
+          "hydration": "💧 Ninachonywa Kila Siku",
+          "cleanSnack": "🍗 Kitafunio Safi (Kimeandaliwa)",
+          "homemade": "🏡 Kimepikwa Nyumbani",
+          "saturday": "🎯 Ununuzi wa Jumamosi",
+          "tcho": "🍫 Chokoleti Jeusi 85%+"
+        },
+        "description": [
+          "Watu daima waliuliza, \"Basi unakula nini?\" Kwa hivyo nilianza kuandika kila kitu.",
+          "Dawa haikuwahi kuwa katika vidonge au dawa za daktari. Ilikuwa imefichwa mbele yenu - katika sahani yenu.",
+          "Hii hapa: karibu miaka miwili ya chakula halisi. Hakuna kuchuja. Hakuna kukisia. Ushahidi tu."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Kanusho:</span> Sina uhusiano na chapa yoyote inayopendelea katika picha hizi. Sipati malipo yoyote kutoka kwao. Hizi ni tu bidhaa nilizotumia, kulingana na uchaguzi wangu wa kibinafsi wakati huo. Hakuna ufuasi. Hakuna utangazaji. Chakula halisi na uwazi mkamilifu tu.",
+        "photoLabel": "Picha ya Chakula"
+      },
+      "exhibitD": {
+        "title": "USHAHIDI D: VYAKULA VYA SUMU",
+        "subtitle": "323 Picha – Walichowalizia Kuwafanya Wagonjwa",
+        "label": {
+          "sugarDrinks": "🥤 Vinywaji vya Sukari",
+          "cereal": "🌾 Nafaka za Asubuhi (Sumu)",
+          "processedMeat": "🥓 Nyama Zilizochakatwa",
+          "candy": "🍬 Pipi na Vitu Vitamu",
+          "bakery": "🧁 Takataka za Bakery",
+          "chips": "🍟 Chipsi na Vitafunio",
+          "seedOils": "🛢️ Mafuta ya Mbegu",
+          "frozen": "🥶 Vyakula vya Kiwandani Vilivyohifadhiwa",
+          "fastFood": "🍔 Takataka za Chakula cha Haraka",
+          "veganFake": "🌱 Nyama Bandia za Kilishe",
+          "fakeMeat": "🧪 Nyama za Maabara au Bandia",
+          "colorants": "🎨 Rangi za Bandia",
+          "additives": "⚠️ Vihifadhi na Viongezeo",
+          "bread": "🥖 Mkate Uliosafishwa",
+          "iceCream": "🍨 Aiskrimu na Sharubati ya Mahindi",
+          "desserts": "🍰 Vitamu vya Kupindukia",
+          "pizza": "🍕 Pizza ya Duka",
+          "instant": "⏱️ Vyakula vya Papo Hapo",
+          "sauces": "🥫 Mchuzi Uliojaza Sukari",
+          "energyBars": "🧃 Baa za Protini/Nishati",
+          "sportsDrink": "🥵 Vinywaji vya Michezo",
+          "baby": "🍼 Vyakula vya Watoto Vilivyojazwa Sukari",
+          "marketing": "🧠 Lebo za Kudanganya",
+          "cafe": "☕ Vinywaji vya Cafe Vilivyojawa Sukari",
+          "lowFat": "📉 Uongo wa Mafuta Machache",
+          "fakeYogurt": "🍓 Yoghurt Iliyojaa Sukari",
+          "gmo": "🌽 Vitafunio vya Mahindi ya GMO",
+          "diet": "🧪 Bidhaa za Lishe (Sayansi Bandia)",
+          "supplements": "💊 Uongozano wa Vinyongezaji",
+          "microwave": "📡 Takataka za Microwave",
+          "barbecueSauce": "🔥 Mchuzi wa BBQ Uliojawa Sukari"
+        },
+        "description": [
+          "\"100%\" niliiyotaja katika muhtasari unahitaji kufasiriwa — na hiyo ndiyo sababu niliunda sehemu hii. Si kuhusu kufa njaa na kuteseka. Ni kuhusu kuelewa kisicho chakula. Watu wengi hujaribu kuongeza vyakula \"sahihi\" wakati bado wamebaki na vingine vya sumu — na hicho hakifanyi kazi kamwe.<br><br>",
+          "Hii si kuhusu kunakili haswa ninachokula. Ni kuhusu jambo moja: kuondoa sumu ya kimtambo inayowafanya msimame. Mradi mnavyoendelea kula carbohydrates zilizosafishwa, sukari, na takataka za kiwandani, mpo kwenye ndoana. Mnaendelea kulisha ulevezi. Mnaendelea kunaswa katika mzunguko wa insulin.",
+          "Na msidhani kula konzi za blueberry au kutupa \"antioxidants\" juu kutakansela hilo. Mnaweza kula konzi zote na mbegu za chia mnazopendelea — ikiwa hamtoondoi vitu vya sumu, havihusu. Hakuna kinachadobadilika.",
+          "100% inamaanisha mnayaacha kabisa — ili miili yenu iweze hatimaye kurudi mfumo, kupona, na kujiondolewa.<br><br>Sumu ikishaondoka tu ndipo chakula halisi kinaweza kuanza kuwaponya.",
+          "Kumbuka: Nilipiga picha hizi zote katika safari moja kwa duka langu la karibu. Nilifikiri ingeweza kuchukua dakika 15-20. Ilizidi saa moja. Nilikuwa nimesahau kwamba ufereji huu haukuwepo — kwa sababu siendi humo tena. Safari yangu ya kawaida ni U: mboga, nyama, maziwa, nimemaliza. Lakini kutembea katikati ya duka kuliweka wazi — angalau 80%, labda 90%, ni takataka za kiwandani zilizoleta ulevezi. Nilipanza, sikuweza kusimama. Ilikuwa kila mahali. Ikiwa nilipiga picha za kile ninachonunua tu, ingalichukua dakika tano."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">KANUSHO:</span> Sehemu hii inategemea uzoefu wangu binafsi, utafiti, na safari ya afya. Vyakula vilivyopendelewa hapa ni bidhaa ninazochagua kuepuka — kabisa — kulingana na ninachojifunza na jinsi vilioniathiri. Hii si ushauri wa kimatibabu. Mimi si daktari. Siwaambii mnafanya nini. Ninawaonyesha nimefutuapo katika maisha yangu — kwa sababu kilinibadilikia kila kitu. Lebo za \"sumu\" na \"kamwe\" zinaonyesha msimamo wangu binafsi kuhusu vitu hivi. Si kuhusu kushambulia chapa maalum. Ni kuhusu kufunua mifumo — vyakula vya kiwandani vilivyosafishwa, vilivyoleta ulevezi vilivyonifanya mgonjwa na nimesimama. Mnachofanya na habari hiyo ni juu yenu kabisa.",
+        "photoLabel": "Chakula cha Sumu",
+        "warningLabel": "☢️  SUMU 🚫 KAMWE"
+      }
+    },
+    "transcript": {
+      "title": "DAWA WALILIOFICHA",
+      "subtitle": "Nakala Kamili ya Ushahidi", 
+      "description": "Bila kuchuja. Bila kuhariri. Maneno kamili ya \"Dawa Walilioficha - Amkeni!\"",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Kanusho:</span> Kampuni yoyote au bidhaa iliyotajwa katika maneno haya imetumika tu kama mfano wa mifumo ya tasnia pana zaidi. Hakuna kitu hapa kinachokusudia kutenga chapa au chombo kimoja. Hii ni maandamano dhidi ya udanganyifu wa kimfumo - si shambulio la kibinafsi.",
+      "sections": {
+        "doctorsCut": "Kipimo cha Daktari - Kauli ya Ufunguzi",
+        "primaryEvidence": "Ushahidi Mkuu - Udanganyifu", 
+        "declaration": "Tamko la Upinzani",
+        "cancerTestimony": "Ushahidi wa Saratani - Ukweli wa Metabolic",
+        "politicalChallenge": "Changamoto ya Kisiasa - Uwajibikaji wa MAHA",
+        "finalDeclaration": "Tamko la Mwisho la Vita",
+        "closingStatement": "Kauli ya Kufunga",
+        "extendedEvidence": "Ushahidi Uliopanuliwa - Udanganyifu wa Nafaka",
+        "systemicCorruption": "Ufisadi wa Kimfumo - Muundo wa Biashara",
+        "callToAwakening": "Wito wa Kuamka",
+        "finalEvidence": "Ushahidi wa Mwisho - Uthibitisho wa Chakula Halisi"
+      },
+      "lyrics": {
+        "doctorsCut": "Ndiyo,\n\nHII SI WIMBO HII NI USHAHIDI WA MAISHA!\nKwa kila maisha yaliyoharibiwa na chakula cha uongo, sayansi ya uongo, na madaktari walionunuliwa.\nHii ni kwa wale walipata kujaribu kuwafanya wagonjwa...\nTumeamka na tunakuja kwa kasi.",
+        "primaryEvidence": "Walitulisha uongo kutoka kiziwani hadi dharura,\nBomu za sukari katika nafaka zenu kifo kitamu katika chupa.\n\"Kalori ni kalori\" ndiyo, mwambie sayansi,\nWakati wanajenga viti vya bilioni juu ya ukatili wa kimtambo.\n\nLustig alivunja kwanza \"Hiyo kitu ni sumu moja kwa moja.\"\nFructose inapiga ini kama tone ya bourbon, bila onyo.\n\"Kimbia tu uiondoe,\" walisema kwa hivyo mlinywa, mkaamini.\nSasa mna kisukari, mna huzuni, na mmeshindwa.\n\nHyman aliinua bendera \"chakula kinaturua kwa siri,\"\nWakati Kellogg's walipata utajiri kwa kufanya sumu ionekane ya kiafya.\nBikman alitupa ukweli - insulin ni mzimu katika chumba,\nLakini daktari wenu amegandamizwa mnamo '92, anaandika uharibifu.",
+        "declaration": "Siogopi kupiga kelele hii ni uhalifu\nWanakokotoa fedha wakati wanadunga sumu akili zenu!\nHii si bahati mbaya hii ni ugonjwa uliobuniwa!\nTumeamka sasa sikilizeni mlio wetu!\n\nSiogopi kuchukua vita\nKwa mfumo unaolisha saratani kila usiku!\nSisi si ng'ombe zenu sisi si kondoo zenu.\nTumemaliza na uongo wenu sasa tunakimbia mitaani.",
+        "cancerTestimony": "Seyfried alitupa bomu - saratani si hatima.\nHuu ni ukiukaji wa kimtambo mliorata.\nMliharibu seli zetu kwa sukari, mkaua mitochondria safi,\nKisha mkalaumu jeni zetu - hapana, msahau utaratibu huo.\n\nGlucose. Glutamine. Hiyo ndiyo petroli ya juu ya saratani.\nMjooze mnyama. Mkateni kamba. Mwacheni mwali.\nMnauza chemo kama Skittles na mkaiita huduma,\nWakati maganga ya kweli yanaoza, yamezikwa, yamenyangʼanywa.\n\nKufunga kunaua vipele - ukweli, umethbitishwa.\nSemeni hivyo katika ukumbi wa bodi mwone Big Pharma imekasirika.\nWanataka mteseke kuliko kufunga siku moja,\nKwa sababu watu waliopona hawalipi pesa.",
+        "politicalChallenge": "Sasa RFK ana kiti, ana mic, ana usukani\nTrump alimpa nguvu basi deal halisi ni nini?\nMliahidi usafishaji, mapinduzi ya MAHA\nLakini haki iko wapi, si tu suluhu?\n\nMliita Red 40 \"sumu\" ndiyo, basi mwongeze shoka!\nMalizeni mikutano ya waandishi wa habari na muanze kutupa ukweli.\nBobby, msikuwe mzimu katika suti na tai\nTulipigia kura vita si uongo zaidi wa makubaliano.",
+        "finalDeclaration": "Hatuogopi kuwasha kibrit!\nMfunue udanganyifu mchomeni kifurushi!\nLustig, Bikman, Hyman, Means\nMashujaa wa ukweli hawajaimpini mbele ya malkia au wafalme!\n\nHatuogopi kuvunja minyororo\nMashujaa wa kimtambo waliozaliwa kutoka maumivu!\nSaratani. Kisukari. ADHD.\nKila uongo waliouza TUNAPATA UHURU!",
+        "closingStatement": "Hawakutaka mwe wazuri walitaka mwe dhaifu.\nWagonjwa, walevaji, wasiopata hisia, na mlichoka sana kuzungumza.\nLakini tunaona sasa. Kila harakati.\nNa hatutarudi tunavunja.\n\nTWENDE!",
+        "extendedEvidence": "Wakaiita \"nafaka kamili,\" lakini hii ni hadaa,\nMondeni fiberi, ongezeni damu mwone mfumo wenu unaumwa.\nUnga si chakula huu ni wanga uliojificha,\nUnageuka sukari kwa kasi itakayofanya macho yenu yawe giza.\n\nMark Hyman alivunja \"Sukari na wanga, njia moja,\"\nMoja kwa moja kwenda kwenye jehanamu ya insulin na msimbo wa kisukari.\nSi keki tu hii ni sandwich yenu, tosti yenu,\nMnafikiri ni chakula cha afya? Hapana, huu ni mzimu wa kimtambo.\n\nLustig alionyesha sayansi - nafaka zilizosafishwa zinawaka,\nMitochondria inanyongwa, uvimbe unapaa.\nSi \"kalori ni kalori,\" hii ni udanganyifu,\nUnga mweupe unapiga vikali kuliko sukari, unaleta saratani.\n\nMnahisi uchovu? Kiza? Hamwezi kupunguza tumbo?\nSi umri huo, huo ni chakula kilichochakatwa katika matumbo yenu.\nUnga ni sukari tu ukivaa uso wa afya,\nUnaiba njaa yenu, ukiwaweka mahali.",
+        "systemicCorruption": "Calley na Casey Means walisema moja kwa moja bila kurudi nyuma,\n\"Madaktari wanapata faida wakati mko wagonjwa, si wakati mnakula.\"\nWalihamisha chakula cha shule kwa takataka za fluorescent,\nKisha wakawaambia maskini \"hamwezi kumudu\" chakula halisi.\n\nLakini sasa wanauza vinyongezaji, ni nini hilo?\nMnapigana na mfumo au mnatengeneza tu mlo wenu?\nChakula kikuu kinauza udongo wa mafuta ya mbegu na kusema ni \"imeongozwa na busara,\"\nWakati watoto wetu wanafikia ubalehe mapema, na familia zinaharibika.\n\nHii ni ya kimfumo, ni udanganyifu, ni shambulio,\nNa bado mnajuliza kwa nini hamwezi kurudi?\nTufanye bounce!",
+        "callToAwakening": "Mnahisi mmevunjika? Hamjapasuka. Mmeambiwa uongo.\nNa mabilionea wanaocheza Mungu katika maabara yaliyojaa visu.\nKwa pyramid za chakula zilizounuliwa na sera zilizopindwa,\nKwa kofia nyeupe zenye wafuasi walioandikisha afya yenu.\n\nHii si kuhusu lishe hii ni vita kwa mapenzi yenu,\nAmbapo chakula cha uongo kinaua polepole na ukimya unaweza kuua.\nLakini tunavunja ukimya huo, na ukweli katika mishipa yetu,\nHakuna mitego zaidi ya wanga, hakuna minyororo zaidi ya insulin.",
+        "finalEvidence": "Walimtisha mama yenu dhidi ya kuwapa mayai,\nWalisema cholesterol inaua lakini wanavunja miguu yenu.\nStatin asubuhi, Ozempic maisha yote,\nSuluhisho za uongo wakati wananoa visu.\n\nLakini ukweli umetoka sasa - yolk ni mfalme,\nVitamini nyingi za asili, zilizojazwa na mabawa.\nCholine kwa ubongo, protini kwa moto,\nYolk hiyo inawapa nishati mashujaa, si waongo wa kampuni.\n\nWaliifanya nyama kuwa ibilisi, wakasukuma mimea katika masanduku,\nLakini mafuta hayo ya soya yanaua wakati wanapanga hisa.\nBen Bikman alisema msiogope mafuta,\nOgopeni insulin hiyo inayotikisa fimbo.\n\n100% waliojiriwa majani hiyo ndiyo namba,\nAmbapo ng'ombe wanatembea huru, na virutubisho vinalipuka.\nSi sumu ya mashamba iliyojaa nafaka,\nBali chuma, zinki, B12 katika kila mshipa.\n\nProtini inajenga misuli hii ni maisha, hii ni ukarabati,\nLakini wanawaambia watoto wenu nyama nyekundu ni jinamizi?\nHapana!... hiyo ni uoshaji wa ubongo kwenye sahani,\nWakati mtoto 1 kati ya 3 sasa anabeba uzito wa muda mrefu.\n\nTunahitaji nyama ya ng'ombe. Tunahitaji nguvu. Tunahitaji ukweli kwenye uma,\nSi utomvu wa waridi na mafuta ya mbegu yaliyokamatwa gizani.\nNyama nyekundu si muovu ilikuwa dawa,\nKwa nguvu, kwa umakini, kwa mustakabali safi.\n\nKwa hivyo kaangeni mayai hayo, mkangeni ribeye,\nMkuze watoto wenu kwa nguvu, msiache upuzi uruke.\nKwa sababu wakati wanasukuma nafaka zilizojaa udanganyifu,\nTunarejesha afya yetu.\n\nSasa vunjeni mzunguko na pitisheni mayai.\nKwa sababu nimefanya hivi na ninyi ndio mfuatao!"
+      }
+    },
+    "ui": {
+      "navigation": {
+        "first": "⏮ Wa Kwanza",
+        "previous": "◀ Wa Awali", 
+        "next": "Ujaoni ▶",
+        "last": "Wa Mwisho ⏭",
+        "page": "Ukurasa",
+        "of": "wa",
+        "photos": "Picha",
+  		"subtitleNote": "Wasicho Kutaka Mwone"
+      },
+      "modal": {
+        "close": "×",
+        "prevArrow": "◀",
+        "nextArrow": "▶"
+      },
+      "buttons": {
+        "backToMain": "◀ Rudi Msingi"
+      }
+    }
+  }
+}

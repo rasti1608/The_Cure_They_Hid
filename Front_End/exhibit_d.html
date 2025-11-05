@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="exhibits.exhibitD.title">Exhibit D: Toxic Foods</title>
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JXFDK8T9E7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-JXFDK8T9E7');
+    </script>
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: 'Arial Black', 'Helvetica', sans-serif;
+            background: linear-gradient(rgba(222, 44, 31, 0.7), rgba(222, 44, 31, 0.7)), url('shared/background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            min-height: 100vh;
+        }
+
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .back-to-main-top {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: rgba(230, 126, 34, 0.9);
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            z-index: 100;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .back-to-main-top:hover {
+            background: rgba(230, 126, 34, 1);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(230, 126, 34, 0.4);
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            background: rgba(0,0,0,0.3);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 3em;
+            font-weight: 700;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .header p {
+            font-size: 1.4em;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+            letter-spacing: 1px;
+        }
+
+.description-section {
+    font-family: Arial, sans-serif;    /* ← Add this line */
+    font-size: 0.87em;
+    line-height: 1.5;
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    padding: 0 20px;
+    text-align: center;
+    font-weight: 300;
+}
+
+        .disclaimer-box {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 15px auto 20px auto;
+            font-weight: normal;
+            font-size: 0.7em;
+            color: #f5f5f5;
+            text-align: center;
+            max-width: 900px;
+            line-height: 1.4;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .disclaimer-warning {
+            color: #f9ca24;
+            font-weight: bold;
+        }
+
+        /* TOXIC LINK STYLES */
+        .toxic-link {
+            color: #f1c40f !important;
+            text-decoration: underline;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 100;
+            display: inline-block;
+        }
+
+        .toxic-link:hover {
+            color: #f4d03f !important;
+            text-shadow: 0 0 12px rgba(241, 196, 15, 0.8);
+            transform: scale(1.05);
+        }
+
+        /* SIMPLE WIKIPEDIA-STYLE TOOLTIP */
+        .toxic-tooltip {
+            position: fixed;
+            background: #fcf4d4;
+            color: #333;
+            padding: 12px;
+            border-radius: 6px;
+            max-width: 400px;
+            border: 1px solid #ccc;
+            z-index: 10000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            font-size: 11px;
+            line-height: 1.3;
+            display: none;
+            font-family: Arial, sans-serif;
+            pointer-events: none;
+        }
+
+        .toxic-tooltip h4 {
+            color: #d73502;
+            margin: 0 0 8px 0;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* MOBILE MODAL */
+        .toxic-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 20000;
+            display: none;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .toxic-modal-content {
+            background: white;
+            color: #333;
+            padding: 20px;
+            border-radius: 8px;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+            margin-top: 10vh;
+        }
+
+        .toxic-modal-close {
+            position: sticky;
+            top: 0;
+            float: right;
+            margin-bottom: 10px;
+            font-size: 24px;
+            font-weight: bold;
+            cursor: pointer;
+            color: #999;
+            line-height: 1;
+            z-index: 1000;
+            background: white;
+            padding: 10px;
+            border-radius: 0 0 0 10px;
+        }
+
+        .toxic-modal-close:hover {
+            color: #333;
+        }
+
+        .toxic-modal h4 {
+            color: #d73502;
+            margin: 0 0 15px 0;
+            font-size: 18px;
+            padding-right: 30px;
+        }
+
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            background: rgba(0,0,0,0.3);
+            padding: 15px;
+            border-radius: 8px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .page-info {
+            color: white;
+            font-weight: bold;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .nav-button {
+            padding: 10px 15px;
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-button:hover:not(:disabled) {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-1px);
+        }
+
+        .nav-button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .page-input {
+            padding: 8px 12px;
+            background: rgba(255,255,255,0.9);
+            border: none;
+            color: black;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+            width: 60px;
+            text-align: center;
+        }
+
+        .page-input:focus {
+            outline: 2px solid rgba(231, 76, 60, 0.8);
+            background: white;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .gallery-item {
+            background: rgba(0,0,0,0.3);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            cursor: pointer;
+        }
+
+        .gallery-item .info {
+            padding: 10px;
+            text-align: center;
+        }
+
+        .gallery-item .date {
+            font-weight: bold;
+            font-size: 0.95em;
+            opacity: 0.95;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+            letter-spacing: 0.5px;
+        }
+
+        .back-button {
+            display: block;
+            width: 200px;
+            margin: 30px auto;
+            padding: 15px;
+            background: rgba(0,0,0,0.3);
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .back-button:hover {
+            background: rgba(0,0,0,0.5);
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.6);
+        }
+
+        .modal-content {
+            position: relative;
+            margin: auto;
+            display: block;
+            max-width: 90%;
+            max-height: 90%;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: #ff6b6b;
+        }
+
+        .modal-arrows {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            height: 100px;
+            transform: translateY(-50%);
+            pointer-events: none;
+            z-index: 1002;
+        }
+
+        .arrow-left {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.7);
+            color: white;
+            border: 2px solid rgba(255,255,255,0.5);
+            padding: 15px 20px;
+            font-size: 30px;
+            font-weight: bold;
+            border-radius: 50%;
+            cursor: pointer;
+            pointer-events: all;
+            transition: all 0.3s ease;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .arrow-right {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.7);
+            color: white;
+            border: 2px solid rgba(255,255,255,0.5);
+            padding: 15px 20px;
+            font-size: 30px;
+            font-weight: bold;
+            border-radius: 50%;
+            cursor: pointer;
+            pointer-events: all;
+            transition: all 0.3s ease;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .arrow-left:hover, .arrow-right:hover {
+            background: rgba(0,0,0,0.9);
+            border-color: rgba(255,255,255,0.8);
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .arrow-left:disabled, .arrow-right:disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+            transform: translateY(-50%);
+        }
+
+        .footer {
+            background: rgba(0,0,0,0.8);
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9em;
+            color: rgba(255,255,255,0.6);
+            margin-top: 50px;
+        }
+
+        .modal-info {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0,0,0,0.8);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        /* Mobile adjustments */
+        @media (max-width: 767px) {
+            .controls {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+            
+            .nav-buttons {
+                justify-content: center;
+            }
+
+            .toxic-tooltip {
+                max-width: 90vw;
+                left: 5vw !important;
+                right: 5vw !important;
+                transform: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery-container">
+        <a href="index.html" class="back-to-main-top" data-translate="nav.backToMain">← BACK TO MAIN</a>
+        
+        <div class="header">
+            <h1 data-translate="exhibits.exhibitD.title">EXHIBIT D: TOXIC FOODS</h1>
+            <p id="photo-count">314 Photos – What They Fed You to Keep You Sick</p>
+            
+            <div class="description-section" id="description-content">
+                <!-- Description will be loaded via JavaScript -->
+            </div>
+            
+            <div class="disclaimer-box" id="disclaimer-content">
+                <!-- Disclaimer will be loaded via JavaScript -->
+            </div>
+        </div>
+
+        <!-- TOP NAVIGATION WITH ADVANCED CONTROLS -->
+        <div class="controls">
+            <div class="page-info">
+                <span data-translate="ui.navigation.page">Page</span> <span id="currentPage">1</span> <span data-translate="ui.navigation.of">of</span> <span id="totalPages">3</span>
+                (<span data-translate="ui.navigation.photos">Photos</span> <span id="startPhoto">1</span>-<span id="endPhoto">15</span> <span data-translate="ui.navigation.of">of</span> <span id="totalPhotos">314</span>)
+            </div>
+            <div class="nav-buttons">
+                <button class="nav-button" id="firstButton" onclick="goToPage(1)" data-translate="ui.navigation.first">⏮ First</button>
+                <button class="nav-button" id="prevButton" onclick="previousPage()" data-translate="ui.navigation.previous">◀ Previous</button>
+                <input type="number" 
+                       class="page-input" 
+                       id="pageInput" 
+                       min="1" 
+                       value="1"
+                       oninput="handlePageInput(event)"
+                       onkeyup="handlePageInput(event)"
+                       onchange="handlePageInput(event)">
+                <button class="nav-button" id="nextButton" onclick="nextPage()" data-translate="ui.navigation.next">Next ▶</button>
+                <button class="nav-button" id="lastButton" onclick="goToPage(3)" data-translate="ui.navigation.last">Last ⏭</button>
+            </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Photos will be loaded here -->
+        </div>
+
+        <!-- BOTTOM NAVIGATION (IDENTICAL TO TOP) -->
+        <div class="controls">
+            <div class="page-info">
+                <span data-translate="ui.navigation.page">Page</span> <span id="currentPageBottom">1</span> <span data-translate="ui.navigation.of">of</span> <span id="totalPagesBottom">3</span>
+                (<span data-translate="ui.navigation.photos">Photos</span> <span id="startPhotoBottom">1</span>-<span id="endPhotoBottom">15</span> <span data-translate="ui.navigation.of">of</span> <span id="totalPhotosBottom">314</span>)
+            </div>
+            <div class="nav-buttons">
+                <button class="nav-button" id="firstButtonBottom" onclick="goToPage(1)" data-translate="ui.navigation.first">⏮ First</button>
+                <button class="nav-button" id="prevButtonBottom" onclick="previousPage()" data-translate="ui.navigation.previous">◀ Previous</button>
+                <input type="number" 
+                       class="page-input" 
+                       id="pageInputBottom" 
+                       min="1" 
+                       value="1"
+                       oninput="handlePageInput(event)"
+                       onkeyup="handlePageInput(event)"
+                       onchange="handlePageInput(event)">
+                <button class="nav-button" id="nextButtonBottom" onclick="nextPage()" data-translate="ui.navigation.next">Next ▶</button>
+                <button class="nav-button" id="lastButtonBottom" onclick="goToPage(3)" data-translate="ui.navigation.last">Last ⏭</button>
+            </div>
+        </div>
+
+        <a href="index.html" class="back-button" data-translate="ui.buttons.backToMain">◀ Back to Main</a>
+    </div>
+
+    <div class="footer" data-translate="site.copyright">
+        © TheCureTheyHid.com, 2025
+    </div>
+
+    <!-- Modal for image viewing -->
+    <div id="imageModal" class="modal" onclick="closeModal()">
+        <span class="close" onclick="closeModal()" data-translate="ui.modal.close">&times;</span>
+        <img class="modal-content" id="modalImage" onclick="event.stopPropagation()">
+        
+        <div class="modal-arrows">
+            <button class="arrow-left" id="prevModalBtn" onclick="previousModalImage(event)" data-translate="ui.modal.prevArrow">◀</button>
+            <button class="arrow-right" id="nextModalBtn" onclick="nextModalImage(event)" data-translate="ui.modal.nextArrow">▶</button>
+        </div>
+        
+        <div class="modal-info" id="modalInfo">Toxic Food 1</div>
+    </div>
+
+    <!-- Load scripts -->
+    <script src="data/language_system.js"></script>
+    <script src="data/exhibit_d_images.js"></script>
+    
+    <script>
+        let currentPage = 1;
+        let currentModalIndex = 0;
+        const photosPerPage = 15;
+        let totalPages = 1; // Will be calculated when images load
+        
+        // Check if exhibitDImages is loaded
+        if (typeof exhibitDImages === 'undefined') {
+            console.error('exhibitDImages not loaded! Check data/exhibit_d_images.js');
+            // Fallback to empty array to prevent crashes
+            window.exhibitDImages = [];
+        }
+
+		function formatDate(filename) {
+		  const prefix = filename.split('_')[0].toLowerCase();
+		
+		  // Try to match to a known Exhibit D label
+		  const label = languageSystem.getText(`exhibits.exhibitD.label.${prefix}`);
+		  if (label) return label;
+		
+		  // Else fallback to date parsing
+		  if (filename.match(/^\d{8}_\d{6}\.(jpg|mp4)$/)) {
+		    const dateStr = filename.substring(0, 8);
+		    const year = dateStr.substring(0, 4);
+		    const month = dateStr.substring(4, 6);
+		    const day = dateStr.substring(6, 8);
+		
+		    const monthNames = [
+		      "January", "February", "March", "April", "May", "June",
+		      "July", "August", "September", "October", "November", "December"
+		    ];
+		
+		    const monthName = monthNames[parseInt(month, 10) - 1];
+		    return `${monthName} ${parseInt(day, 10)}, ${year}`;
+		  }
+		
+		  // Fallback generic label
+		  return languageSystem.getText('exhibits.exhibitC.photoLabel') || "Food Photo";
+		}
+
+        function loadPage(page) {
+            if (!exhibitDImages || exhibitDImages.length === 0) {
+                console.warn('No images to display');
+                return;
+            }
+            
+            const startIndex = (page - 1) * photosPerPage;
+            const endIndex = Math.min(startIndex + photosPerPage, exhibitDImages.length);
+            const galleryGrid = document.getElementById('galleryGrid');
+            
+            galleryGrid.innerHTML = '';
+
+            for (let i = startIndex; i < endIndex; i++) {
+                const filename = exhibitDImages[i];
+                const galleryItem = document.createElement('div');
+                galleryItem.className = 'gallery-item';
+                
+                const dateLabel = formatDate(filename);
+                const warningLabel = "☢️ <span class='toxic-link'>TOXIC</span> 🚫 NEVER";
+                const label = warningLabel;
+                
+                galleryItem.innerHTML = `
+                    <img src="exhibit-d-toxic-foods/${filename}" 
+                         alt="Toxic Food ${i + 1}" 
+                         onclick="openModal(this.src, ${i})"
+                         onerror="this.parentElement.style.display='none'">
+                    <div class="info">
+                        <div class="date">${label}</div>
+                    </div>
+                `;
+                
+                galleryGrid.appendChild(galleryItem);
+            }
+
+            updatePageInfo(page, startIndex + 1, endIndex);
+            updateNavigationButtons(page);
+            
+            // Initialize toxic tooltips after content is loaded
+            initializeToxicTooltips();
+        }
+
+        function updatePageInfo(page, startPhoto, endPhoto) {
+            totalPages = Math.ceil(exhibitDImages.length / photosPerPage);
+            
+            document.getElementById('currentPage').textContent = page;
+            document.getElementById('totalPages').textContent = totalPages;
+            document.getElementById('startPhoto').textContent = startPhoto;
+            document.getElementById('endPhoto').textContent = endPhoto;
+            document.getElementById('totalPhotos').textContent = exhibitDImages.length;
+            
+            document.getElementById('currentPageBottom').textContent = page;
+            document.getElementById('totalPagesBottom').textContent = totalPages;
+            document.getElementById('startPhotoBottom').textContent = startPhoto;
+            document.getElementById('endPhotoBottom').textContent = endPhoto;
+            document.getElementById('totalPhotosBottom').textContent = exhibitDImages.length;
+            
+            // Update input boxes to show current page
+            document.getElementById('pageInput').value = page;
+            document.getElementById('pageInputBottom').value = page;
+            
+            // Update max value for page inputs
+            document.getElementById('pageInput').max = totalPages;
+            document.getElementById('pageInputBottom').max = totalPages;
+            
+            // Update last buttons
+            document.getElementById('lastButton').onclick = () => goToPage(totalPages);
+            document.getElementById('lastButtonBottom').onclick = () => goToPage(totalPages);
+        }
+
+        function updateNavigationButtons(page) {
+            const firstDisabled = (page === 1);
+            const lastDisabled = (page === totalPages);
+            
+            document.getElementById('firstButton').disabled = firstDisabled;
+            document.getElementById('prevButton').disabled = firstDisabled;
+            document.getElementById('nextButton').disabled = lastDisabled;
+            document.getElementById('lastButton').disabled = lastDisabled;
+            
+            document.getElementById('firstButtonBottom').disabled = firstDisabled;
+            document.getElementById('prevButtonBottom').disabled = firstDisabled;
+            document.getElementById('nextButtonBottom').disabled = lastDisabled;
+            document.getElementById('lastButtonBottom').disabled = lastDisabled;
+        }
+
+        function goToPage(page) {
+            if (page >= 1 && page <= totalPages) {
+                currentPage = page;
+                loadPage(currentPage);
+            }
+        }
+
+        function nextPage() {
+            if (currentPage < totalPages) {
+                currentPage++;
+                loadPage(currentPage);
+            }
+        }
+
+        function previousPage() {
+            if (currentPage > 1) {
+                currentPage--;
+                loadPage(currentPage);
+            }
+        }
+
+        let inputTimeout;
+        function handlePageInput(event) {
+            const inputValue = parseInt(event.target.value);
+            
+            // Clear previous timeout
+            if (inputTimeout) {
+                clearTimeout(inputTimeout);
+            }
+            
+            // If Enter key is pressed, jump immediately
+            if (event.key === 'Enter') {
+                if (inputValue >= 1 && inputValue <= totalPages) {
+                    goToPage(inputValue);
+                }
+                return;
+            }
+            
+            // For typing, wait 1 second before jumping
+            if (inputValue >= 1 && inputValue <= totalPages) {
+                inputTimeout = setTimeout(() => {
+                    goToPage(inputValue);
+                }, 1000);
+            }
+        }
+
+        function openModal(src, index) {
+            currentModalIndex = index;
+            document.getElementById('imageModal').style.display = 'block';
+            document.getElementById('modalImage').src = src;
+            
+            const dateLabel = formatDate(exhibitDImages[index]);
+            const warningLabel = "☢️  TOXIC 🚫 NEVER";
+            const modalLabel = warningLabel;
+            
+            document.getElementById('modalInfo').textContent = modalLabel;
+            
+            document.getElementById('prevModalBtn').disabled = (index === 0);
+            document.getElementById('nextModalBtn').disabled = (index === exhibitDImages.length - 1);
+        }
+
+        function closeModal() {
+            document.getElementById('imageModal').style.display = 'none';
+        }
+
+        function previousModalImage(event) {
+            event.stopPropagation();
+            if (currentModalIndex > 0) {
+                currentModalIndex--;
+                const newSrc = `exhibit-d-toxic-foods/${exhibitDImages[currentModalIndex]}`;
+                document.getElementById('modalImage').src = newSrc;
+                
+                const dateLabel = formatDate(exhibitDImages[currentModalIndex]);
+                const warningLabel = "☢️  TOXIC 🚫 NEVER";
+                const modalLabel = warningLabel;
+                
+                document.getElementById('modalInfo').textContent = modalLabel;
+                
+                document.getElementById('prevModalBtn').disabled = (currentModalIndex === 0);
+                document.getElementById('nextModalBtn').disabled = (currentModalIndex === exhibitDImages.length - 1);
+            }
+        }
+
+        function nextModalImage(event) {
+            event.stopPropagation();
+            if (currentModalIndex < exhibitDImages.length - 1) {
+                currentModalIndex++;
+                const newSrc = `exhibit-d-toxic-foods/${exhibitDImages[currentModalIndex]}`;
+                document.getElementById('modalImage').src = newSrc;
+                
+                const dateLabel = formatDate(exhibitDImages[currentModalIndex]);
+                const warningLabel = "☢️  TOXIC 🚫 NEVER";
+                const modalLabel = warningLabel;
+                
+                document.getElementById('modalInfo').textContent = modalLabel;
+                
+                document.getElementById('prevModalBtn').disabled = (currentModalIndex === 0);
+                document.getElementById('nextModalBtn').disabled = (currentModalIndex === exhibitDImages.length - 1);
+            }
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function(event) {
+            if (document.getElementById('imageModal').style.display === 'block') {
+                if (event.key === 'ArrowLeft') {
+                    previousModalImage(event);
+                } else if (event.key === 'ArrowRight') {
+                    nextModalImage(event);
+                } else if (event.key === 'Escape') {
+                    closeModal();
+                }
+            }
+        });
+
+        // TOXIC TOOLTIP FUNCTIONALITY
+        let tooltipInitialized = false;
+        let currentTooltip = null;
+
+        function initializeToxicTooltips() {
+            const toxicElements = document.querySelectorAll('.toxic-link');
+            console.log('Found toxic elements:', toxicElements.length);
+            
+            if (toxicElements.length === 0) {
+                return;
+            }
+            
+            tooltipInitialized = true;
+            let hideTimeout;
+            
+            toxicElements.forEach((element, index) => {
+                console.log('Setting up tooltip for element', index);
+                
+                // Clean slate - replace element to remove all existing listeners
+                const cleanElement = element.cloneNode(true);
+                element.parentNode.replaceChild(cleanElement, element);
+                
+                // Check if mobile
+                const isMobile = window.innerWidth <= 767;
+                
+                if (isMobile) {
+                    // Mobile: Click to show modal
+                    cleanElement.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        showMobileModal();
+                    });
+                } else {
+                    // Desktop: Click to toggle tooltip, mouse leave with delay to hide
+                    cleanElement.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        
+                        // Toggle behavior: if tooltip exists, hide it; otherwise show it
+                        if (currentTooltip) {
+                            hideSimpleTooltip();
+                        } else {
+                            showSimpleTooltip(e);
+                        }
+                    });
+                    
+                    cleanElement.addEventListener('mouseleave', function() {
+                        // Add small delay before hiding
+                        hideTimeout = setTimeout(() => {
+                            hideSimpleTooltip();
+                        }, 300); // 300ms delay
+                    });
+                    
+                    cleanElement.addEventListener('mouseenter', function() {
+                        // Cancel hide timeout if mouse comes back
+                        if (hideTimeout) {
+                            clearTimeout(hideTimeout);
+                        }
+                    });
+                }
+            });
+        }
+
+        function showSimpleTooltip(e) {
+            console.log('Showing simple tooltip');
+            
+            // Remove any existing tooltip
+            hideSimpleTooltip();
+            
+            const tooltip = document.createElement('div');
+            tooltip.className = 'toxic-tooltip';
+            tooltip.id = 'toxicTooltip';
+            
+            // Get content from language system
+            let content = '';
+            
+            try {
+                if (typeof languageSystem !== 'undefined' && languageSystem.languages && languageSystem.currentLanguage) {
+                    const toxicDef = languageSystem.languages[languageSystem.currentLanguage]?.toxicDefinition;
+                    if (toxicDef && toxicDef.title && toxicDef.content) {
+                        console.log('Using language system data for tooltip');
+                        content = `<h4>${toxicDef.title}</h4>`;
+                        toxicDef.content.forEach(line => {
+                            if (line.trim() === '') {
+                                content += '<div style="margin: 3px 0;"></div>';
+                            } else {
+                                content += `<div style="margin: 2px 0; font-size: 11px;">${line}</div>`;
+                            }
+                        });
+                    }
+                }
+            } catch (error) {
+                console.log('Error getting language data:', error);
+            }
+            
+            // Fallback content if language system fails
+            if (!content) {
+                console.log('Using fallback content for tooltip');
+                content = `
+                    <h4>🔬 TOXIC: Why I Use This Word</h4>
+                    
+                    <div style="margin: 2px 0;">These foods contain compounds that:</div>
+                    <div style="margin: 1px 0; padding-left: 6px;">• Spike insulin repeatedly (metabolic poison)</div>
+                    <div style="margin: 1px 0; padding-left: 6px;">• Create addictive brain chemistry changes</div>
+                    <div style="margin: 1px 0; padding-left: 6px;">• Drive chronic inflammation</div>
+                    <div style="margin: 1px 0; padding-left: 6px;">• Disrupt hormonal balance</div>
+                    <div style="margin: 1px 0; padding-left: 6px;">• Feed cancer cells (glucose + glutamine)</div>
+                    
+                    <div style="margin: 4px 0;">This isn't hyperbole — it's biochemistry.</div>
+                    
+                    <div style="margin: 3px 0;">These foods are not just empty — they're engineered. Flip the label and it looks like a chemistry set: Sodium alginate, maltodextrin, mono- and diglycerides, calcium propionate, TBHQ, titanium dioxide, carrageenan, artificial butter flavor, "natural flavors" — whatever that even means. Why would you eat that? Where in nature did that grow?</div>
+                    
+                    <div style="margin: 3px 0;">Your body treats this stuff like toxins:</div>
+                    <div style="margin: 1px 0; padding-left: 6px;">• Your liver works overtime to process it</div>
+                    <div style="margin: 1px 0; padding-left: 6px;">• Your cells absorb the stress</div>
+                    <div style="margin: 1px 0; padding-left: 6px;">• Your metabolism gradually breaks down</div>
+                    
+                    <div style="margin: 4px 0;">These ultra-processed foods are the primary drivers of modern chronic disease epidemics: Type 2 diabetes, ADHD, Alzheimer's, cardiovascular disease, and cancer rates that have exploded in the last 50 years — and are now hitting younger and younger generations, even kids. These diseases existed before, but never at these catastrophic levels.</div>
+                    
+                    <div style="margin: 3px 0;">That's why I call them toxic. Because that's exactly what they are — and exactly what they do.</div>
+                `;
+            }
+            
+            // Position tooltip
+            let tooltipX = e.clientX + 15;
+            let tooltipY = e.clientY + 15;
+            
+            // Create tooltip first to measure its actual size
+            tooltip.style.cssText = `
+                position: fixed;
+                top: -9999px;
+                left: -9999px;
+                background: #fcf4d4;
+                color: #333;
+                padding: 12px;
+                border-radius: 6px;
+                max-width: 400px;
+                border: 1px solid #ccc;
+                z-index: 10000;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+                font-size: 11px;
+                line-height: 1.3;
+                display: block;
+                font-family: Arial, sans-serif;
+                pointer-events: none;
+                visibility: hidden;
+            `;
+            
+            tooltip.innerHTML = content;
+            document.body.appendChild(tooltip);
+            
+            // Now measure the ACTUAL tooltip size
+            const tooltipRect = tooltip.getBoundingClientRect();
+            const tooltipWidth = tooltipRect.width;
+            const tooltipHeight = tooltipRect.height;
+            
+            // SMART POSITIONING using real measurements
+            // Keep on screen horizontally
+            if (tooltipX + tooltipWidth > window.innerWidth - 10) {
+                tooltipX = e.clientX - tooltipWidth - 15; // Show to the left
+            }
+            
+            // Keep on screen vertically using REAL height
+            if (tooltipY + tooltipHeight > window.innerHeight - 10) {
+                tooltipY = e.clientY - tooltipHeight - 15; // Show above cursor
+            }
+            
+            // Make sure tooltip doesn't go above screen
+            if (tooltipY < 10) {
+                tooltipY = 10;
+            }
+            
+            // Make sure tooltip doesn't go left of screen
+            if (tooltipX < 10) {
+                tooltipX = 10;
+            }
+            
+            // Now position it properly and make it visible
+            tooltip.style.cssText = `
+                position: fixed;
+                top: ${tooltipY}px;
+                left: ${tooltipX}px;
+                background: #fcf4d4;
+                color: #333;
+                padding: 12px;
+                border-radius: 6px;
+                max-width: 400px;
+                border: 1px solid #ccc;
+                z-index: 10000;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+                font-size: 11px;
+                line-height: 1.3;
+                display: block;
+                font-family: Arial, sans-serif;
+                pointer-events: none;
+                visibility: visible;
+            `;
+            currentTooltip = tooltip;
+            
+            console.log('Tooltip shown at:', tooltipX, tooltipY);
+        }
+
+        function hideSimpleTooltip() {
+            if (currentTooltip) {
+                currentTooltip.remove();
+                currentTooltip = null;
+            }
+        }
+
+        function showMobileModal() {
+            console.log('Showing mobile modal');
+            
+            // Remove any existing modal
+            hideMobileModal();
+            
+            const modal = document.createElement('div');
+            modal.className = 'toxic-modal';
+            modal.id = 'toxicModal';
+            
+            // Get full content from language system or use fallback
+            let fullContent = '';
+            
+            try {
+                if (typeof languageSystem !== 'undefined' && languageSystem.languages && languageSystem.currentLanguage) {
+                    const toxicDef = languageSystem.languages[languageSystem.currentLanguage]?.toxicDefinition;
+                    if (toxicDef && toxicDef.title && toxicDef.content) {
+                        fullContent = `<h4>${toxicDef.title}</h4>`;
+                        toxicDef.content.forEach(line => {
+                            if (line.trim() === '') {
+                                fullContent += '<br>';
+                            } else {
+                                fullContent += `<p style="margin: 8px 0; line-height: 1.4;">${line}</p>`;
+                            }
+                        });
+                    }
+                }
+            } catch (error) {
+                console.log('Using fallback content for mobile modal');
+            }
+            
+            if (!fullContent) {
+                fullContent = `
+                    <h4>🔬 TOXIC: Why I Use This Word</h4>
+                    
+                    <p>These foods contain compounds that:</p>
+                    <p>• Spike insulin repeatedly (metabolic poison)<br>
+                    • Create addictive brain chemistry changes<br>
+                    • Drive chronic inflammation<br>
+                    • Disrupt hormonal balance<br>
+                    • Feed cancer cells (glucose + glutamine)</p>
+                    
+                    <p><strong>This isn't hyperbole — it's biochemistry.</strong></p>
+                    
+                    <p>These foods are not just empty — they're engineered. Flip the label and it looks like a chemistry set: Sodium alginate, maltodextrin, mono- and diglycerides, calcium propionate, TBHQ, titanium dioxide, carrageenan, artificial butter flavor, "natural flavors" — whatever that even means. Why would you eat that? Where in nature did that grow?</p>
+                    
+                    <p>Your body treats this stuff like toxins:</p>
+                    <p>• Your liver works overtime to process it<br>
+                    • Your cells absorb the stress<br>
+                    • Your metabolism gradually breaks down</p>
+                    
+                    <p><strong>These ultra-processed foods are the primary drivers of modern chronic disease epidemics</strong>: Type 2 diabetes, ADHD, Alzheimer's, cardiovascular disease, and cancer rates that have exploded in the last 50 years — and are now hitting younger and younger generations, even kids. These diseases existed before, but never at these catastrophic levels.</p>
+                    
+                    <p>That's why I call them <strong>toxic</strong>. Because that's exactly what they are — and exactly what they do.</p>
+                `;
+            }
+            
+            modal.innerHTML = `
+                <div class="toxic-modal-content">
+                    <span class="toxic-modal-close" onclick="hideMobileModal()">&times;</span>
+                    ${fullContent}
+                </div>
+            `;
+            
+            modal.style.display = 'block';
+            document.body.appendChild(modal);
+            
+            // Close on background click
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    hideMobileModal();
+                }
+            });
+            
+            console.log('Mobile modal shown');
+        }
+
+        function hideMobileModal() {
+            const modal = document.getElementById('toxicModal');
+            if (modal) {
+                modal.remove();
+            }
+        }
+
+        // Make functions global for the close button
+        window.hideMobileModal = hideMobileModal;
+
+        // Apply translations and load page
+        async function initializePage() {
+            try {
+                // Initialize language system
+                if (typeof languageSystem !== 'undefined') {
+                    await languageSystem.init();
+                    
+                    // Apply translations to all elements with data-translate attribute
+                    document.querySelectorAll('[data-translate]').forEach(element => {
+                        const key = element.getAttribute('data-translate');
+                        const translation = languageSystem.getText(key);
+                        
+                        if (element.tagName === 'TITLE') {
+                            element.textContent = translation;
+                        } else if (element.innerHTML.includes('<br>')) {
+                            element.innerHTML = translation;
+                        } else {
+                            element.textContent = translation;
+                        }
+                    });
+                    
+                    // Load description
+                    const description = languageSystem.getText('exhibits.exhibitD.description');
+                    if (description && Array.isArray(description)) {
+                        // Process description and add toxic links
+                        const descriptionHtml = description.map(para => {
+                            let processedPara = para;
+                            // Add toxic links only to "toxic" word
+                            processedPara = processedPara.replace(/\btoxic\b/gi, '<span class="toxic-link">toxic</span>');
+                            return `<div>${processedPara}</div>`;
+                        }).join('');
+                        document.getElementById('description-content').innerHTML = descriptionHtml;
+                    }
+                    
+                    // Load disclaimer
+                    const disclaimer = languageSystem.getText('exhibits.exhibitD.disclaimer');
+                    let processedDisclaimer = disclaimer;
+                    // Add toxic links only to "toxic" word
+                    processedDisclaimer = processedDisclaimer.replace(/\btoxic\b/gi, '<span class="toxic-link">toxic</span>');
+                    document.getElementById('disclaimer-content').innerHTML = processedDisclaimer;
+                    
+                    // Update photo count in subtitle
+                    const photoCountText = languageSystem.getText('exhibits.exhibitD.subtitle');
+                    document.getElementById('photo-count').textContent = photoCountText;
+                }
+                
+                // Load first page
+                loadPage(1);
+                
+                console.log('Exhibit D page initialized');
+            } catch (error) {
+                console.error('Error initializing page:', error);
+                // Fallback: load page without translations
+                loadPage(1);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', initializePage);
+    </script>
+</body>
+</html>

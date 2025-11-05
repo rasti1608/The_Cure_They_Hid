@@ -1,0 +1,420 @@
+{
+	"language": {
+	  "code": "en",
+	  "name": "English",
+	  "emoji": "🇺🇸",
+	  "image": "us.png",
+	  "order": 1
+	},
+  "content": {
+    "site": {
+      "title": "The Cure They Hid",
+      "subtitle": "\"This ain't a song, it's a goddamn deposition\"",
+      "description": "This is not entertainment. This is testimony. This is evidence.",
+      "copyright": "© TheCureTheyHid.com, 2025"
+    },
+    "nav": {
+      "backToMain": "← BACK TO MAIN"
+    },
+    "toxicDefinition": {
+      "title": "☢️  TOXIC: Why I Use This Word",
+      "content": [
+        "These foods contain compounds that:",
+        "• Spike insulin repeatedly (<strong>metabolic poison</strong>)",
+        "• Create addictive brain chemistry changes", 
+        "• Drive chronic inflammation",
+        "• Disrupt hormonal balance",
+        "• Feed cancer cells",
+        "",
+        "This isn't hyperbole — it's <strong>biochemistry</strong>.",
+        "",
+        "These foods are not just empty — they're engineered. Flip the label and it looks like a <strong>chemistry set</strong>: Sodium alginate, maltodextrin, mono- and diglycerides, calcium propionate, TBHQ, titanium dioxide, carrageenan, artificial butter flavor, \"natural flavors\" — whatever that even means. Why would you eat that? Where in nature did that grow?",
+        "",
+        "Your body treats this stuff like toxins:",
+        "• Your liver works overtime to process it",
+        "• Your cells absorb the stress", 
+        "• Your metabolism gradually breaks down",
+        "",
+        "<strong>These ultra-processed foods are the primary drivers of modern chronic disease epidemics</strong>: <span style=\"color: #e74c3c;\">Type 2 diabetes, ADHD, Alzheimer's, cardiovascular disease, and cancer rates</span> that have exploded in the last 50 years — and are now hitting younger and younger generations — and now? <strong>NOW THEY'RE TARGETING OUR CHILDREN!</strong> These diseases existed before, but never at these catastrophic levels.",
+        "",
+        "That's why I call them <span style=\"color: #e74c3c;\"><strong>TOXIC</strong></span>. Because that's exactly what they are — and exactly what they do."
+      ]
+    },
+    "home": {
+      "videoSection": {
+        "title": "Supporting Documentation",
+        "description": "The complete deposition explaining how this transformation was achieved and why it matters.",
+        "buttonText": "📋 READ THE MEMORANDUM"
+      },
+      "exhibits": {
+        "title": "Documentary Evidence",
+        "exhibitA": {
+          "title": "EXHIBIT A: BEFORE",
+          "subtitle": "THE DECLINE<br>~45 PHOTOS"
+        },
+        "exhibitB": {
+          "title": "EXHIBIT B: AFTER", 
+          "subtitle": "THE RECOVERY<br>~32 PHOTOS"
+        },
+        "exhibitC": {
+          "title": "EXHIBIT C: FOOD EVIDENCE",
+          "subtitle": "THE HIDDEN CURE<br>~958 PHOTOS"
+        },
+        "exhibitD": {
+          "title": "EXHIBIT D: NEVER TO EAT",
+          "subtitle": "THE LIE THEY FED YOU<br>~323 PHOTOS - ☢️  <span class=\"toxic-link\">TOXIC</span> FOODS"
+        },
+        "note": "These exhibits support the deposition and visually document the transformation achieved by following the principles outlined in the memorandum."
+      },
+      "transcript": {
+        "title": "READ THE FULL DEPOSITION TRANSCRIPT",
+        "description": "Unfiltered. Uncensored. Full lyrics of \"The Cure They Hid - Wake The F🍟🍔🍕 Up!\"",
+        "buttonText": "📄 VIEW TRANSCRIPT"
+      },
+      "feedback": {
+        "title": "FEEDBACK",
+        "text": "Think it's fire? Think it's bullshit? Either way - I want to hear it.<br>📧 <a href=\"mailto:IronRUST@TheCureTheyHid.com\" style=\"color: #e67e22; text-decoration: none;\"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>𝕏 <a href=\"https://x.com/IronRUST_X\" target=\"_blank\" style=\"color: #e67e22; text-decoration: none;\"><strong>@IronRUST_X</strong></a>"
+      }
+    },
+    "memorandum": {
+      "title": "THE CURE THEY HID",
+      "subtitle": "A Living Deposition",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Disclaimer:</span> Just to be clear, I have no affiliation with any of the authors or publishers mentioned. I'm not getting paid, endorsed, or connected in any way. These are simply the books that clicked with me. They made sense. They helped rewire how I see food, health, and truth. I'm not promoting them, I'm just sharing what worked, because it changed everything for me.",
+      "sections": {
+        "whatThis": {
+          "title": "What This Document Is",
+          "content": [
+            "This isn't a typical \"behind the scenes\" story. This is context for anyone who watched the video and thought: <span class=\"strong-text\">\"Who is this guy, and where did this come from?\"</span>",
+            "What you heard wasn't just a song about health and nutrition. <span class=\"strong-text\">It was a deposition of lived experience</span>, the truth earned through lived transformation and not just research, but embodiment. Every line came from lived knowledge, not Google. Every claim was tested in my own body, not a lab.",
+            "If you're here, you probably want to know the real story. Here it is."
+          ]
+        },
+        "truthBehind": {
+          "title": "🔍 The Truth Behind the Song",
+          "content": [
+            "<span class=\"strong-text\">This song wasn't planned.</span>",
+            "When I began my transformation some 2 years ago, music wasn't even on my radar. I didn't know I could create anything like this. The song came later, much later, when I finally had something real to say and discovered I had a way to say it.",
+            "<span class=\"strong-text\">Every name I mention in the song? I lived with their voices for years.</span>",
+            "I didn't research these doctors to name-drop them. I read their books, absorbed their podcasts, and let their wisdom reshape how I think about food, health, and truth. And there could be a lot more to list, but these are the cornerstone of my transformation."
+          ],
+          "booksIntro": "The key books that shaped my transformation (all read long before the idea of a song ever crossed my mind):",
+          "books": [
+            "<span class=\"strong-text\">Metabolical</span> - Dr. Robert Lustig",
+            "<span class=\"strong-text\">Young Forever</span> - Dr. Mark Hyman",
+            "<span class=\"strong-text\">Why We Get Sick</span> - Dr. Ben Bikman",
+            "<span class=\"strong-text\">Good Energy</span> - Casey Means"
+          ],
+          "note": "I'll be honest, I haven't read Cancer as a Metabolic Disease by Dr. Thomas Seyfried, though I've absorbed hours of his interviews and understand his approach.",
+          "conclusion": [
+            "<span class=\"strong-text\">I've listened to possibly some hundreds of hours of all of these great warriors.</span>",
+            "So when I finally sat down to write, the words didn't come from research. They came from <span class=\"strong-text\">within me. From immersion. From lived truth.</span>"
+          ]
+        },
+        "howItBegan": {
+          "title": "🔥 Here's how it all began, the moment that changed everything:",
+          "content": [
+            "It all started with one moment. A podcast that stopped me cold.",
+            "Dr. Mark Hyman was a guest on <em>Tucker Carlson Tonight</em> (Season 3, Episode 29), which aired on Fox Nation sometime in March 2023.",
+            "He looked Tucker in the eye and said something like:",
+            "<em>\"Do you know what the number one driver of cancer is?\"</em><br><em>\"Sugar.\"</em>",
+            "And that was it.<br>That single moment cracked everything open.<br>I'll never forget it.",
+            "He went on to explain that <span class=\"strong-text\">refined carbs, starches, flour, processed grains are no different than sugar.</span> In fact, often worse. <span class=\"strong-text\">To your body, they're all sugar.</span>",
+            "That's when it hit me.<br>I used to think avoiding bread was about looking good.<br>Suddenly I realized, this isn't about vanity.<br>This is about survival.<br>This is about chronic diseases exploding everywhere.<br>This is about cancer.",
+            "That one interview led me to Young Forever, where Hyman repeats it over and over:",
+            "\"Starch is sugar. Starch is sugar. Flour is sugar.\"",
+            "He even pauses in the book to apologize for how often he says it, but then explains it's too important not to.<br>And he's right.<br>I replayed those chapters again and again. It was like someone finally cracked my skull open and poured the truth in.",
+            "But there was another line that hit just as hard: \"Food is not like medicine. Food IS medicine.\"",
+            "That's when everything clicked. This isn't about dieting. This is about healing. This is about using food as the medicine it was always meant to be.",
+            "But that was just the beginning.",
+            "I got obsessed. I started digging deeper into a world I didn't even know existed.",
+            "That led me to Dr. Lustig and his book Metabolical, which exposed two massive truths:",
+            "Food doesn't just affect weight, but it drives almost every chronic disease.",
+            "We've been lied to. Systematically. By the food industry, by corporations, even by parts of the medical system.",
+            "It's not just bad choices. It's engineered confusion. Addictive design. Profit over truth.",
+            "Then came Ben Bikman, the first person who ever truly taught me what insulin is.<br>What it does.<br>Why it matters.<br>And how controlling insulin is the key to everything.<br>There's nobody in the whole universe better on this topic and once you understand it, nothing looks the same again.",
+            "Thomas Seyfried showed me what cancer really is not the mystery we've been told, but a metabolic breakdown.<br>And Casey Means's Good Energy added another perspective on understanding metabolic health.",
+            "Each book.<br>Each doctor.<br>Each truth.<br>It wasn't just learning, it was deprogramming.",
+            "I've listened to many more brilliant voices in this space, but these are the cornerstone thinkers who flipped my entire world.",
+            "Lustig. Hyman. Bikman.<br>Non-negotiable.",
+            "Seyfried belongs too, simply because cancer isn't just bad luck. It's metabolic.",
+            "There are others, and I could name more. But these are the ones that built the foundation I now stand on."
+          ]
+        },
+        "transformation": {
+          "title": "💪 The Transformation",
+          "content": [
+            "<span class=\"strong-text\">I'm turning 51 this August. This transformation didn't happen in my 20s or 30s, but rather it happened in my late 40s.</span>",
+            "<span class=\"strong-text\">The photos speak for themselves:</span>"
+          ],
+          "bulletPoints": [
+            "<span class=\"strong-text\">Before:</span> Throughout my life",
+            "<span class=\"strong-text\">After:</span> 49+"
+          ],
+          "content2": [
+            "<span class=\"strong-text\">These are real photos. Unedited. No filters, no Photoshop. This is me.</span>",
+            "<span class=\"strong-text\">The transformation took less than a year.</span>"
+          ],
+          "noBulletPoints": [
+            "No steroids",
+            "No powders", 
+            "No supplements",
+            "No paid programs",
+            "No \"biohacks\""
+          ],
+          "content3": [
+            "<span class=\"strong-text\">Just real food, cooked at home and the principles these doctors have taught for years.</span>",
+            "<span class=\"strong-text\">This is the first time in my life I've ever had visible abs.</span>",
+            "Not the first since college, not the best I've ever looked, but the <span class=\"strong-text\">first. Ever.</span>",
+            "And I'm in my 50s.",
+            "But it wasn't about chasing a six-pack. That was just the side effect. What changed was my energy, my mind, my relationship to food, my understanding of truth.",
+            "<span class=\"strong-text\">This wasn't a cosmetic shift. It was metabolic rebirth.</span>"
+          ]
+        },
+        "foodLies": {
+          "title": "🍎 The Food Lies and the Real Fix",
+          "content": [
+            "<span class=\"strong-text\">Here's what I learned: You have to go 100%.</span>",
+            "That's the thing nobody tells you. People say I go to extremes, and maybe to them, I do. But honestly, this \"extreme\" is how everyone should be eating.",
+            "Most people are already living in an extreme, just the wrong direction. They call my habits intense while eating seed oils, sugar, grains, and pills like it's normal.",
+            "<span class=\"strong-text\">For years, I was like them.</span> Even when I tried to lose weight or get healthy, and I did, multiple times, but it was constant suffering. Always hungry, always battling food. Because I always left the back door open. Because I didn't understand the principles:"
+          ],
+          "principlesList": [
+            "\"Well... a little bread is okay\"",
+            "\"Just one bite here and there\"",
+            "\"I'm mostly clean, just not completely\""
+          ],
+          "content2": [
+            "But that <em>\"just a little\"</em> is what kept me stuck. Because as long as you're still letting sugar and starch spike your insulin, you're still on the addiction cycle, the spike, the crash, the hunger. Over and over again."
+          ],
+          "quote": "It reminds me of talking to an alcoholic who says: \"Oh I quit, I just have a few shots a day now.\"",
+          "content3": [
+            "That's where I was stuck for years. But once I went completely off the garbage, that's when I finally got free.",
+            "<span class=\"strong-text\">Not just lean. Clear.</span>",
+            "And with that clarity came something I never expected: <span class=\"strong-text\">real satiety.</span> Not the kind that comes from stuffing yourself, but the kind where you're just... good. Satisfied. Balanced. <span class=\"strong-text\">Not hungry all the time.</span>",
+            "Before, I was always fighting food. Always thinking about the next bite. Now? I'm not suffering. I'm not starving. I'm living and still not gaining.",
+            "<span class=\"strong-text\">Your body still wants to grow.</span> You just have to stop poisoning it and start feeding it for what it's actually built to do.",
+            "They tell you once you hit 40 or 50, it's all downhill. \"You can't gain muscle anymore.\" \"It's too late.\" \"Just focus on maintaining.\"",
+            "<span class=\"strong-text\">THAT'S BULLSHIT!</span>",
+            "I've built more muscle in my back, arms, and chest in the last 18-24 months than I did in the last 20 years."
+          ]
+        },
+        "rage": {
+          "title": "🔥 The Rage That Sparked It",
+          "content": [
+            "<span class=\"strong-text\">What made me finally need to write this song wasn't theory. It was pain.</span>",
+            "<span class=\"strong-text\">Watching my parents fade.</span>",
+            "Both in their 70s. My dad is overweight, type 2 diabetes, colon cancer survivor. My mom headed down the same path.",
+            "<span class=\"strong-text\">Ten pills, three times a day. Each.</span>",
+            "They believe that's just aging, still think I'm the extreme one, but I'm the one who walks, who moves, who lives.",
+            "<span class=\"strong-text\">My mom has lost around 40 pounds recently, and not because I coached her, but because she started paying attention. They both did. Slowly, they've begun listening to what I'm saying, seeing how I live, and making small changes of their own. Got them both walking instead of driving one block. But more importantly, they've started watching what they put in their mouth.</span> Not perfectly. Not fully. But it's starting. And that's everything. Just realizing that <span class=\"strong-text\">food is the foundation - that what you eat matters more than anything else - is already a huge win.</span> Whether they follow it all the way or not, at least now they see it.",
+            "<span class=\"strong-text\">But the truth?</span> It's still like trying to pull someone out of a sinking boat who's already accepted drowning.",
+            "<span class=\"strong-text\">That's what finally lit the fire.</span> Because I'm not just angry for myself. I'm angry for everyone who's been lied to.",
+            "It's millions of people who are told: <em>\"This is just what getting old looks like.\"</em>",
+            "<span class=\"strong-text\">No. It's not.</span>",
+            "And that's why I wrote the song. Not because I had a plan. Not because I wanted attention. Because I was fucking furious and I had nowhere else to put the fire."
+          ]
+        },
+        "whyDeposition": {
+          "title": "⚖️ Why This Song Isn't a Song, but It's a Deposition",
+          "content": [
+            "<span class=\"strong-text\">I could have made this about anything.</span>",
+            "And most likely, I will.",
+            "There's so much more I see in this world, in this system, in myself - that needs to be said.",
+            "But this one chose me.",
+            "<span class=\"strong-text\">Because I'm not just quoting science. I am the result of it.</span>",
+            "Every line in this song is something I lived. Every claim is something I tested. Every doctor I mention is someone who literally changed my life.",
+            "<span class=\"strong-text\">This isn't entertainment. It's testimony.</span>"
+          ]
+        },
+        "whatsNext": {
+          "title": "🚀 What's Next",
+          "content": [
+            "<span class=\"strong-text\">If you made it this far, you're already asking the right questions.</span>",
+            "Maybe you've been struggling with the same lies I believed for decades. Maybe you're tired of fighting your own body. Maybe you're watching someone you love fade away on pills and wondering if there's another way.",
+            "<span class=\"strong-text\">There is.</span>",
+            "<span class=\"strong-text\">Start with the doctors and books I mention and show in the video.</span> Not because I'm telling you to, but because they saved my life. Their words became my roadmap out of the cage.",
+            "<span class=\"strong-text\">And here's what makes this different from every other transformation story you've seen:</span>",
+            "<span class=\"strong-text\">I'm not selling you anything. No programs, no supplements, no coaching, no meal plans. Just the truth and the books that changed my life.</span>",
+            "<span class=\"strong-text\">Every other site like this ends with \"Sign up for my $297 program\" or \"Buy my supplement stack.\" I'm telling you to go read books by doctors who've been saying this for years.</span>",
+            "<span class=\"strong-text\">That's it. That's the whole business model. Buy some books. Start learning. Start living.</span>",
+            "<span class=\"strong-text\">No bullshit. No gimmicks. No profit from your pain.</span>",
+            "<span class=\"strong-text\">It's real and authentic.</span>",
+            "<span class=\"strong-text\">Read the books. Listen to the podcasts. Question everything you've been told about food, health, and aging.</span>",
+            "And remember: <span class=\"strong-text\">your body still wants to heal.</span> You just have to stop poisoning it and start feeding it truth.",
+            "<span class=\"strong-text\">Revisit the exhibits. The proof is all there.</span>",
+            "<span class=\"strong-text\">The photos. The transformation. The results.</span>",
+            "<span class=\"strong-text\">This isn't theory. It's evidence.</span>"
+          ]
+        },
+        "closing": {
+          "title": "💖 Closing Message",
+          "content": [
+            "<span class=\"strong-text\">Even if this never goes viral, never reaches millions, if it makes one real impact, that's enough.</span>",
+            "If one person sees this video and thinks: <em>\"Wait... this guy's in his 50s and did this?\"</em> and then goes deeper, and discovers Lustig, Hyman, Bikman, or even starts reading the books they've written...",
+            "Then it made a difference. Then I didn't just make noise. <span class=\"strong-text\">I made change.</span>",
+            "And that's why it was so easy for me to create this song the way it is, because it wasn't forced. It came from something real.",
+            "<span class=\"strong-text\">And if it hits you hard, if it resonates more than you expected, especially for those who already know this truth… that's why. Because it didn't come from a script. It came from me. From my heart. From lived fire.</span>",
+            "<span class=\"strong-text\">This isn't just a track. It's a GODDAMN DEPOSITION of transformation!</span>",
+            "<span class=\"strong-text\">The truth is waiting for you. The only question is: are you ready to go 100%?</span>"
+          ],
+          "signature": [
+            "<em>IronRUST</em>",
+            "<em>Living Proof That It's Never Too Late</em>"
+          ]
+        }
+      }
+    },
+    "exhibits": {
+      "exhibitA": {
+        "title": "EXHIBIT A: BEFORE PHOTOS",
+        "subtitle": "45 Photos - The Decline",
+        "photoLabel": "Before Photo",
+        "ageLabel": "(My Younger Years)"
+      },
+      "exhibitB": {
+        "title": "EXHIBIT B: AFTER PHOTOS", 
+        "subtitle": "32 Photos - The Recovery",
+        "photoLabel": "After Photo",
+        "ageLabel": "(Age 49-50)"
+      },
+      "exhibitC": {
+        "title": "EXHIBIT C: THE HIDDEN CURE",
+        "subtitle": "958 Photos – What They Don't Want You to See",
+	    "label": {
+		"shop": "🛒 How I Shop",
+		"storeWalk": "📷 Grocery Walkthrough",
+		"meat": "🥩 Real Meat I Buy",
+		"seafood": "🐟 Clean Seafood Choices",
+		"cheese": "🧀 Cheese I Trust",
+		"yogurt": "🥛 Best Yogurt I Found",
+		"eggs": "🥚 Eggs I Always Eat",
+		"oils": "🛢️ Good Oils I Use",
+		"butter": "🧈 Butter Over Margarine",
+		"fruit": "🍎 Natural Fruit",
+		"berries": "🫐 Fresh Berries",
+		"nuts": "🥜 Nuts & Seeds",
+		"avocado": "🥑 Avocado – Healthy Fat",
+		"steak": "🍖 Steak",
+		"100steak": "🍖 100% Grass-Fed Steak",
+		"liver": "🩸 Liver - Nutrient Powerhouse",
+		"rawMilk": "🥛 Raw or Whole Milk",
+		"simpleMeal": "🍽️ Simple Home Meal",
+		"pantry": "📦 My Pantry Essentials",
+		"grill": "🔥 Grilled Perfection",
+		"breakfast": "🍳 My Real Breakfast",
+		"hydration": "💧 What I Drink Daily",
+		"cleanSnack": "🍗 Clean Snack (Homemade)",
+		"homemade": "🏡 Cooked at Home",
+		"saturday": "🎯 Saturday Grocery Haul",
+		"tcho": "🍫 85%+ Dark Chocolate"
+	    },        
+        "description": [
+          "People always asked, \"So what do you eat?\" So I started documenting everything.",
+          "The cure was never in pills or prescriptions. It was hiding in plain sight — on your plate.",
+          "This is it: nearly two years of real meals. No filters. No guesswork. Just proof."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Disclaimer:</span> I am not affiliated with any of the brands shown in these photos. I receive zero compensation from them. These are just products I happened to use, based on my own choices at the time. No sponsorships. No promotions. Just real food and full transparency.",
+        "photoLabel": "Food Photo"
+      },
+      "exhibitD": {
+        "title": "EXHIBIT D: TOXIC FOODS",
+        "subtitle": "323 Photos – What They Fed You to Keep You Sick",
+	    "label": {
+	      "sugarDrinks": "🥤 Sugary Drinks",
+	      "cereal": "🌾 Breakfast Cereals (Toxic)",
+	      "processedMeat": "🥓 Processed Meats",
+	      "candy": "🍬 Candy & Sweets",
+	      "bakery": "🧁 Bakery Junk",
+	      "chips": "🍟 Chips & Snacks",
+	      "seedOils": "🛢️ Seed Oils",
+	      "frozen": "🥶 Frozen Processed Foods",
+	      "fastFood": "🍔 Fast Food Garbage",
+	      "veganFake": "🌱 Fake Vegan Meat",
+	      "fakeMeat": "🧪 Lab-Grown or Fake Meat",
+	      "colorants": "🎨 Artificial Colors",
+	      "additives": "⚠️ Preservatives & Additives",
+	      "bread": "🥖 Refined Bread",
+	      "iceCream": "🍨 Ice Cream with Corn Syrup",
+	      "desserts": "🍰 Ultra-Sweet Desserts",
+	      "pizza": "🍕 Store-Bought Pizza",
+	      "instant": "⏱️ Instant Meals",
+	      "sauces": "🥫 Hidden Sugar Sauces",
+	      "energyBars": "🧃 Protein/Energy Bars",
+	      "sportsDrink": "🥵 Sports Drinks",
+	      "baby": "🍼 Sugar-Laced Baby Foods",
+	      "marketing": "🧠 Deceptive Labels",
+	      "cafe": "☕ Sugary Café Drinks",
+	      "lowFat": "📉 Low-Fat Lies",
+	      "fakeYogurt": "🍓 Yogurt Full of Sugar",
+	      "gmo": "🌽 GMO Corn-Based Snacks",
+	      "diet": "🧪 Diet Products (Fake Science)",
+	      "supplements": "💊 Supplement Hype",
+	      "microwave": "📡 Microwaveable Garbage",
+	      "barbecueSauce": "🔥 BBQ Sauce Loaded with Sugar"
+	    },        
+		  "description": [
+		    "The \"100%\" I mentioned in the memorandum needs clarification — and that's why I created this section. It's not about starving and suffering. It's about understanding what NOT to eat. A lot of people focus on trying to add the \"right\" foods while still keeping some of the toxic ones — and that never works.<br><br>",
+		    "This isn't about copying exactly what I eat. It's about one thing: removing the metabolic poison that keeps you stuck. As long as you're still eating refined carbs, sugar, and ultra-processed garbage, you're on the hook. You're still feeding the addiction. You're still trapped in the insulin cycle.",
+		    "And don't think eating a handful of blueberries or throwing some \"antioxidants\" on top will cancel it out. You can eat all the berries and chia seeds you want — if you don't remove the toxic stuff, it doesn't matter. Nothing changes.",
+		    "100% means you fully cut this stuff out — so your body can finally reset, recover, and break free.<br><br>Only once the poison is gone can real food start to heal you.",
+		    "Note: I took all these photos in one trip to my local grocery store. I thought it might take 15–20 minutes. It turned into over an hour. I had forgotten these aisles even existed — because I never go down them anymore. My usual trip is a U-shape: vegetables, meat, dairy, done. But walking through the center of the store made it clear — at least 80%, maybe 90%, is ultra-processed, addictive garbage. Once I started, I couldn't stop. It was everywhere. If I only photographed what I actually buy, it would've taken five minutes."
+		  ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">DISCLAIMER:</span> This section is based on my personal experience, research, and health journey. The foods shown here are products I personally choose to avoid — completely — based on what I've learned and how they affected me. This is not medical advice. I'm not a doctor. I'm not telling you what you must do. I'm showing you what I've removed from my life — because it changed everything for me. The labels \"toxic\" and \"never\" reflect my personal position on these items. It's not about attacking specific brands. It's about exposing patterns — ultra-processed, refined, addictive foods that kept me sick and stuck. What you choose to do with that information is entirely up to you.",
+        "photoLabel": "Toxic Food",
+        "warningLabel": "☢️  TOXIC 🚫 NEVER"
+      }
+    },
+    "transcript": {
+      "title": "THE CURE THEY HID",
+      "subtitle": "Full Deposition Transcript", 
+      "description": "Unfiltered. Uncensored. Complete lyrics of \"The Cure They Hid - Wake The Fuck Up!\"",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Disclaimer:</span> Any company or product mentioned in these lyrics is used solely as an example of broader industry patterns. Nothing here is meant to single out one brand or entity. This is a protest against systemic deception — not a personal attack.",
+      "sections": {
+        "doctorsCut": "Doctor's Cut - Opening Statement",
+        "primaryEvidence": "Primary Evidence - The Deception", 
+        "declaration": "Declaration of Resistance",
+        "cancerTestimony": "Cancer Testimony - Metabolic Truth",
+        "politicalChallenge": "Political Challenge - MAHA Accountability",
+        "finalDeclaration": "Final Declaration of War",
+        "closingStatement": "Closing Statement",
+        "extendedEvidence": "Extended Evidence - The Grain Deception",
+        "systemicCorruption": "Systemic Corruption - The Business Model",
+        "callToAwakening": "Call to Awakening",
+        "finalEvidence": "Final Evidence - Real Food Vindication"
+      },
+      "lyrics": {
+        "doctorsCut": "Yeah,\n\nTHIS AIN'T A SONG IT'S A GODDAMN DEPOSITION!\nFor every life wrecked by fake food, fake science, and bought-out physicians.\nThis is for the ones they tried to keep sick...\nWe fuckin' woke up and we're comin' quick.",
+        "primaryEvidence": "They fed us lies from the cradle to the ER,\nSugar bombs in your cereal sweet death in a jar.\n\"A calorie's a calorie\" yeah, tell that to science,\nWhile they built billion-dollar thrones on metabolic violence.\n\nLustig broke it first \"That shit's straight poison.\"\nFructose hits the liver like a bourbon drip, no warnin'.\n\"Just run it off,\" they said so you drank it, believed it.\nNow you're diabetic, depressed, and defeated.\n\nHyman raised the flag \"food's killing us stealthy,\"\nWhile Kellogg's got rich makin' poison look healthy.\nBikman dropped the truth insulin's the ghost in the room,\nBut your doc's stuck in '92, scribblin' doom.",
+        "declaration": "I'm not afraid to scream it's a crime\nThey cash checks while they poison your mind!\nThis ain't bad luck it's engineered disease!\nWe're wide the fuck up now hear us scream!\n\nI'm not afraid to take the fight\nTo the system feeding cancer every goddamn night!\nWe ain't your cattle we ain't your sheep.\nWe done with your lies now we runnin' the streets.",
+        "cancerTestimony": "Seyfried dropped the bomb cancer ain't fate.\nIt's a metabolic collapse you helped orchestrate.\nYou nuked our cells with sugar, killed the mitochondria clean,\nThen blamed our genes nah, fuck that routine.\n\nGlucose. Glutamine. That's cancer's high-octane.\nStarve the beast. Cut the cord. Drop the flame.\nYou sell chemo like Skittles and call it care,\nWhile real cures rot, buried, stripped bare.\n\nFasting kills tumors facts, it's proven.\nSay that in the boardroom watch Big Pharma fumin'.\nThey'd rather you suffer than fast for a day,\n'Cause healed-up people don't make them pay.",
+        "politicalChallenge": "Now RFK's got the chair, the mic, the wheel\nTrump handed him power so what's the real deal?\nYou promised the purge, the MAHA revolution\nBut where's the justice, not just resolution?\n\nCalled Red 40 \"poison\" yeah, so swing the axe!\nStop press conferencin' and start droppin' facts.\nBobby, don't turn ghost in a suit and tie\nWe voted for war not more compromise lies.",
+        "finalDeclaration": "We ain't afraid to light the match!\nExpose the fraud burn the batch!\nLustig, Bikman, Hyman, Means\nTruth warriors ain't kneelin' to queens or kings!\n\nWe ain't afraid to snap the chain\nMetabolic warriors born from pain!\nCancer. Diabetes. ADHD.\nEvery fuckin' lie they sold we BREAK FREE!",
+        "closingStatement": "They never wanted you well they wanted you weak.\nSick, addicted, numb, and too tired to speak.\nBut we see it now. Every fuckin' move.\nAnd we ain't goin' back we're breakin' through.\n\nLET'S FUCKING GO!",
+        "extendedEvidence": "They called it \"whole grain,\" but it's a fuckin' trick,\nStrip the fiber, spike the blood watch your system get sick.\nFlour ain't food it's starch in disguise,\nTurns to sugar so fast, it'll black out your eyes.\n\nMark Hyman broke it down \"Sugar and starch, same road,\"\nLeadin' straight to insulin hell and a diabetic code.\nIt's not just cake it's your sandwich, your toast,\nYou think it's health food? Nah, it's the metabolic ghost.\n\nLustig showed the science refined grains ignite,\nMitochondria choke, inflammation takes flight.\nIt's not \"a calorie is a calorie,\" that's a fuckin' con,\nWhite flour hits harder than sugar, carryin' cancer along.\n\nYou feel tired? Foggy? Can't lose the gut?\nThat ain't age, that's processed food in your gut.\nFlour's just sugar wearin' a healthy face,\nHijackin' your hunger, keepin' you in place.",
+        "systemicCorruption": "Calley & Casey Means said it straight no retreat,\n\"Doctors profit when you're sick, not when you eat.\"\nThey lobbied school lunches with fluorescent crap,\nThen told us poor folks \"can't afford\" a real snack.\n\nBut now they're selling supplements, what's the deal?\nAre you fighting the system or just making your meal?\nBig food sell seed oil sludge and say it's \"balanced and smart,\"\nWhile our kids hit puberty young, and families fall apart.\n\nIt's systemic, it's rigged, it's a goddamn attack,\nAnd you're still wonderin' why you can't bounce back?\nLet's GET bounce!",
+        "callToAwakening": "You feel broken? You ain't. You been betrayed.\nBy billionaires playin' God in a lab full of blade.\nBy food pyramids bought and policies twisted,\nBy white coats with sponsors they got your health enlisted.\n\nThis ain't about diet it's war for your will,\nWhere fake food kills slow and the silence can kill.\nBut we're breakin' that silence, with truth in our veins,\nNo more starch traps, no more insulin chains.",
+        "finalEvidence": "They scared your mom outta feedin' you eggs,\nSaid cholesterol kills but they're breakin' your legs.\nStatin for breakfast, Ozempic for life,\nFake fixes while they sharpen the knife.\n\nBut the truth's out now yolks are kings,\nNature's multivitamin, packed with wings.\nCholine for the brain, protein for the fire,\nThat yolk fuels warriors, not corporate liars.\n\nThey demonized meat, pushed plants in a box,\nBut those soy oils kill while they line up stocks.\nBen Bikman said it don't fear the fat,\nFear the fuckin' insulin that's swingin' the bat.\n\n100% grass-fed that's the code,\nWhere cows roam free, and nutrients explode.\nNot feedlot poison pumped with grain,\nBut iron, zinc, B12 in every vein.\n\nProtein builds muscle it's life, it's repair,\nBut they tell your kids red meat's a nightmare?\nNah!... that's brainwash on a plate,\nWhile 1 in 3 kids now carry chronic weight.\n\nWe need steak. We need power. We need truth on a fork,\nNot pink goo and seed oil pressed in the dark.\nRed meat ain't the villain it's been the cure,\nFor strength, for focus, for a future that's pure.\n\nSo fry those eggs, sear that ribeye,\nRaise your kids strong, don't let the bullshit fly.\n'Cause while they push cereals laced with deceit,\nWe're reclaiming our health.\n\nNow go break the cycle and pass the fucken' eggs.\nBecause I have done it and you will be the next!"
+      }
+    },
+    "ui": {
+      "navigation": {
+        "first": "⏮ First",
+        "previous": "◀ Previous", 
+        "next": "Next ▶",
+        "last": "Last ⏭",
+        "page": "Page",
+        "of": "of",
+        "photos": "Photos",
+        "subtitleNote": ""
+      },
+      "modal": {
+        "close": "×",
+        "prevArrow": "◀",
+        "nextArrow": "▶"
+      },
+      "buttons": {
+        "backToMain": "◀ Back to Main"
+      }
+    }
+  }
+}

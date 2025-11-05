@@ -1,0 +1,6 @@
+desktop.ini 
+settings.xml 
+logs/ 
+*.log 
+~$*.docx 
+Untitled_cfm.cfm 

@@ -1,0 +1,420 @@
+{
+	"language": {
+	  "code": "ro",
+	  "name": "Română",
+	  "emoji": "🇷🇴",
+	  "image": "ro.png",
+	  "order": 14
+	},
+  "content": {
+    "site": {
+      "title": "Leacul Pe Care L-Au Ascuns",
+      "subtitle": "\"Asta nu-i cântec, e o mărturie de rahat\"",
+      "description": "Asta nu-i divertisment. E mărturie. Sunt dovezi.",
+      "copyright": "© TheCureTheyHid.com, 2025"
+    },
+    "nav": {
+      "backToMain": "← ÎNAPOI LA PAGINA PRINCIPALĂ"
+    },
+    "toxicDefinition": {
+      "title": "☢️ TOXIC: De Ce Folosesc Cuvântul Ăsta",
+      "content": [
+        "Mâncărurile astea conțin compuși care:",
+        "• Fac insulina să crească repetat (<strong>otravă metabolică</strong>)",
+        "• Creează schimbări chimice în creier care provoacă dependență", 
+        "• Conduc inflamația cronică",
+        "• Perturbă echilibrul hormonal",
+        "• Hrănesc celulele canceroase",
+        "",
+        "Asta nu-i exagerare — e <strong>biochimie</strong>.",
+        "",
+        "Mâncărurile astea nu sunt doar goale — sunt proiectate. Întoarce eticheta și arată ca un <strong>set de chimie</strong>: Alginat de sodiu, maltodextrină, mono- și digliceride, propionat de calciu, TBHQ, dioxid de titan, caragenan, aromă artificială de unt, \"arome naturale\" — orice ar însemna asta. De ce ai mânca chestia asta? Unde în natură a crescut?",
+        "",
+        "Corpul tău tratează rahatul ăsta ca toxine:",
+        "• Ficatul tău lucrează peste program să proceseze",
+        "• Celulele tale absorb stresul", 
+        "• Metabolismul tău se descompune treptat",
+        "",
+        "<strong>Mâncărurile ultraprocessate astea sunt principalii motori ai epidemiilor moderne de boli cronice</strong>: <span style=\"color: #e74c3c;\">Diabet tip 2, ADHD, Alzheimer, boli cardiovasculare și ratele de cancer</span> care au explodat în ultimii 50 de ani — și acum lovesc generații din ce în ce mai tinere — și acum? <strong>ACUM ȚINTESC COPIII NOȘTRI!</strong> Bolile astea existau înainte, dar niciodată la nivelurile catastrofale astea.",
+        "",
+        "De aia le numesc <span style=\"color: #e74c3c;\"><strong>TOXICE</strong></span>. Pentru că asta sunt exact — și exact asta fac."
+      ]
+    },
+    "home": {
+      "videoSection": {
+        "title": "Documentație de Susținere",
+        "description": "Mărturia completă care explică cum s-a realizat această transformare și de ce contează.",
+        "buttonText": "📋 CITEȘTE MEMORANDUMUL"
+      },
+      "exhibits": {
+        "title": "Dovezi Documentare",
+        "exhibitA": {
+          "title": "DOVADA A: ÎNAINTE",
+          "subtitle": "DECLINUL<br>~45 FOTOGRAFII"
+        },
+        "exhibitB": {
+          "title": "DOVADA B: DUPĂ", 
+          "subtitle": "RECUPERAREA<br>~32 FOTOGRAFII"
+        },
+        "exhibitC": {
+          "title": "DOVADA C: DOVEZI ALIMENTARE",
+          "subtitle": "LEACUL ASCUNS<br>~958 FOTOGRAFII"
+        },
+        "exhibitD": {
+          "title": "DOVADA D: NICIODATĂ SĂ MĂNÂNCI",
+          "subtitle": "MINCIUNA CU CARE TE-AU HRĂNIT<br>~323 FOTOGRAFII - ☢️ <span class=\"toxic-link\">TOXICE</span> MÂNCĂRURI"
+        },
+        "note": "Aceste dovezi susțin mărturisirea și documentează vizual transformarea realizată prin urmarea principiilor din memorandum."
+      },
+      "transcript": {
+        "title": "CITEȘTE TRANSCRIEREA COMPLETĂ A MĂRTURIEI",
+        "description": "Nefiltrat. Necenzurat. Versurile complete ale \"Leacul Pe Care L-Au Ascuns - Trezește-Te Odată!\"",
+        "buttonText": "📄 VEZI TRANSCRIEREA"
+      },
+"feedback": {
+  "title": "FEEDBACK",
+  "text": "Crezi că e grozav? Crezi că e căcat? Oricum - vreau să aud.<br>📧 <a href=\"mailto:IronRUST@TheCureTheyHid.com\" style=\"color: #e67e22; text-decoration: none;\"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>𝕏 <a href=\"https://x.com/IronRUST_X\" target=\"_blank\" style=\"color: #e67e22; text-decoration: none;\"><strong>@IronRUST_X</strong></a>"
+}
+    },
+    "memorandum": {
+      "title": "LEACUL PE CARE L-AU ASCUNS",
+      "subtitle": "O Mărturie Vie",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Precizare:</span> Ca să fie clar, nu am nicio afiliere cu autorii sau editorii menționați. Nu sunt plătit, susținut sau conectat în vreun fel. Astea sunt pur și simplu cărțile care m-au prins. Au avut sens. M-au ajutat să-mi reprogramez cum văd mâncarea, sănătatea și adevărul. Nu le promovez, doar împărtășesc ce a funcționat, pentru că mi-a schimbat totul.",
+      "sections": {
+        "whatThis": {
+          "title": "Ce Reprezintă Acest Document",
+          "content": [
+            "Nu e o poveste tipică \"din culise\". E context pentru oricine a văzut videoul și s-a gândit: <span class=\"strong-text\">\"Cine e tipul ăsta și de unde a ieșit?\"</span>",
+            "Ce ați auzit nu era doar un cântec despre sănătate și nutriție. <span class=\"strong-text\">Era o mărturie din experiență trăită</span>, adevărul câștigat prin transformare trăită, nu doar cercetare, ci întruchipare. Fiecare vers a venit din cunoștințe trăite, nu de pe Google. Fiecare afirmație a fost testată în propriul meu corp, nu într-un laborator.",
+            "Dacă sunteți aici, probabil vreți să știți povestea adevărată. Iată-o."
+          ]
+        },
+        "truthBehind": {
+          "title": "🔍 Adevărul Din Spatele Cântecului",
+          "content": [
+            "<span class=\"strong-text\">Cântecul ăsta nu a fost plănuit.</span>",
+            "Când mi-am început transformarea acum vreo 2 ani, muzica nici nu era pe radarul meu. Nu știam că pot crea așa ceva. Cântecul a venit mai târziu, mult mai târziu, când în sfârșit aveam ceva real de spus și am descoperit că am o cale să o spun.",
+            "<span class=\"strong-text\">Fiecare nume pe care îl menționez în cântec? Am trăit cu vocile lor ani întregi.</span>",
+            "Nu i-am cercetat pe doctorii ăștia ca să-i menționez. Le-am citit cărțile, le-am absorbit podcasturile și am lăsat înțelepciunea lor să-mi remodeleze cum gândesc despre mâncare, sănătate și adevăr. Și ar putea fi mult mai mulți de enumerat, dar aceștia sunt piatra de temelie a transformării mele."
+          ],
+          "booksIntro": "Cărțile cheie care mi-au modelat transformarea (toate citite cu mult înainte ca ideea unei melodii să-mi treacă prin minte):",
+          "books": [
+            "<span class=\"strong-text\">Metabolical</span> - Dr. Robert Lustig",
+            "<span class=\"strong-text\">Young Forever</span> - Dr. Mark Hyman",
+            "<span class=\"strong-text\">Why We Get Sick</span> - Dr. Ben Bikman",
+            "<span class=\"strong-text\">Good Energy</span> - Casey Means"
+          ],
+          "note": "O să fiu onest, n-am citit Cancer as a Metabolic Disease de Dr. Thomas Seyfried, deși am absorbit ore din interviurile lui și-i înțeleg abordarea.",
+          "conclusion": [
+            "<span class=\"strong-text\">Am ascultat posibil câteva sute de ore din toți acești mari războinici.</span>",
+            "Așa că când în sfârșit m-am așezat să scriu, cuvintele n-au venit din cercetare. Au venit <span class=\"strong-text\">din mine. Din scufundare. Din adevăr trăit.</span>"
+          ]
+        },
+        "howItBegan": {
+          "title": "🔥 Iată cum a început totul, momentul care a schimbat totul:",
+          "content": [
+            "Totul a început cu un moment. Un podcast care m-a oprit în loc.",
+            "Dr. Mark Hyman era invitat la <em>Tucker Carlson Tonight</em> (Sezonul 3, Episodul 29), care s-a difuzat pe Fox Nation undeva în martie 2023.",
+            "S-a uitat lui Tucker în ochi și a spus ceva de genul:",
+            "<em>\"Știi care e principalul factor al cancerului?\"</em><br><em>\"Zahărul.\"</em>",
+            "Și gata.<br>Momentul ăla singur a crăpat totul.<br>Nu voi uita niciodată.",
+            "A continuat să explice că <span class=\"strong-text\">carbohidrații rafinați, amidonul, făina, cerealele procesate nu se deosebesc deloc de zahăr.</span> De fapt, adesea mai rău. <span class=\"strong-text\">Pentru corpul tău, toate sunt zahăr.</span>",
+            "Atunci m-a lovit.<br>Credeam că evitarea pâinii era despre a arăta bine.<br>Brusc am realizat, nu e despre vanitate.<br>E despre supraviețuire.<br>E despre bolile cronice care explodează peste tot.<br>E despre cancer.",
+            "Interviul ăla m-a dus la Young Forever, unde Hyman repetă la nesfârșit:",
+            "\"Amidonul e zahăr. Amidonul e zahăr. Făina e zahăr.\"",
+            "Chiar se oprește în carte să-și ceară scuze pentru cât de des o spune, dar apoi explică că e prea important să nu o spună.<br>Și are dreptate.<br>Am redat capitolele alea iar și iar. Era ca și cum în sfârșit cineva mi-a spart craniul și a turnat adevărul înăuntru.",
+            "Dar a fost o altă replică care a lovit la fel de tare: \"Mâncarea nu e ca medicina. Mâncarea E medicina.\"",
+            "Atunci s-a făcut click cu totul. Nu e despre ținut dietă. E despre vindecare. E despre folosirea mâncării ca medicina care trebuia să fie mereu.",
+            "Dar ăsta era doar începutul.",
+            "M-am obsesionat. Am început să sap mai adânc într-o lume pe care nici nu știam că există.",
+            "M-a dus la Dr. Lustig și cartea lui Metabolical, care a expus două adevăruri masive:",
+            "Mâncarea nu doar influențează greutatea, ci conduce aproape orice boală cronică.",
+            "Ni s-a mințit. Sistematic. De industria alimentară, de corporații, chiar și de părți ale sistemului medical.",
+            "Nu sunt doar alegeri proaste. E confuzie proiectată. Design care creează dependență. Profit în locul adevărului.",
+            "Apoi a venit Ben Bikman, prima persoană care m-a învățat cu adevărat ce e insulina.<br>Ce face.<br>De ce contează.<br>Și cum controlul insulinei e cheia la tot.<br>Nu există nimeni în tot universul mai bun la subiectul ăsta și odată ce înțelegi, nimic nu mai arată la fel.",
+            "Thomas Seyfried mi-a arătat ce e cu adevărat cancerul - nu misterul despre care ni s-a spus, ci o prăbușire metabolică.<br>Și Good Energy de Casey Means a adăugat o altă perspectivă asupra înțelegerii sănătății metabolice.",
+            "Fiecare carte.<br>Fiecare doctor.<br>Fiecare adevăr.<br>Nu era doar învățare, era deprogramare.",
+            "Am ascultat multe alte voci strălucite în spațiul ăsta, dar aceștia sunt gânditorii de bază care mi-au răsturnat întreaga lume.",
+            "Lustig. Hyman. Bikman.<br>Nu se negociază.",
+            "Seyfried aparține și el acolo, pur și simplu pentru că cancerul nu e doar ghinion. E metabolic.",
+            "Sunt și alții, și aș putea numi mai mulți. Dar aceștia sunt cei care au construit fundația pe care stau acum."
+          ]
+        },
+        "transformation": {
+          "title": "💪 Transformarea",
+          "content": [
+            "<span class=\"strong-text\">Împlinesc 51 în august. Transformarea asta nu s-a întâmplat la 20 sau 30 de ani, ci mai degrabă s-a întâmplat spre sfârșitul anilor 40.</span>",
+            "<span class=\"strong-text\">Fotografiile vorbesc de la sine:</span>"
+          ],
+          "bulletPoints": [
+            "<span class=\"strong-text\">Înainte:</span> Toată viața mea",
+            "<span class=\"strong-text\">După:</span> 49+"
+          ],
+          "content2": [
+            "<span class=\"strong-text\">Astea sunt fotografii reale. Needitate. Fără filtre, fără Photoshop. Ăsta sunt eu.</span>",
+            "<span class=\"strong-text\">Transformarea a durat mai puțin de un an.</span>"
+          ],
+          "noBulletPoints": [
+            "Fără steroizi",
+            "Fără pudre", 
+            "Fără suplimente",
+            "Fără programe plătite",
+            "Fără \"biohack-uri\""
+          ],
+          "content3": [
+            "<span class=\"strong-text\">Doar mâncare adevărată, gătită acasă și principiile pe care doctorii ăștia le predau de ani.</span>",
+            "<span class=\"strong-text\">E prima dată în viața mea când am abdomen vizibil.</span>",
+            "Nu prima dată de la facultate, nu cel mai bine cum am arătat vreodată, ci <span class=\"strong-text\">prima. Vreodată.</span>",
+            "Și am peste 50.",
+            "Dar nu era despre alergatul după six-pack. Ăsta era doar efectul secundar. Ce s-a schimbat a fost energia mea, mintea mea, relația mea cu mâncarea, înțelegerea adevărului.",
+            "<span class=\"strong-text\">Nu a fost o schimbare cosmetică. A fost renaștere metabolică.</span>"
+          ]
+        },
+        "foodLies": {
+          "title": "🍎 Minciunile Despre Mâncare Și Soluția Reală",
+          "content": [
+            "<span class=\"strong-text\">Iată ce am învățat: Trebuie să mergi 100%.</span>",
+            "Ăsta e lucrul pe care nimeni nu ți-l spune. Oamenii zic că merg la extreme, și poate pentru ei o fac. Dar sincer, \"extrema\" asta e cum ar trebui să mănânce toată lumea.",
+            "Majoritatea oamenilor trăiesc deja într-o extremă, doar în direcția greșită. Îmi numesc obiceiurile intense în timp ce mănâncă uleiuri din semințe, zahăr, cereale și pastile ca și cum ar fi normal.",
+            "<span class=\"strong-text\">Ani întregi am fost ca ei.</span> Chiar și când încercam să slăbesc sau să fiu sănătos, și am făcut-o, de mai multe ori, dar era suferință constantă. Mereu flămând, mereu luptându-mă cu mâncarea. Pentru că mereu lăsam ușa din spate deschisă. Pentru că nu înțelegeam principiile:"
+          ],
+          "principlesList": [
+            "\"Păi... puțină pâine e ok\"",
+            "\"Doar o mușcătură ici-colo\"",
+            "\"Sunt în mare parte curat, doar nu complet\""
+          ],
+          "content2": [
+            "Dar \"doar puțin\" ăla m-a ținut blocat. Pentru că atâta timp cât încă lași zahărul și amidonul să-ți crească insulina, încă ești în ciclul dependenței - creșterea, prăbușirea, foamea. Iar și iar."
+          ],
+          "quote": "Îmi amintește de o conversație cu un alcoolic care zice: \"Oh, am renunțat, doar beau câteva pahare pe zi acum.\"",
+          "content3": [
+            "Acolo am fost blocat ani întregi. Dar odată ce am renunțat complet la gunoaie, atunci în sfârșit m-am eliberat.",
+            "<span class=\"strong-text\">Nu doar slab. Clar.</span>",
+            "Și cu claritatea aia a venit ceva la care nu mă așteptam niciodată: <span class=\"strong-text\">sațietate reală.</span> Nu genul care vine din îndopare, ci genul unde ești pur și simplu... bine. Mulțumit. Echilibrat. <span class=\"strong-text\">Nu flămând tot timpul.</span>",
+            "Înainte, mereu mă luptam cu mâncarea. Mereu mă gândeam la următoarea mușcătură. Acum? Nu sufăr. Nu înfometez. Trăiesc și încă nu mă îngraș.",
+            "<span class=\"strong-text\">Corpul tău încă vrea să crească.</span> Trebuie doar să încetezi să-l otrăvești și să începi să-l hrănești pentru ceea ce e construit cu adevărat să facă.",
+            "Îți spun că odată ce ajungi la 40 sau 50, totul merge în jos. \"Nu mai poți construi mușchi.\" \"E prea târziu.\" \"Concentrează-te doar pe menținere.\"",
+            "<span class=\"strong-text\">ASTA E PROSTIE!</span>",
+            "Am construit mai mulți mușchi în spate, brațe și piept în ultimele 18-24 luni decât am făcut în ultimii 20 de ani."
+          ]
+        },
+        "rage": {
+          "title": "🔥 Furia Care A Declanșat Totul",
+          "content": [
+            "<span class=\"strong-text\">Ce m-a făcut în sfârșit să am nevoie să scriu cântecul ăsta nu a fost teoria. A fost durerea.</span>",
+            "<span class=\"strong-text\">Să-mi văd părinții ofilind.</span>",
+            "Amândoi în anii 70. Tata e supraponderal, diabet tip 2, supraviețuitor de cancer de colon. Mama se îndrepta pe aceeași cale.",
+            "<span class=\"strong-text\">Zece pastile, de trei ori pe zi. Fiecare.</span>",
+            "Cred că asta e doar îmbătrânirea, încă cred că eu sunt cel extremist, dar eu sunt cel care umblă, care se mișcă, care trăiește.",
+            "<span class=\"strong-text\">Mama a slăbit recent în jur de 40 de livre, și nu pentru că am antrenat-o, ci pentru că a început să fie atentă. Amândoi au făcut-o. Încet, au început să asculte ce spun, să vadă cum trăiesc și să facă propriile schimbări mici. I-am determinat pe amândoi să meargă pe jos în loc să conducă o stradă. Dar mai important, au început să urmărească ce-și pun în gură.</span> Nu perfect. Nu complet. Dar începe. Și asta e totul. Doar să realizezi că <span class=\"strong-text\">mâncarea e fundația - că ce mănânci contează mai mult decât orice altceva - e deja o victorie uriașă.</span> Fie că urmează până la capăt sau nu, cel puțin acum văd.",
+            "<span class=\"strong-text\">Dar adevărul?</span> Încă e ca și cum ai încerca să tragi pe cineva dintr-o barcă care se scufundă și care a acceptat deja înecul.",
+            "<span class=\"strong-text\">Asta a aprins în sfârșit focul.</span> Pentru că nu sunt furios doar pentru mine. Sunt furios pentru toți cărora li s-a mințit.",
+            "Sunt milioane de oameni cărora li se spune: <em>\"Așa arată îmbătrânirea.\"</em>",
+            "<span class=\"strong-text\">Nu. Nu așa arată.</span>",
+            "Și de aia am scris cântecul. Nu pentru că aveam un plan. Nu pentru că voiam atenție. Pentru că eram furios de tot și nu aveam unde altundeva să pun focul."
+          ]
+        },
+        "whyDeposition": {
+          "title": "⚖️ De Ce Cântecul Ăsta Nu E Cântec, Ci E Mărturie",
+          "content": [
+            "<span class=\"strong-text\">Puteam să fac asta despre orice.</span>",
+            "Și cel mai probabil o voi face.",
+            "E atât de mult pe care îl văd în lumea asta, în sistemul ăsta, în mine - care trebuie spus.",
+            "Dar ăsta m-a ales pe mine.",
+            "<span class=\"strong-text\">Pentru că nu doar citez știința. Eu sunt rezultatul ei.</span>",
+            "Fiecare vers din cântecul ăsta e ceva ce am trăit. Fiecare afirmație e ceva ce am testat. Fiecare doctor pe care îl menționez e cineva care mi-a schimbat literal viața.",
+            "<span class=\"strong-text\">Asta nu e divertisment. E mărturie.</span>"
+          ]
+        },
+        "whatsNext": {
+          "title": "🚀 Ce Urmează",
+          "content": [
+            "<span class=\"strong-text\">Dacă ați ajuns până aici, deja puneți întrebările corecte.</span>",
+            "Maybe ați luptat cu aceleași minciuni în care am crezut decenii întregi. Maybe sunteți obosiți să vă luptați cu propriul corp. Maybe urmăriți pe cineva pe care îl iubiți cum se ofilește cu pastile și vă întrebați dacă există o altă cale.",
+            "<span class=\"strong-text\">Există.</span>",
+            "<span class=\"strong-text\">Începeți cu doctorii și cărțile pe care le menționez și le arăt în video.</span> Nu pentru că vă spun eu, ci pentru că mi-au salvat viața. Cuvintele lor au devenit harta mea de ieșire din cușcă.",
+            "<span class=\"strong-text\">Și iată ce face asta diferit de orice altă poveste de transformare pe care ați văzut-o:</span>",
+            "<span class=\"strong-text\">Nu vă vând nimic. Niciun program, niciun supliment, niciun coaching, niciun plan de mese. Doar adevărul și cărțile care mi-au schimbat viața.</span>",
+            "<span class=\"strong-text\">Orice alt site ca ăsta se termină cu \"Înscrie-te la programul meu de 297 dolari\" sau \"Cumpără pachetul meu de suplimente.\" Vă spun să mergeți să citiți cărți de la doctori care spun asta de ani.</span>",
+            "<span class=\"strong-text\">Atât. Ăsta e tot modelul de business. Cumpărați niște cărți. Începeți să învățați. Începeți să trăiți.</span>",
+            "<span class=\"strong-text\">Fără prostii. Fără trucuri. Fără profit din durerea voastră.</span>",
+            "<span class=\"strong-text\">E real și autentic.</span>",
+            "<span class=\"strong-text\">Citiți cărțile. Ascultați podcasturile. Puneți la îndoială tot ce vi s-a spus despre mâncare, sănătate și îmbătrânire.</span>",
+            "Și amintiți-vă: <span class=\"strong-text\">corpul vostru încă vrea să se vindece.</span> Trebuie doar să încetați să-l otrăviți și să începeți să-l hrăniți cu adevăr.",
+            "<span class=\"strong-text\">Revizitați dovezile. Dovada e toată acolo.</span>",
+            "<span class=\"strong-text\">Fotografiile. Transformarea. Rezultatele.</span>",
+            "<span class=\"strong-text\">Asta nu e teorie. Sunt dovezi.</span>"
+          ]
+        },
+        "closing": {
+          "title": "💖 Mesaj Final",
+          "content": [
+            "<span class=\"strong-text\">Chiar dacă asta nu devine niciodată viral, nu ajunge niciodată la milioane, dacă face un impact real, asta e destul.</span>",
+            "Dacă o persoană vede videoul ăsta și se gândește: <em>\"Stai... tipul ăsta are peste 50 și a făcut asta?\"</em> și apoi merge mai adânc și descoperă pe Lustig, Hyman, Bikman, sau chiar începe să citească cărțile pe care le-au scris...",
+            "Atunci a făcut o diferență. Atunci n-am făcut doar zgomot. <span class=\"strong-text\">Am făcut schimbare.</span>",
+            "Și de aia a fost atât de ușor pentru mine să creez cântecul ăsta așa cum e, pentru că nu a fost forțat. A venit din ceva real.",
+            "<span class=\"strong-text\">Și dacă vă lovește tare, dacă rezonează mai mult decât v-ați așteptat, mai ales pentru cei care cunosc deja adevărul ăsta... de aia. Pentru că n-a venit dintr-un scenariu. A venit din mine. Din inima mea. Din foc trăit.</span>",
+            "<span class=\"strong-text\">Asta nu e doar o piesă. E o MĂRTURIE DE RAHAT a transformării!</span>",
+            "<span class=\"strong-text\">Adevărul vă așteaptă. Singura întrebare e: sunteți gata să mergeți 100%?</span>"
+          ],
+          "signature": [
+            "<em>IronRUST</em>",
+            "<em>Dovada Vie Că Nu E Niciodată Prea Târziu</em>"
+          ]
+        }
+      }
+    },
+    "exhibits": {
+      "exhibitA": {
+        "title": "DOVADA A: FOTOGRAFII ÎNAINTE",
+        "subtitle": "45 Fotografii - Declinul",
+        "photoLabel": "Fotografie Înainte",
+        "ageLabel": "(Anii Mei Mai Tineri)"
+      },
+      "exhibitB": {
+        "title": "DOVADA B: FOTOGRAFII DUPĂ", 
+        "subtitle": "32 Fotografii - Recuperarea",
+        "photoLabel": "Fotografie După",
+        "ageLabel": "(Vârsta 49-50)"
+      },
+      "exhibitC": {
+        "title": "DOVADA C: LEACUL ASCUNS",
+        "subtitle": "958 Fotografii – Ce Nu Vor Să Vedeți",
+	    "label": {
+		"shop": "🛒 Cum Fac Cumpărăturile",
+		"storeWalk": "📷 Plimbare Prin Magazin",
+		"meat": "🥩 Carnea Adevărată Pe Care O Cumpăr",
+		"seafood": "🐟 Fructe de Mare Curate",
+		"cheese": "🧀 Brânza În Care Am Încredere",
+		"yogurt": "🥛 Cel Mai Bun Iaurt Pe Care L-Am Găsit",
+		"eggs": "🥚 Ouăle Pe Care Le Mănânc Mereu",
+		"oils": "🛢️ Uleiurile Bune Pe Care Le Folosesc",
+		"butter": "🧈 Unt În Loc De Margarină",
+		"fruit": "🍎 Fructe Naturale",
+		"berries": "🫐 Fructe de Pădure Proaspete",
+		"nuts": "🥜 Nuci și Semințe",
+		"avocado": "🥑 Avocado – Grăsime Sănătoasă",
+		"steak": "🍖 Friptură",
+		"100steak": "🍖 Friptură 100% Hrănită Cu Iarbă",
+		"liver": "🩸 Ficat - Centrală de Nutrienți",
+		"rawMilk": "🥛 Lapte Crud sau Integral",
+		"simpleMeal": "🍽️ Masă Simplă De Acasă",
+		"pantry": "📦 Esențialele Cămării Mele",
+		"grill": "🔥 Perfecțiune la Grătar",
+		"breakfast": "🍳 Micul Meu Dejun Adevărat",
+		"hydration": "💧 Ce Beau Zilnic",
+		"cleanSnack": "🍗 Gustare Curată (Făcută Acasă)",
+		"homemade": "🏡 Gătit Acasă",
+		"saturday": "🎯 Cumpărături De Sâmbătă",
+		"tcho": "🍫 Ciocolată Neagră 85%+"
+	    },        
+        "description": [
+          "Oamenii întrebau mereu: \"Deci ce mănânci?\" Așa că am început să documentez totul.",
+          "Leacul nu a fost niciodată în pastile sau rețete. Se ascundea la vedere - în farfuria voastră.",
+          "Asta e: aproape doi ani de mese reale. Fără filtre. Fără ghicite. Doar dovezi."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Precizare:</span> Nu sunt afiliat cu niciuna dintre mărcile prezentate în fotografiile astea. Nu primesc nicio compensație de la ele. Astea sunt doar produse pe care s-a întâmplat să le folosesc, pe baza propriilor alegeri la momentul respectiv. Fără sponsorizări. Fără promovări. Doar mâncare reală și transparență totală.",
+        "photoLabel": "Fotografie Mâncare"
+      },
+      "exhibitD": {
+        "title": "DOVADA D: MÂNCĂRURI TOXICE",
+        "subtitle": "323 Fotografii – Cu Ce V-Au Hrănit Ca Să Vă Țină Bolnavi",
+	    "label": {
+	      "sugarDrinks": "🥤 Băuturi Îndulcite",
+	      "cereal": "🌾 Cereale De Mic Dejun (Toxice)",
+	      "processedMeat": "🥓 Carne Procesată",
+	      "candy": "🍬 Bomboane și Dulciuri",
+	      "bakery": "🧁 Gunoaie De Patiserie",
+	      "chips": "🍟 Chipsuri și Gustări",
+	      "seedOils": "🛢️ Uleiuri Din Semințe",
+	      "frozen": "🥶 Mâncare Congelată Procesată",
+	      "fastFood": "🍔 Gunoaie Fast Food",
+	      "veganFake": "🌱 Carne Vegană Falsă",
+	      "fakeMeat": "🧪 Carne De Laborator sau Falsă",
+	      "colorants": "🎨 Coloranți Artificiali",
+	      "additives": "⚠️ Conservanți și Aditivi",
+	      "bread": "🥖 Pâine Rafinată",
+	      "iceCream": "🍨 Înghețată Cu Sirop De Porumb",
+	      "desserts": "🍰 Deserturi Ultra-Dulci",
+	      "pizza": "🍕 Pizza Din Magazin",
+	      "instant": "⏱️ Mese Instant",
+	      "sauces": "🥫 Sosuri Cu Zahăr Ascuns",
+	      "energyBars": "🧃 Batoane Proteice/Energizante",
+	      "sportsDrink": "🥵 Băuturi Sportive",
+	      "baby": "🍼 Mâncare Pentru Bebeluși Îndulcită",
+	      "marketing": "🧠 Etichete Înșelătoare",
+	      "cafe": "☕ Băuturi Dulci De Cafenea",
+	      "lowFat": "📉 Minciuni Cu Grăsimi Reduse",
+	      "fakeYogurt": "🍓 Iaurt Plin De Zahăr",
+	      "gmo": "🌽 Gustări Pe Bază De Porumb OGM",
+	      "diet": "🧪 Produse De Dietă (Știință Falsă)",
+	      "supplements": "💊 Hype-ul Suplimentelor",
+	      "microwave": "📡 Gunoaie De Microunde",
+	      "barbecueSauce": "🔥 Sos BBQ Încărcat Cu Zahăr"
+	    },        
+		  "description": [
+		    "\"100%\" pe care l-am menționat în memorandum are nevoie de clarificare — și de aia am creat secțiunea asta. Nu e despre înfometare și suferință. E despre înțelegerea a ce să NU mănânci. Mulți oameni se concentrează să încerce să adauge mâncările \"corecte\" în timp ce încă păstrează unele toxice — și asta nu funcționează niciodată.<br><br>",
+		    "Nu e despre copierea exactă a ce mănânc eu. E despre un lucru: eliminarea otrăvii metabolice care te ține prins. Atâta timp cât încă mănânci carbohidrați rafinați, zahăr și gunoaie ultraprocessate, ești pe cârlig. Încă hrănești dependența. Încă ești prins în ciclul insulinei.",
+		    "Și nu credeți că mâncarea unui pumn de afine sau adăugarea unor \"antioxidanți\" o să anuleze asta. Puteți mânca câte afine și semințe de chia vreți — dacă nu eliminați chestiile toxice, nu contează. Nimic nu se schimbă.",
+		    "100% înseamnă că eliminați asta complet — ca corpul vostru să poată în sfârșit să se reseteze, să se vindece și să se elibereze.<br><br>Doar când otrava pleacă poate mâncarea adevărată să înceapă să vă vindece.",
+		    "Notă: Am făcut toate fotografiile astea într-o singură vizită la magazinul meu local. Am crezut că o să dureze poate 15-20 de minute. A durat peste o oră. Uitasem că pasajele alea există — pentru că nu mai merg niciodată pe ele. Cumpărăturile mele obișnuite sunt în formă de U: legume, carne, lactate, gata. Dar mersul prin centrul magazinului mi-a făcut clar — cel puțin 80%, poate 90%, sunt gunoaie ultraprocessate care creează dependență. Odată ce am început, nu am putut să mă opresc. Era peste tot. Dacă aș fi fotografiat doar ce cumpăr cu adevărat, ar fi durat cinci minute."
+		  ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">AVERTISMENT:</span> Secțiunea asta e bazată pe experiența mea personală, cercetare și călătoria de sănătate. Mâncărurile prezentate aici sunt produse pe care personal aleg să le evit — complet — pe baza a ce am învățat și cum m-au afectat. Asta nu e sfat medical. Nu sunt doctor. Nu vă spun ce trebuie să faceți. Vă arăt ce am eliminat din viața mea — pentru că mi-a schimbat totul. Etichetele \"toxic\" și \"niciodată\" reflectă poziția mea personală despre articolele astea. Nu e despre atacarea mărcilor specifice. E despre expunerea tiparelor — mâncăruri ultraprocessate, rafinate, care creează dependență și care m-au ținut bolnav și prins. Ce faceți cu informația asta e în întregime la voi.",
+        "photoLabel": "Mâncare Toxică",
+        "warningLabel": "☢️ TOXIC 🚫 NICIODATĂ"
+      }
+    },
+    "transcript": {
+      "title": "LEACUL PE CARE L-AU ASCUNS",
+      "subtitle": "Transcrierea Completă a Mărturiei", 
+      "description": "Nefiltrat. Necenzurat. Versurile complete ale \"Leacul Pe Care L-Au Ascuns - Trezește-Te Odată!\"",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Precizare:</span> Orice companie sau produs menționat în versurile astea e folosit exclusiv ca exemplu pentru tipare industriale mai largi. Nimic aici nu e menit să evidențieze o marcă sau entitate. Asta e un protest împotriva înșelăciunii sistemice - nu un atac personal.",
+      "sections": {
+        "doctorsCut": "Secțiunea Doctorilor - Declarația de Deschidere",
+        "primaryEvidence": "Dovezi Primare - Înșelăciunea", 
+        "declaration": "Declarația de Rezistență",
+        "cancerTestimony": "Mărturie Cancer - Adevărul Metabolic",
+        "politicalChallenge": "Provocarea Politică - Responsabilitatea MAHA",
+        "finalDeclaration": "Declarația Finală de Război",
+        "closingStatement": "Declarația de Închidere",
+        "extendedEvidence": "Dovezi Extinse - Înșelăciunea cu Cerealele",
+        "systemicCorruption": "Corupția Sistemică - Modelul de Business",
+        "callToAwakening": "Chemarea la Trezire",
+        "finalEvidence": "Dovezi Finale - Justificarea Mâncării Reale"
+      },
+      "lyrics": {
+        "doctorsCut": "Da,\n\nASTA NU-I CÂNTEC, E O MĂRTURIE DE RAHAT!\nPentru fiecare viață distrusă de mâncare falsă, știință falsă și medici cumpărați.\nAsta e pentru cei pe care au încercat să-i țină bolnavi...\nNe-am trezit și venim repede.",
+        "primaryEvidence": "Ne-au hrănit cu minciuni de la leagăn la urgențe,\nBombe de zahăr în cereale, moarte dulce într-un borcan.\n\"O calorie e o calorie\" da, spune asta științei,\nÎn timp ce și-au construit tronuri de miliarde pe violență metabolică.\n\nLustig a spart-o primul \"Rahatul ăla e otravă pură.\"\nFructoza lovește ficatul ca o picătură de bourbon, fără avertisment.\n\"Doar aleargă să o elimini,\" au zis, așa că ai băut-o, ai crezut-o.\nAcum ești diabetic, deprimat și învins.\n\nHyman a ridicat steagul \"mâncarea ne omoară pe furiș,\"\nÎn timp ce Kellogg's s-a îmbogățit făcând otrava să pară sănătoasă.\nBikman a aruncat adevărul, insulina e fantoma din cameră,\nDar doctorul tău e blocat în '92, scribălind peirea.",
+        "declaration": "Nu mi-e frică să strig că e o crimă\nIau bani în timp ce îți otrăvesc mintea!\nAsta nu-i ghinion, e boală proiectată!\nSuntem treji de tot acum, auziți-ne strigând!\n\nNu mi-e frică să pornesc lupta\nÎmpotriva sistemului care hrănește cancerul în fiecare noapte de rahat!\nNu suntem vitele voastre, nu suntem oile voastre.\nNe-am săturat de minciunile voastre, acum alergăm pe străzi.",
+        "cancerTestimony": "Seyfried a aruncat bomba, cancerul nu-i destin.\nE o prăbușire metabolică pe care ați ajutat s-o orchestrați.\nNe-ați bombardat celulele cu zahăr, ați omorât mitocondriile curat,\nAoi ați dat vina pe genele noastre, nu, să se ducă dracului rutina aia.\n\nGlucoză. Glutamină. Ăsta e combustibilul de înaltă performanță al cancerului.\nÎnfometați bestia. Tăiați coarda. Aruncați flacăra.\nVindeți chimio ca Skittles și îi ziceți îngrijire,\nÎn timp ce leacurile reale putrezesc, îngropate, dezbrăcate.\n\nPostul omoară tumorile, fapte, e dovedit.\nSpuneți asta în sala de consiliu, priviți cum se înfurie Big Pharma.\nPreferă să suferiți decât să postiți o zi,\nPentru că oamenii vindecați nu-i fac să plătească.",
+        "politicalChallenge": "Acum RFK are scaunul, microfonul, volanul\nTrump i-a dat puterea, deci care-i adevăratul plan?\nAți promis purificarea, revoluția MAHA\nDar unde-i dreptatea, nu doar rezolvarea?\n\nAți numit Red 40 \"otravă\" da, deci legănați securea!\nÎncetați cu conferințele de presă și începeți să aruncați fapte.\nBobby, nu deveni fantomă în costum și cravată\nAm votat pentru război, nu pentru mai multe minciuni de compromis.",
+        "finalDeclaration": "Nu ne e frică să aprindem chibritul!\nExpuneți frauda, ardeți lotul!\nLustig, Bikman, Hyman, Means\nRăzboinicii adevărului nu îngenunchează în fața reginelor sau regilor!\n\nNu ne e frică să rupem lanțul\nRăzboinici metabolici născuți din durere!\nCancer. Diabet. ADHD.\nFiecare minciunăl de rahat pe care l-au vândut, NE ELIBERĂM!",
+        "closingStatement": "Nu au vrut niciodată să fii sănătos, au vrut să fii slab.\nBolnav, dependent, amorțit și prea obosit să vorbești.\nDar acum vedem. Fiecare mișcare de rahat.\nȘi nu ne întoarcem, spargem prin.\n\nHAI SĂ MERGEM!",
+        "extendedEvidence": "Au numit-o \"cereale integrale,\" dar e un truc de rahat,\nScoate fibra, crește zahărul din sânge, privește cum sistemul tău se îmbolnăvește.\nFăina nu-i mâncare, e amidon deghizat,\nSe transformă în zahăr atât de repede, îți înnegrește ochii.\n\nMark Hyman a destrămat-o \"Zahăr și amidon, aceeași cale,\"\nDucând direct în iadul insulinei și un cod diabetic.\nNu-i doar prăjitură, e sandvișul tău, pâinea ta prăjită,\nCrezi că-i mâncare sănătoasă? Nu, e fantoma metabolică.\n\nLustig a arătat știința, cerealele rafinate se aprind,\nMitocondriile se sufocă, inflamația își ia zborul.\nNu-i \"o calorie e o calorie,\" asta-i o înșelăciune de rahat,\nFăina albă lovește mai tare decât zahărul, ducând cancerul cu ea.\n\nTe simți obosit? Încețoșat? Nu poți scăpa de burtă?\nAsta nu-i vârsta, asta-i mâncare procesată în intestinele tale.\nFăina-i doar zahăr cu o față sănătoasă,\nÎți deturnează foamea, te ține pe loc.",
+        "systemicCorruption": "Calley & Casey Means au spus-o direct, fără retragere,\n\"Doctorii profită când ești bolnav, nu când mănânci.\"\nAu făcut lobby pentru prânzuri școlare cu rahat fluorescent,\nPoi ne-au spus nouă săracilor că \"nu ne permitem\" o gustare adevărată.\n\nDar acum vând suplimente, care-i planul?\nLupți împotriva sistemului sau îți faci doar masa?\nMâncarea mare vinde noroi din ulei de semințe și zice că-i \"echilibrat și inteligent,\"\nÎn timp ce copiii noștri ajung la pubertate devreme și familiile se destrămă.\n\nE sistemic, e aranjat, e un atac de rahat,\nȘi încă te întrebi de ce nu te poți ridica?\nHai să ne RIDICĂM!",
+        "callToAwakening": "Te simți rupt? Nu ești. Ai fost trădat.\nDe miliardari care se joacă de-a Dumnezeu într-un laborator plin de lame.\nDe piramide alimentare cumpărate și politici răsucite,\nDe halate albe cu sponsori, ți-au înrolat sănătatea.\n\nAsta nu-i despre dietă, e război pentru voința ta,\nUnde mâncarea falsă omoară încet și tăcerea poate omorî.\nDar spargem tăcerea aia, cu adevăr în venele noastre,\nNu mai multe capcane de amidon, nu mai multe lanțuri de insulină.",
+        "finalEvidence": "I-au speriat pe mama ta să nu te hrănească cu ouă,\nAu zis că colesterolul omoară dar îți sparg picioarele.\nStatină la micul dejun, Ozempic pe viață,\nSoluții false în timp ce își ascuțesc cuțitul.\n\nDar adevărul e afară acum, gălbenușurile sunt regi,\nMultivitamina naturii, încărcată cu aripi.\nColină pentru creier, proteină pentru foc,\nGălbenușul ăla alimentează războinici, nu mincinoși corporativi.\n\nAu demonizat carnea, au împins plantele într-o cutie,\nDar uleiurile alea de soia omoară în timp ce aliniază acțiuni.\nBen Bikman a spus-o, nu te teme de grăsime,\nTeme-te de insulina de rahat care leagănă bâta.\n\n100% hrănit cu iarbă, ăsta-i codul,\nUnde vacile rătăcesc libere și nutrienții explodează.\nNu otravă de îngrășătorie pompată cu cereale,\nCi fier, zinc, B12 în fiecare venă.\n\nProteina construiește mușchi, e viață, e reparație,\nDar le spun copiilor voștri că carnea roșie e un coșmar?\nNu!... asta-i spălare pe creier pe o farfurie,\nÎn timp ce 1 din 3 copii poartă acum greutate cronică.\n\nAvem nevoie de friptură. Avem nevoie de putere. Avem nevoie de adevăr pe o furculiță,\nNu pasta roz și ulei de semințe presat în întuneric.\nCarnea roșie nu-i răufăcătorul, a fost leacul,\nPentru putere, pentru concentrare, pentru un viitor pur.\n\nDeci prăjiți ouăle alea, încingeți ribeye-ul ăla,\nCreșteți-vă copiii puternici, nu lăsați prostiile să zboare.\nPentru că în timp ce ei împing cereale acoperite cu înșelăciune,\nNe recâștigăm sănătatea.\n\nAcum spargeți ciclul și pasați ouăle de rahat.\nPentru că eu am făcut-o și voi veți fi următorii!"
+      }
+    },
+    "ui": {
+      "navigation": {
+        "first": "⏮ Prima",
+        "previous": "◀ Anterioară", 
+        "next": "Următoarea ▶",
+        "last": "Ultima ⏭",
+        "page": "Pagina",
+        "of": "din",
+        "photos": "Fotografii",
+        "subtitleNote": "Ce nu vor să vedeți"
+      },
+      "modal": {
+        "close": "×",
+        "prevArrow": "◀",
+        "nextArrow": "▶"
+      },
+      "buttons": {
+        "backToMain": "◀ Înapoi La Pagina Principală"
+      }
+    }
+  }
+}

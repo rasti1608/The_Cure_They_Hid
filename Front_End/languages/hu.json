@@ -1,0 +1,420 @@
+{
+	"language": {
+	  "code": "hu",
+	  "name": "Magyar",
+	  "emoji": "🇭🇺",
+	  "image": "hu.png",
+	  "order": 13
+	},
+  "content": {
+    "site": {
+      "title": "A Gyógymód, Amit Elrejtettek",
+      "subtitle": "\"Ez nem dal, ez egy rohadt tanúvallomás\"",
+      "description": "Ez nem szórakozás. Ez tanúbizonyság. Ez bizonyíték.",
+      "copyright": "© TheCureTheyHid.com, 2025"
+    },
+    "nav": {
+      "backToMain": "← VISSZA A FŐOLDALRA"
+    },
+    "toxicDefinition": {
+      "title": "☢️ MÉRGEZŐ: Miért használom ezt a szót",
+      "content": [
+        "Ezek az ételek olyan vegyületeket tartalmaznak, amelyek:",
+        "• Ismételten felverik az inzulint (<strong>anyagcsere méreg</strong>)",
+        "• Függőséget okozó agykémiai változásokat hoznak létre", 
+        "• Krónikus gyulladást hajtanak",
+        "• Megzavarják a hormonális egyensúlyt",
+        "• Táplálják a rákos sejteket",
+        "",
+        "Ez nem túlzás — ez <strong>biokémia</strong>.",
+        "",
+        "Ezek az ételek nem csak üresek — tervezettek. Fordítsd meg a címkét és úgy néz ki, mint egy <strong>kémiai labor</strong>: Nátrium-alginát, maltodextrin, mono- és digliceridek, kalcium-propionát, TBHQ, titán-dioxid, karragén, mesterséges vaj íz, \"természetes aromák\" — bármi is legyen ez. Miért ennél ezt? Hol nőtt ez a természetben?",
+        "",
+        "A tested úgy kezeli ezeket a dolgokat, mint mérgeket:",
+        "• A májad túlórázik, hogy feldolgozza",
+        "• A sejtjeid felszívják a stresszt", 
+        "• Az anyagcseréd fokozatosan lebomlik",
+        "",
+        "<strong>Ezek az ultra-feldolgozott ételek a modern krónikus betegség járványok fő hajtóerői</strong>: <span style=\"color: #e74c3c;\">2-es típusú cukorbetegség, ADHD, Alzheimer, szív- és érrendszeri betegségek, és rák arányok</span> amelyek robbantak az elmúlt 50 évben — és most egyre fiatalabb generációkat érintenek — és most? <strong>MOST A GYEREKEINKET CÉLOZZÁK MEG!</strong> Ezek a betegségek léteztek korábban is, de soha nem ilyen katasztrofális szinteken.",
+        "",
+        "Ezért hívom őket <span style=\"color: #e74c3c;\"><strong>MÉRGEZŐ</strong></span>-nek. Mert pontosan azok — és pontosan ezt csinálják."
+      ]
+    },
+    "home": {
+      "videoSection": {
+        "title": "Támogató Dokumentáció",
+        "description": "A teljes tanúvallomás elmagyarázza, hogyan érték el ezt az átalakulást és miért fontos ez.",
+        "buttonText": "📋 MEMORANDUM OLVASÁSA"
+      },
+      "exhibits": {
+        "title": "Dokumentáris Bizonyítékok",
+        "exhibitA": {
+          "title": "A BIZONYÍTÉK: ELŐTTE",
+          "subtitle": "A HANYATLÁS<br>~45 FOTÓ"
+        },
+        "exhibitB": {
+          "title": "B BIZONYÍTÉK: UTÁNA", 
+          "subtitle": "A FELÉPÜLÉS<br>~32 FOTÓ"
+        },
+        "exhibitC": {
+          "title": "C BIZONYÍTÉK: ÉTEL BIZONYÍTÉKOK",
+          "subtitle": "A REJTETT GYÓGYMÓD<br>~958 FOTÓ"
+        },
+        "exhibitD": {
+          "title": "D BIZONYÍTÉK: SOHA NE EGY",
+          "subtitle": "A HAZUGSÁG, AMIT ETETTEK VELED<br>~323 FOTÓ - ☢️ <span class=\"toxic-link\">MÉRGEZŐ</span> ÉTELEK"
+        },
+        "note": "Ezek a bizonyítékok alátámasztják a tanúvallomást és vizuálisan dokumentálják azt az átalakulást, amelyet a memorandumban felvázolt elvek követésével értek el."
+      },
+      "transcript": {
+        "title": "TELJES TANÚVALLOMÁS ÁTIRAT OLVASÁSA",
+        "description": "Szűretlen. Cenzúrázatlan. \"A Gyógymód, Amit Elrejtettek - Ébredj A Fene Fenébe!\" teljes szövege",
+        "buttonText": "📄 ÁTIRAT MEGTEKINTÉSE"
+      },
+"feedback": {
+  "title": "FEEDBACK",
+  "text": "Szerinted menő? Szerinted szar? Mindegy - hallani akarom.<br>📧 <a href=\"mailto:IronRUST@TheCureTheyHid.com\" style=\"color: #e67e22; text-decoration: none;\"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>𝕏 <a href=\"https://x.com/IronRUST_X\" target=\"_blank\" style=\"color: #e67e22; text-decoration: none;\"><strong>@IronRUST_X</strong></a>"
+}
+    },
+    "memorandum": {
+      "title": "A GYÓGYMÓD, AMIT ELREJTETTEK",
+      "subtitle": "Egy Élő Tanúvallomás",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Figyelmeztetés:</span> Hogy tiszta legyen a helyzet, nincs semmilyen kapcsolatom az említett szerzőkkel vagy kiadókkal. Nem kapok fizetést, támogatást, vagy kapcsolatban állok bármilyen módon. Ezek egyszerűen azok a könyvek, amelyek megfogtak engem. Értelmet adtak. Segítettek újraprogramozni, hogyan látom az ételt, az egészséget és az igazságot. Nem reklámozom őket, csak megosztom, ami működött, mert mindent megváltoztatott számomra.",
+      "sections": {
+        "whatThis": {
+          "title": "Mi Ez A Dokumentum",
+          "content": [
+            "Ez nem egy tipikus \"kulisszatitkok\" történet. Ez kontextus mindenkinek, aki látta a videót és azt gondolta: <span class=\"strong-text\">\"Ki ez a fickó, és honnan jött ez?\"</span>",
+            "Amit hallottatok, az nem csak egy dal volt az egészségről és táplálkozásról. <span class=\"strong-text\">Ez egy megélt tapasztalat tanúvallomása volt</span>, az igazság, amelyet megélt átalakulással szereztem, nem csak kutatással, hanem megtestesüléssel. Minden sor megélt tudásból származott, nem a Google-ből. Minden állítást a saját testemben teszteltem, nem laboratóriumban.",
+            "Ha itt vagytok, valószínűleg tudni akarjátok az igazi történetet. Itt van."
+          ]
+        },
+        "truthBehind": {
+          "title": "🔍 Az Igazság A Dal Mögött",
+          "content": [
+            "<span class=\"strong-text\">Ez a dal nem volt tervezett.</span>",
+            "Amikor elkezdtem az átalakulásomat körülbelül 2 évvel ezelőtt, a zene még a radaromon sem volt. Nem tudtam, hogy képes vagyok ilyesmit létrehozni. A dal később jött, sokkal később, amikor végre volt mondanivalóm és felfedeztem, hogy van módja elmondani.",
+            "<span class=\"strong-text\">Minden név, amit a dalban említek? Évekig éltem a hangjukkal.</span>",
+            "Nem azért kutattam utána ezeknek az orvosoknak, hogy megnevezzem őket. Olvastam a könyveiket, felszívtam a podcastjaikat, és hagytam, hogy a bölcsességük átalakítsa, hogyan gondolok az ételről, egészségről és igazságról. És sokkal több lenne felsorolható, de ezek az átalakulásom alapkövei."
+          ],
+          "booksIntro": "A kulcsfontosságú könyvek, amelyek alakították az átalakulásomat (mind elolvasva jóval azelőtt, hogy egy dal ötlete egyáltalán megfordult volna a fejemben):",
+          "books": [
+            "<span class=\"strong-text\">Metabolical</span> - Dr. Robert Lustig",
+            "<span class=\"strong-text\">Young Forever</span> - Dr. Mark Hyman",
+            "<span class=\"strong-text\">Why We Get Sick</span> - Dr. Ben Bikman",
+            "<span class=\"strong-text\">Good Energy</span> - Casey Means"
+          ],
+          "note": "Őszinte leszek, nem olvastam Dr. Thomas Seyfried Cancer as a Metabolic Disease című könyvét, bár órákig hallgattam az interjúit és értem a megközelítését.",
+          "conclusion": [
+            "<span class=\"strong-text\">Valószínűleg több száz órát hallgattam ezeket a nagyszerű harcosokat.</span>",
+            "Szóval amikor végre leültem írni, a szavak nem kutatásból jöttek. <span class=\"strong-text\">Belőlem jöttek. A elmerülésből. A megélt igazságból.</span>"
+          ]
+        },
+        "howItBegan": {
+          "title": "🔥 Itt van, hogyan kezdődött minden, a pillanat, ami mindent megváltoztatott:",
+          "content": [
+            "Minden egy pillanattal kezdődött. Egy podcast, ami hidegen ért.",
+            "Dr. Mark Hyman vendég volt a <em>Tucker Carlson Tonight</em>-ban (3. évad, 29. epizód), ami a Fox Nation-ön ment 2023 márciusában valahol.",
+            "Tucker szemébe nézett és valami ilyesmit mondott:",
+            "<em>\"Tudod, mi a rák első számú kiváltója?\"</em><br><em>\"Cukor.\"</em>",
+            "És ennyi volt.<br>Ez az egyetlen pillanat mindent felrepedt.<br>Soha nem fogom elfelejteni.",
+            "Folytatta azzal, hogy <span class=\"strong-text\">a finomított szénhidrátok, keményítők, liszt, feldolgozott gabonák semmiben sem különböznek a cukortól.</span> Sőt, gyakran rosszabbak. <span class=\"strong-text\">A tested számára mind cukor.</span>",
+            "Ekkor ért el.<br>Régen azt hittem, a kenyér kerülése a jó kinézetről szól.<br>Hirtelen rájöttem, ez nem hiúságról szól.<br>Ez a túlélésről szól.<br>Ez a mindenütt robbanó krónikus betegségekről szól.<br>Ez a rákról szól.",
+            "Ez az egy interjú elvitt a Young Forever-hez, ahol Hyman újra és újra ismétli:",
+            "\"A keményítő cukor. A keményítő cukor. A liszt cukor.\"",
+            "Még meg is áll a könyvben, hogy bocsánatot kérjen, milyen gyakran mondja, de aztán elmagyarázza, túl fontos, hogy ne mondja.<br>És igaza van.<br>Újra és újra visszajátszottam ezeket a fejezeteket. Mintha valaki végre feltörte volna a koponyámat és beleöntötte volna az igazságot.",
+            "De volt még egy sor, ami ugyanolyan keményen ért: \"Az étel nem olyan, mint a gyógyszer. Az étel A gyógyszer.\"",
+            "Ekkor kattant minden. Ez nem a diétázásról szól. Ez a gyógyulásról szól. Ez arról szól, hogy az ételt gyógyszerként használjuk, aminek mindig is kellett volna lennie.",
+            "De ez csak a kezdet volt.",
+            "Megszállott lettem. Elkezdtem mélyebbre ásni egy világba, amiről nem is tudtam, hogy létezik.",
+            "Ez elvitt Dr. Lustighoz és a Metabolical című könyvéhez, ami két hatalmas igazságot tárt fel:",
+            "Az étel nem csak a súlyt befolyásolja, hanem szinte minden krónikus betegséget hajt.",
+            "Hazudtak nekünk. Szisztematikusan. Az élelmiszeripar, a vállalatok, még az egészségügyi rendszer részei is.",
+            "Ez nem csak rossz döntések. Ez tervezett zűrzavar. Függőséget okozó tervezés. Profit az igazság helyett.",
+            "Aztán jött Ben Bikman, az első ember, aki valóban megtanította nekem, mi az inzulin.<br>Mit csinál.<br>Miért számít.<br>És hogy az inzulin kontrollja a kulcs mindenhez.<br>Nincs senki az egész univerzumban, aki jobb lenne ebben a témában, és ha egyszer megérted, semmi sem néz ki már ugyanúgy.",
+            "Thomas Seyfried megmutatta, mi a rák valójában - nem a rejtély, amit mondtak nekünk, hanem metabolikus összeomlás.<br>És Casey Means Good Energy című könyve egy másik perspektívát adott a metabolikus egészség megértéséhez.",
+            "Minden könyv.<br>Minden orvos.<br>Minden igazság.<br>Ez nem csak tanulás volt, ez deprogramozás volt.",
+            "Sok más briliáns hangot hallgattam ebben a térben, de ezek azok az alapgondolkodók, akik felforgatták az egész világomat.",
+            "Lustig. Hyman. Bikman.<br>Nem tárgyalható.",
+            "Seyfried is ide tartozik, egyszerűen azért, mert a rák nem csak balszerencse. Metabolikus.",
+            "Vannak mások is, és többet is megnevezhetnék. De ezek azok, akik építették azt az alapot, amin most állok."
+          ]
+        },
+        "transformation": {
+          "title": "💪 Az Átalakulás",
+          "content": [
+            "<span class=\"strong-text\">Idén augusztusban töltöm be az 51-et. Ez az átalakulás nem a 20-as vagy 30-as éveimben történt, hanem a 40-es éveim végén.</span>",
+            "<span class=\"strong-text\">A fotók magukért beszélnek:</span>"
+          ],
+          "bulletPoints": [
+            "<span class=\"strong-text\">Előtte:</span> Egész életemben",
+            "<span class=\"strong-text\">Utána:</span> 49+"
+          ],
+          "content2": [
+            "<span class=\"strong-text\">Ezek igazi fotók. Szerkesztetlen. Nincs szűrő, nincs Photoshop. Ez vagyok én.</span>",
+            "<span class=\"strong-text\">Az átalakulás kevesebb mint egy évig tartott.</span>"
+          ],
+          "noBulletPoints": [
+            "Nincs szteroid",
+            "Nincs por", 
+            "Nincs kiegészítő",
+            "Nincs fizetős program",
+            "Nincs \"biohack\""
+          ],
+          "content3": [
+            "<span class=\"strong-text\">Csak igazi étel, otthon főzve és azok az elvek, amiket ezek az orvosok évek óta tanítanak.</span>",
+            "<span class=\"strong-text\">Ez az első alkalom az életemben, hogy látható hasizmom van.</span>",
+            "Nem az első az egyetem óta, nem a legjobb, ahogy valaha kinéztem, hanem az <span class=\"strong-text\">első. Valaha.</span>",
+            "És 50+ vagyok.",
+            "De nem a hatpakk hajszolásáról szólt. Ez csak a mellékhatás volt. Ami megváltozott, az az energiám, az elmém, az ételhez való viszonyom, az igazság megértése.",
+            "<span class=\"strong-text\">Ez nem kozmetikai változás volt. Ez metabolikus újjászületés volt.</span>"
+          ]
+        },
+        "foodLies": {
+          "title": "🍎 Az Étel Hazugságok És Az Igazi Megoldás",
+          "content": [
+            "<span class=\"strong-text\">Itt van, amit megtanultam: 100%-ban kell csinálni.</span>",
+            "Ez az, amit senki sem mond el neked. Az emberek azt mondják, szélsőségekbe megyek, és talán számukra igen. De őszintén, ez a \"szélsőség\" az, ahogy mindenkinek kellene ennie.",
+            "A legtöbb ember már szélsőségben él, csak rossz irányban. Intenzívnek nevezik a szokásaimat, miközben magolajokat, cukrot, gabonákat és pirulát esznek, mintha ez normális lenne.",
+            "<span class=\"strong-text\">Évekig olyan voltam, mint ők.</span> Még amikor fogyni próbáltam vagy egészséges lenni, és ezt tettem is, többször, de állandó szenvedés volt. Mindig éhes, mindig az étellel harcolva. Mert mindig nyitva hagytam a hátsó ajtót. Mert nem értettem az elveket:"
+          ],
+          "principlesList": [
+            "\"Nos... egy kis kenyér rendben van\"",
+            "\"Csak egy falat itt-ott\"",
+            "\"Többnyire tiszta vagyok, csak nem teljesen\""
+          ],
+          "content2": [
+            "De ez a <em>\"csak egy kicsi\"</em> tartott fogva. Mert amíg még mindig hagyod, hogy a cukor és keményítő felverje az inzulinodat, még mindig a függőségi ciklusban vagy - a csúcs, az összeomlás, az éhség. Újra és újra."
+          ],
+          "quote": "Emlékeztet egy alkoholistával való beszélgetésre, aki azt mondja: \"Ó, abbahagytam, csak egy pár felébe iszom naponta.\"",
+          "content3": [
+            "Ott ragadtam évekig. De amikor teljesen leszálltam a szemétről, akkor végre szabaddá váltam.",
+            "<span class=\"strong-text\">Nem csak karcsú. Tiszta.</span>",
+            "És ezzel a tisztasággal jött valami, amire soha nem számítottam: <span class=\"strong-text\">igazi jóllakottság.</span> Nem az a fajta, ami a teletömésből jön, hanem az a fajta, ahol egyszerűen... jó vagy. Elégedett. Kiegyensúlyozott. <span class=\"strong-text\">Nem éhes állandóan.</span>",
+            "Korábban mindig az étellel harcoltam. Mindig a következő falatról gondolkodtam. Most? Nem szenvedek. Nem éhezem. Élek és még mindig nem hízok.",
+            "<span class=\"strong-text\">A tested még mindig növekedni akar.</span> Csak abba kell hagyni a mérgezését és elkezdeni táplálni arra, amire valójában készült.",
+            "Azt mondják neked, ha eléred a 40-et vagy 50-et, csak lefelé megy minden. \"Már nem tudsz izmot építeni.\" \"Túl késő.\" \"Csak a fenntartásra összpontosíts.\"",
+            "<span class=\"strong-text\">EZ BAROMSÁG!</span>",
+            "Több izmot építettem a hátamon, karjaimon és mellkasomon az elmúlt 18-24 hónapban, mint az elmúlt 20 évben."
+          ]
+        },
+        "rage": {
+          "title": "🔥 A Düh, Ami Elindította",
+          "content": [
+            "<span class=\"strong-text\">Ami arra késztetett, hogy végre megírjam ezt a dalt, az nem elmélet volt. Az fájdalom volt.</span>",
+            "<span class=\"strong-text\">Nézni, ahogy a szüleim hervadnak.</span>",
+            "Mindketten 70-es éveikben. Apám túlsúlyos, 2-es típusú cukorbeteg, vastagbélrák túlélő. Anyám ugyanezt az utat járta.",
+            "<span class=\"strong-text\">Tíz pirula, naponta háromszor. Mindegyikük.</span>",
+            "Azt hiszik, ez csak az öregedés, még mindig azt gondolják, én vagyok a szélsőséges, de én vagyok az, aki jár, aki mozog, aki él.",
+            "<span class=\"strong-text\">Anyám nemrég körülbelül 40 fontot fogyott, és nem azért, mert edzettmvolna, hanem mert elkezdett figyelni. Mindketten ezt tették. Lassan elkezdték hallgatni, amit mondok, látni, hogyan élek, és apró változásokat tenni magukban. Rávettem mindkettőjüket, hogy járjanak egy háztömb helyett kocsival. De ami fontosabb, elkezdték figyelni, mit tesznek a szájukba.</span> Nem tökéletesen. Nem teljesen. De ez a kezdet. És ez minden. Csak felismerni, hogy <span class=\"strong-text\">az étel az alap - hogy amit eszel, fontosabb minden másnál - már hatalmas győzelem.</span> Akár követik végig, akár nem, legalább most látják.",
+            "<span class=\"strong-text\">De az igazság?</span> Ez még mindig olyan, mintha valakit próbálnál kihúzni egy süllyedő csónakból, aki már elfogadta a fulladást.",
+            "<span class=\"strong-text\">Ez gyújtotta fel végül a tüzet.</span> Mert nem csak magamért vagyok dühös. Dühös vagyok mindenkiért, akinek hazudtak.",
+            "Emberek milliói, akiknek azt mondják: <em>\"Így néz ki az öregedés.\"</em>",
+            "<span class=\"strong-text\">Nem. Nem így néz ki.</span>",
+            "És ezért írtam meg a dalt. Nem azért, mert volt tervem. Nem azért, mert figyelmet akartam. Mert kibaszottul dühös voltam és nem volt hova máshova tenni a tüzet."
+          ]
+        },
+        "whyDeposition": {
+          "title": "⚖️ Miért Nem Ez A Dal Dal, Hanem Tanúvallomás",
+          "content": [
+            "<span class=\"strong-text\">Ezt bármiről csinálhattam volna.</span>",
+            "És nagy valószínűséggel fogom is.",
+            "Annyi minden mást látok ebben a világban, ebben a rendszerben, magamban - amit el kell mondani.",
+            "De ez választott engem.",
+            "<span class=\"strong-text\">Mert nem csak tudományt idézek. Én vagyok az eredménye.</span>",
+            "Minden sor ebben a dalban valami, amit megéltem. Minden állítás valami, amit teszteltem. Minden orvos, akit megemlítek, valaki, aki szó szerint megváltoztatta az életem.",
+            "<span class=\"strong-text\">Ez nem szórakozás. Ez tanúbizonyság.</span>"
+          ]
+        },
+        "whatsNext": {
+          "title": "🚀 Mi A Következő",
+          "content": [
+            "<span class=\"strong-text\">Ha idáig eljutottatok, már a helyes kérdéseket teszitek fel.</span>",
+            "Talán évtizedekig küzdöttetek ugyanazokkal a hazugságokkal, amikben én hittem. Talán fáradtak vagytok a saját testetek elleni harctól. Talán nézitek, ahogy valaki, akit szerettek, elvész a pirulák között és azon tűnődtök, van-e másik út.",
+            "<span class=\"strong-text\">Van.</span>",
+            "<span class=\"strong-text\">Kezdjétek az orvosokkal és könyvekkel, amiket említek és megmutatok a videóban.</span> Nem azért, mert mondom nektek, hanem mert megmentették az életem. A szavaik lettek a térképem ki a ketrecből.",
+            "<span class=\"strong-text\">És itt van, ami ezt különbözővé teszi minden más átalakulási történettől, amit láttatok:</span>",
+            "<span class=\"strong-text\">Nem adok el nektek semmit. Nincs program, nincs kiegészítő, nincs edzés, nincs étkezési terv. Csak az igazság és a könyvek, amik megváltoztatták az életem.</span>",
+            "<span class=\"strong-text\">Minden más ilyen oldal azzal végződik, hogy \"Iratkozz fel a 297 dolláros programomra\" vagy \"Vedd meg a kiegészítő csomagomat.\" Azt mondom nektek, menjetek el és olvassatok könyveket olyan orvosokól, akik ezt évek óta mondják.</span>",
+            "<span class=\"strong-text\">Ennyi. Ez az egész üzleti modell. Vegyetek könyveket. Kezdjetek tanulni. Kezdjetek élni.</span>",
+            "<span class=\"strong-text\">Nincs baromság. Nincs trükk. Nincs profit a fájdalmatokból.</span>",
+            "<span class=\"strong-text\">Ez igazi és hiteles.</span>",
+            "<span class=\"strong-text\">Olvassátok a könyveket. Hallgassátok a podcastokat. Kérdőjelezzetek meg mindent, amit az ételről, egészségről és öregedésről mondtak nektek.</span>",
+            "És emlékezzenek: <span class=\"strong-text\">a tested még mindig gyógyulni akar.</span> Csak abba kell hagyni a mérgezését és elkezdeni táplálni igazsággal.",
+            "<span class=\"strong-text\">Nézzétek meg újra a bizonyítékokat. A bizonyíték mind ott van.</span>",
+            "<span class=\"strong-text\">A fotók. Az átalakulás. Az eredmények.</span>",
+            "<span class=\"strong-text\">Ez nem elmélet. Ez bizonyíték.</span>"
+          ]
+        },
+        "closing": {
+          "title": "💖 Záró Üzenet",
+          "content": [
+            "<span class=\"strong-text\">Még ha ez soha nem is lesz vírusos, soha nem ér el milliókat, ha egy igazi hatást tesz, az elég.</span>",
+            "Ha egy ember látja ezt a videót és azt gondolja: <em>\"Várj... ez a fickó 50+ és ezt csinálta?\"</em> és aztán mélyebbre megy, és felfedezi Lustigt, Hymant, Bikmant, vagy akár elkezdi olvasni a könyveket, amiket írtak...",
+            "Akkor különbséget tett. Akkor nem csak zajt csináltam. <span class=\"strong-text\">Változást csináltam.</span>",
+            "És ezért volt olyan könnyű ezt a dalt így létrehozni, mert nem volt erőltetett. Valami igaziból jött.",
+            "<span class=\"strong-text\">És ha keményen érint benneteket, ha jobban rezonál, mint amire számítottatok, különösen azoknak, akik már ismerik ezt az igazságot... ezért van. Mert nem forgatókönyvből jött. Belőlem jött. A szívemből. Megélt tűzből.</span>",
+            "<span class=\"strong-text\">Ez nem csak egy szám. Ez egy ROHADT TANÚVALLOMÁS az átalakulásról!</span>",
+            "<span class=\"strong-text\">Az igazság rátok vár. Az egyetlen kérdés: készen álltok 100%-ra menni?</span>"
+          ],
+          "signature": [
+            "<em>IronRUST</em>",
+            "<em>Élő Bizonyíték, Hogy Soha Nem Késő</em>"
+          ]
+        }
+      }
+    },
+    "exhibits": {
+      "exhibitA": {
+        "title": "A BIZONYÍTÉK: ELŐTTE FOTÓK",
+        "subtitle": "45 Fotó - A Hanyatlás",
+        "photoLabel": "Előtte Fotó",
+        "ageLabel": "(Fiatalabb Éveim)"
+      },
+      "exhibitB": {
+        "title": "B BIZONYÍTÉK: UTÁNA FOTÓK", 
+        "subtitle": "32 Fotó - A Felépülés",
+        "photoLabel": "Utána Fotó",
+        "ageLabel": "(49-50 éves kor)"
+      },
+      "exhibitC": {
+        "title": "C BIZONYÍTÉK: A REJTETT GYÓGYMÓD",
+        "subtitle": "958 Fotó – Amit Nem Akarnak, Hogy Láss",
+        "label": {
+          "shop": "🛒 Hogyan Vásárolok",
+          "storeWalk": "📷 Élelmiszerbolt Séta",
+          "meat": "🥩 Igazi Hús, Amit Veszek",
+          "seafood": "🐟 Tiszta Tenger Gyümölcse",
+          "cheese": "🧀 Sajt, Amiben Megbízom",
+          "yogurt": "🥛 Legjobb Joghurt, Amit Találtam",
+          "eggs": "🥚 Tojás, Amit Mindig Eszek",
+          "oils": "🛢️ Jó Olajok, Amiket Használok",
+          "butter": "🧈 Vaj A Margarin Helyett",
+          "fruit": "🍎 Természetes Gyümölcs",
+          "berries": "🫐 Friss Bogyók",
+          "nuts": "🥜 Diók És Magvak",
+          "avocado": "🥑 Avokádó – Egészséges Zsír",
+          "steak": "🍖 Steak",
+          "100steak": "🍖 100% Fűvel Etetett Steak",
+          "liver": "🩸 Máj - Tápanyag Erőmű",
+          "rawMilk": "🥛 Nyers Vagy Teljes Tej",
+          "simpleMeal": "🍽️ Egyszerű Otthoni Étel",
+          "pantry": "📦 Kamrám Alapjai",
+          "grill": "🔥 Grillezett Tökéletesség",
+          "breakfast": "🍳 Az Igazi Reggelim",
+          "hydration": "💧 Mit Iszom Naponta",
+          "cleanSnack": "🍗 Tiszta Nassolnivaló (Házi)",
+          "homemade": "🏡 Otthon Főzött",
+          "saturday": "🎯 Szombati Élelmiszer Haul",
+          "tcho": "🍫 85%+ Étcsokoládé"
+        },
+        "description": [
+          "Az emberek mindig kérdezték: \"Szóval mit eszel?\" Ezért elkezdtem mindent dokumentálni.",
+          "A gyógymód soha nem volt pirulákban vagy receptekben. Szabad szemmel láthatatlanul rejtőzött — a tányérodon.",
+          "Itt van: majdnem két év igazi étkezés. Nincs szűrő. Nincs találgatás. Csak bizonyíték."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Figyelmeztetés:</span> Nem állok kapcsolatban a fényképeken látható márkákkal. Nulla kompenzációt kapok tőlük. Ezek csak olyan termékek, amiket történetesen használtam, saját döntéseim alapján akkoriban. Nincs szponzorálás. Nincs promóció. Csak igazi étel és teljes átláthatóság.",
+        "photoLabel": "Étel Fotó"
+      },
+      "exhibitD": {
+        "title": "D BIZONYÍTÉK: MÉRGEZŐ ÉTELEK",
+        "subtitle": "323 Fotó – Amit Etettek Veled, Hogy Beteg Maradj",
+        "label": {
+          "sugarDrinks": "🥤 Cukros Italok",
+          "cereal": "🌾 Reggeli Müslik (Mérgező)",
+          "processedMeat": "🥓 Feldolgozott Húsok",
+          "candy": "🍬 Cukorkák És Édességek",
+          "bakery": "🧁 Pékségi Szemét",
+          "chips": "🍟 Chipsek És Rágcsálnivalók",
+          "seedOils": "🛢️ Magolajok",
+          "frozen": "🥶 Fagyasztott Feldolgozott Ételek",
+          "fastFood": "🍔 Gyorséttermi Szemét",
+          "veganFake": "🌱 Hamis Vegán Hús",
+          "fakeMeat": "🧪 Labor-Nevelt Vagy Hamis Hús",
+          "colorants": "🎨 Mesterséges Színezékek",
+          "additives": "⚠️ Tartósítók És Adalékok",
+          "bread": "🥖 Finomított Kenyér",
+          "iceCream": "🍨 Fagylalt Kukoricasziruppal",
+          "desserts": "🍰 Ultra-Édes Desszertek",
+          "pizza": "🍕 Boltban Vett Pizza",
+          "instant": "⏱️ Instant Ételek",
+          "sauces": "🥫 Rejtett Cukros Szószok",
+          "energyBars": "🧃 Protein/Energia Szeletek",
+          "sportsDrink": "🥵 Sport Italok",
+          "baby": "🍼 Cukorral Teli Bébiételek",
+          "marketing": "🧠 Megtévesztő Címkék",
+          "cafe": "☕ Cukros Kávézó Italok",
+          "lowFat": "📉 Alacsony Zsír Hazugságok",
+          "fakeYogurt": "🍓 Cukorral Teli Joghurt",
+          "gmo": "🌽 GMO Kukorica Alapú Rágcsálnivalók",
+          "diet": "🧪 Diéta Termékek (Hamis Tudomány)",
+          "supplements": "💊 Kiegészítő Hype",
+          "microwave": "📡 Mikrohullámú Szemét",
+          "barbecueSauce": "🔥 Cukorral Teli BBQ Szósz"
+        },
+        "description": [
+          "A memorandumban említett \"100%\"-nak tisztázásra van szüksége — és ezért hoztam létre ezt a szekciót. Ez nem az éhezésről és szenvedésről szól. Ez arról szól, hogy megértsd, mit NE egyél. Sok ember arra koncentrál, hogy megpróbálja hozzáadni a \"helyes\" ételeket, miközben még mindig megtart néhány mérgező dolgot — és ez soha nem működik.<br><br>",
+          "Ez nem arról szól, hogy pontosan azt esszél, amit én eszek. Ez egy dologról szól: a metabolikus méreg eltávolításáról, ami fogva tart. Amíg még mindig finomított szénhidrátokat, cukrot és ultra-feldolgozott szemetet eszel, a horogon vagy. Még mindig a függőséget táplálod. Még mindig az inzulin ciklusban vagy fogva.",
+          "És ne hidd, hogy egy marék áfonya evése vagy néhány \"antioxidáns\" a tetejére kiegyenlíti. Ehetsz annyi bogyót és chia magot, amennyit akarsz — ha nem távolítod el a mérgező dolgokat, nem számít. Semmi nem változik.",
+          "100% azt jelenti, hogy teljesen kivágod ezt a cuccot — hogy a tested végre visszaállhasson, felépülhessen és megszabadulhasson.<br><br>Csak amikor a méreg elmegy, akkor tud az igazi étel elkezdeni gyógyítani téged.",
+          "Megjegyzés: Ezeket a fotókat mind egy úton készítettem a helyi élelmiszerboltomban. Azt hittem, 15-20 percig tart. Több mint egy órába került. Elfelejtettem, hogy ezek a folyosók léteznek — mert már soha nem megyek le rajtuk. A szokásos útam U alakú: zöldségek, hús, tejtermékek, kész. De a bolt közepén átsétálva világossá vált — legalább 80%, talán 90%, ultra-feldolgozott, függőséget okozó szemét. Amikor elkezdtem, nem tudtam megállni. Mindenhol volt. Ha csak azokat a fotókat készítettem volna, amiket ténylegesen veszek, öt percig tartott volna."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">NYILATKOZAT:</span> Ez a szekció a személyes tapasztalataimon, kutatásaimon és egészségügyi utazásomon alapul. Az itt látható ételek olyan termékek, amelyektől személyesen választom el magam — teljesen — azon alapul, amit megtanultam és hogyan hatottak rám. Ez nem orvosi tanács. Nem vagyok orvos. Nem mondom neked, mit kell tenned. Megmutatom, mit távolítottam el az életemből — mert ez mindent megváltoztatott számomra. A \"mérgező\" és \"soha\" címkék ezekre a tételekre vonatkozó személyes álláspontomat tükrözik. Ez nem konkrét márkák támadásáról szól. Ez a minták leleplezéséről szól — ultra-feldolgozott, finomított, függőséget okozó ételek, amelyek betegen és fogva tartottak. Amit ezzel az információval teszel, az teljesen rajtad múlik.",
+        "photoLabel": "Mérgező Étel",
+        "warningLabel": "☢️ MÉRGEZŐ 🚫 SOHA"
+      }
+    },
+    "transcript": {
+      "title": "A GYÓGYMÓD, AMIT ELREJTETTEK",
+      "subtitle": "Teljes Tanúvallomás Átirat", 
+      "description": "Szűretlen. Cenzúrázatlan. \"A Gyógymód, Amit Elrejtettek - Ébredj A Fene Fenébe!\" teljes szövege",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Figyelmeztetés:</span> Bármely cég vagy termék, amit ezekben a szövegekben említenek, kizárólag példaként szolgál szélesebb ipari mintákra. Semmi sem szándékozik kiemelni egy márkát vagy entitást. Ez egy tiltakozás a szisztematikus megtévesztés ellen — nem személyes támadás.",
+      "sections": {
+        "doctorsCut": "Orvosi Rész - Nyitó Nyilatkozat",
+        "primaryEvidence": "Elsődleges Bizonyítékok - A Megtévesztés", 
+        "declaration": "Ellenállás Nyilatkozata",
+        "cancerTestimony": "Rák Tanúbizonyság - Metabolikus Igazság",
+        "politicalChallenge": "Politikai Kihívás - MAHA Felelősségre vonás",
+        "finalDeclaration": "Végső Hadüzenet",
+        "closingStatement": "Záró Nyilatkozat",
+        "extendedEvidence": "Kiterjesztett Bizonyítékok - A Gabona Megtévesztés",
+        "systemicCorruption": "Rendszerszintű Korrupció - Az Üzleti Modell",
+        "callToAwakening": "Ébredésre Szólítás",
+        "finalEvidence": "Végső Bizonyítékok - Igazi Étel Igazolás"
+      },
+      "lyrics": {
+        "doctorsCut": "Igen,\n\nEZ NEM DAL, EZ EGY ROHADT TANÚVALLOMÁS!\nMinden életért, amit tönkretett a hamis étel, hamis tudomány és megvett orvosok.\nEz azokért van, akiket betegen próbáltak tartani...\nKibaszottul felébredtünk és gyorsan jövünk.",
+        "primaryEvidence": "Hazugságokat etettek velünk a bölcsőtől a sürgősségig,\nCukorbombák a müslidben, édes halál egy üvegben.\n\"A kalória kalória\" igen, mondd ezt a tudománynak,\nMíg milliárd dolláros trónokat építettek metabolikus erőszakra.\n\nLustig törte meg először \"Ez a szar egyenesen méreg.\"\nA fruktóz úgy üti a májat, mint egy bourbon csepp, figyelmeztetés nélkül.\n\"Csak fusd le,\" mondták, szóval ittad, hitted.\nMost diabéteszesés vagy, depressziós és legyőzött.\n\nHyman felemelte a zászlót \"az étel lopva öl minket,\"\nMíg a Kellogg's meggazdagodott egészségesnek tűnő mérget gyártva.\nBikman ledobta az igazságot, az inzulin a kísértet a szobában,\nDe az orvosod a '92-ben ragadt, végzetet firkálva.",
+        "declaration": "Nem félek kiabálni, hogy ez bűn\nPénzt kapnak, miközben mérgezik az agyad!\nEz nem balszerencse, ez tervezett betegség!\nKibaszottul éberek vagyunk, most halljatok kiabálni!\n\nNem félek felvenni a harcot\nA rendszer ellen, ami rákot etet minden rohadt éjjel!\nNem vagyunk a marhátok, nem vagyunk a birkáitok.\nEleget ettünk a hazugságaitokból, most rohangálunk az utcákon.",
+        "cancerTestimony": "Seyfried ledobta a bombát, a rák nem végzet.\nEz egy metabolikus összeomlás, amit segítettetek megszervezni.\nAtombombáztátok a sejtjeinket cukorral, megöltétek a mitokondriumokat tisztára,\nAztán a géneinket hibáztattátok, nem, szarjunk rá erre a rutinra.\n\nGlukóz. Glutamin. Ez a rák nagy oktánszáma.\nÉheztessétek a fenevadot. Vágják el a kötelet. Dobjátok a lángot.\nÚgy adjátok a kemót, mint a Skittles-t és ellátásnak nevezitek,\nMíg az igazi gyógymódok rothadnak, eltemetve, lecsupaszítva.\n\nA böjt öli a daganatokat, tények, bebizonyított.\nMondjátok ezt az igazgatótanácsban, nézzétek, ahogy a Big Pharma dühöng.\nInkább szenvednének, mint egy napig böjtölni,\nMert a meggyógyult emberek nem fizetnek nekik.",
+        "politicalChallenge": "Most RFK-nak van a szék, a mikrofon, a kormány\nTrump átadta neki a hatalmat, szóval mi az igazi üzlet?\nMegígértétek a tisztogatást, a MAHA forradalmat\nDe hol az igazság, nem csak a megoldás?\n\nMéregnek neveztétek a Red 40-et, igen, szóval lendítsétek a fejszét!\nHagyjátok abba a sajtótájékoztatókat és kezdjétek dobálni a tényeket.\nBobby, ne legyél szellem öltönyben és nyakkendőben\nHáborúra szavaztunk, nem több kompromisszumos hazugságra.",
+        "finalDeclaration": "Nem félünk meggyújtani a gyufát!\nLelepezzük a csalást, égessétek el a tételt!\nLustig, Bikman, Hyman, Means\nAz igazság harcosai nem térdelnek királynők vagy királyok előtt!\n\nNem félünk eltörni a láncot\nMetabolikus harcosok fájdalomból születve!\nRák. Diabétesz. ADHD.\nMinden kibaszott hazugság, amit eladtak, KISZABADULUNK!",
+        "closingStatement": "Soha nem akartak, hogy egészséges legyél, azt akarták, hogy gyenge legyél.\nBeteg, függő, zsibbadt és túl fáradt a beszédhez.\nDe most látjuk. Minden kibaszott lépést.\nÉs nem megyünk vissza, áttörjük.\n\nMEHET!",
+        "extendedEvidence": "Teljes kiőrlésűnek nevezték, de ez egy kibaszott trükk,\nSzedd ki a rostot, emeld a vércukrot, nézd, ahogy a rendszered megbetegszik.\nA liszt nem étel, ez álruhás keményítő,\nOlyan gyorsan cukorrá válik, hogy besötétülnek a szemeid.\n\nMark Hyman lebontotta \"Cukor és keményítő, ugyanaz az út,\"\nEgyenesen az inzulin pokolba és egy diabéteszes kódba vezet.\nNem csak sütemény, ez a szendvicsed, a pirítósod,\nAzt hiszed, ez egészséges étel? Nem, ez a metabolikus kísértet.\n\nLustig megmutatta a tudományt, a finomított gabonák gyulladnak,\nA mitokondriumok fulladnak, a gyulladás felszáll.\nNem \"egy kalória egy kalória,\" ez kibaszott átverés,\nA fehér liszt keményebben üt, mint a cukor, magával vive a rákot.\n\nFáradtnak érzed magad? Ködösnek? Nem tudod leadni a hasat?\nEz nem az életkor, ez a feldolgozott étel a beleidben.\nA liszt csak cukor egészséges arccal,\nEltéríti az éhséged, egy helyben tart.",
+        "systemicCorruption": "Calley & Casey Means egyenesen mondta, visszavonulás nélkül,\n\"Az orvosok akkor profitálnak, ha beteg vagy, nem amikor eszel.\"\nLobbiztak az iskolai ebédekért fluoreszkáló szarral,\nAztán azt mondták nekünk szegényeknek, \"nem engedhetjük meg\" az igazi nasit.\n\nDe most kiegészítőket adnak el, mi az üzlet?\nA rendszer ellen harcolsz vagy csak csinálod az ételed?\nA nagy élelmiszercégek magolaj latyakot adnak el és azt mondják, \"kiegyensúlyozott és okos,\"\nMíg a gyerekeink korán érik el a pubertást és a családok szétesnek.\n\nRendszerszintű, manipulált, ez egy kibaszott támadás,\nÉs még mindig azon töprengsz, miért nem tudsz visszapattanni?\nMenjünk VISSZA!",
+        "callToAwakening": "Törőttnek érzed magad? Nem vagy az. Elárultak.\nMilliárdosok által, akik Istent játszanak egy pengékkel teli laborban.\nMegvett élelmiszer-piramisok és elcsavart politikák által,\nFehér köpenyek szponzorokkal, besorozták az egészséged.\n\nEz nem a diétáról szól, ez háború az akaratodért,\nAhol a hamis étel lassan öl és a csend ölhet.\nDe megtörjük ezt a csendet, igazság az ereinkben,\nNincs több keményítő csapda, nincs több inzulin lánc.",
+        "finalEvidence": "Elriasztották anyádat, hogy tojással tápláljon,\nAzt mondták, a koleszterin öl, de ők törik a lábaidat.\nStatin reggelire, Ozempic életre,\nHamis javítások, miközben élesítik a kést.\n\nDe az igazság most kint van, a tojássárgája királyok,\nA természet multivitaminja, szárnyakkal telítve.\nKolin az agynak, protein a tűznek,\nEz a sárgája harcosokat hajt, nem vállalati hazudozókat.\n\nDémonizálták a húst, dobozba tették a növényeket,\nDe ezek a szójaolajok ölnek, miközben részvényeket sorakoztatnak.\nBen Bikman mondta, ne félj a zsiradéktól,\nFélj a kibaszott inzulintól, ami lenget a ütőt.\n\n100% fűvel etetett, ez a kód,\nAhol a tehenek szabadon kóborolnak és a tápanyagok felrobbannak.\nNem hizlaló méreg gabonával pumpálva,\nHanem vas, cink, B12 minden érben.\n\nA protein izmot épít, ez élet, ez javítás,\nDe azt mondják a gyerekeiteknek, hogy a vörös hús rémálom?\nNem!... ez agymosás egy tányéron,\nMíg 3-ból 1 gyerek krónikus súlyt hord.\n\nSteakre van szükségünk. Erőre van szükségünk. Igazságra van szükségünk egy villáról,\nNe rózsaszín nyálkára és magolagjra a sötétben préselt.\nA vörös hús nem a gonosz, ez volt a gyógymód,\nEgőért, fókuszért, tiszta jövőért.\n\nSzóval süssétek azokat a tojásokat, pirítsátok azt a ribeye-t,\nNeveljétek fel a gyerekeiteket erősnek, ne hagyjátok repülni a baromságot.\nMert míg ők csalással bevont müsliket tolnak,\nVissza követeljük az egészségünket.\n\nMost törjétek meg a ciklust és adjátok tovább a kibaszott tojásokat.\nMert én megcsináltam és ti lesztek a következők!"
+      }
+    },
+    "ui": {
+      "navigation": {
+        "first": "⏮ Első",
+        "previous": "◀ Előző", 
+        "next": "Következő ▶",
+        "last": "Utolsó ⏭",
+        "page": "Oldal",
+        "of": "az",
+        "photos": "Fotó",
+        "subtitleNote": ""
+      },
+      "modal": {
+        "close": "×",
+        "prevArrow": "◀",
+        "nextArrow": "▶"
+      },
+      "buttons": {
+        "backToMain": "◀ Vissza A Főoldalra"
+      }
+    }
+  }
+}

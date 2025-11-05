@@ -1,0 +1,66 @@
+# Refactored Site Structure
+
+## File Organization
+
+```
+/
+├── index2.html                    (New main page - rename to index.html when ready)
+├── exhibit_a.html                 (Refactored Exhibit A)
+├── exhibit_b.html                 (Refactored Exhibit B) 
+├── exhibit_c.html                 (Refactored Exhibit C)
+├── the-cure-memorandum.html       (Refactored Memorandum)
+├── deposition-transcript.html     (Refactored Transcript)
+│
+├── data/                          (Centralized data files)
+│   ├── language_system.js         (Language loading system)
+│   ├── exhibit_a_images.js        (47 before photo filenames)
+│   ├── exhibit_b_images.js        (32 after photo filenames)
+│   └── exhibit_c_images.js        (940 food photo filenames)
+│
+├── languages/                     (Translation files)
+│   ├── en.json                    (English content)
+│   ├── de.json                    (German - future)
+│   ├── es.json                    (Spanish - future)
+│   └── [other languages].json    (Future translations)
+│
+├── shared/                        (Shared assets)
+│   ├── background.jpg             (Move from root)
+│   └── The_Cure_They_Hid.png      (Move from root)
+│
+├── exhibit-a-before/              (Keep existing - 47 photos)
+├── exhibit-b-after/               (Keep existing - 32 photos)
+└── exhibit-c-food-evidence/       (Keep existing - 940 photos)
+```
+
+## What You Need To Do
+
+1. **Copy image filenames** from your existing files:
+   - Copy all filenames from `exhibit_a.html` → paste into `data/exhibit_a_images.js`
+   - Copy all filenames from `exhibit_b.html` → paste into `data/exhibit_b_images.js`  
+   - Copy all filenames from `exhibit_c.html` → paste into `data/exhibit_c_images.js`
+
+2. **Move shared assets:**
+   - Create `shared/` folder
+   - Move `background.jpg` and `The_Cure_They_Hid.png` into `shared/`
+
+3. **Test the refactored site:**
+   - Upload all new files alongside your existing site
+   - Test `index2.html` thoroughly
+   - When ready: rename `index.html` → `index-backup.html` and `index2.html` → `index.html`
+
+## Adding New Languages (Future)
+
+1. Hand me the `en.json` file
+2. Say "translate to German" (or any language)
+3. I create `de.json` with all content translated
+4. Upload the new JSON file
+5. German site works instantly!
+
+## Benefits
+
+- ✅ Single source of truth for all images
+- ✅ Easy to add/remove/reorder photos globally  
+- ✅ Add new languages in minutes, not hours
+- ✅ No code duplication
+- ✅ Maintainable and scalable
+- ✅ Zero downtime deployment

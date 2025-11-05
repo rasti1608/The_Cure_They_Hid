@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-translate="memorandum.title">The Cure They Hid - Memorandum</title>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JXFDK8T9E7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JXFDK8T9E7');
+  </script>
+  
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(rgba(230, 126, 34, 0.4), rgba(230, 126, 34, 0.4)), url('shared/background.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: white;
+      min-height: 100vh;
+    }
+
+/* RTL ONLY for specific language codes */
+body[data-lang="ar"], 
+body[data-lang="eg"], 
+body[data-lang="he"], 
+body[data-lang="ir"], 
+body[data-lang="pk"] {
+ direction: rtl !important;
+}
+
+body[data-lang="ar"] *, 
+body[data-lang="eg"] *, 
+body[data-lang="he"] *, 
+body[data-lang="ir"] *, 
+body[data-lang="pk"] * {
+ direction: rtl !important;
+ text-align: right !important;
+}
+
+/* Keep these CENTERED for RTL languages */
+body[data-lang="ar"] .header,
+body[data-lang="eg"] .header,
+body[data-lang="he"] .header,
+body[data-lang="ir"] .header,
+body[data-lang="pk"] .header,
+body[data-lang="ar"] .header h1,
+body[data-lang="eg"] .header h1,
+body[data-lang="he"] .header h1,
+body[data-lang="ir"] .header h1,
+body[data-lang="pk"] .header h1,
+body[data-lang="ar"] .subtitle,
+body[data-lang="eg"] .subtitle,
+body[data-lang="he"] .subtitle,
+body[data-lang="ir"] .subtitle,
+body[data-lang="pk"] .subtitle,
+body[data-lang="ar"] .description,
+body[data-lang="eg"] .description,
+body[data-lang="he"] .description,
+body[data-lang="ir"] .description,
+body[data-lang="pk"] .description,
+body[data-lang="ar"] .disclaimer-box,
+body[data-lang="eg"] .disclaimer-box,
+body[data-lang="he"] .disclaimer-box,
+body[data-lang="ir"] .disclaimer-box,
+body[data-lang="pk"] .disclaimer-box,
+body[data-lang="ar"] .disclaimer,
+body[data-lang="eg"] .disclaimer,
+body[data-lang="he"] .disclaimer,
+body[data-lang="ir"] .disclaimer,
+body[data-lang="pk"] .disclaimer,
+body[data-lang="ar"] .footer,
+body[data-lang="eg"] .footer,
+body[data-lang="he"] .footer,
+body[data-lang="ir"] .footer,
+body[data-lang="pk"] .footer {
+ text-align: center !important;
+}
+
+/* Let these stay RIGHT-ALIGNED for RTL languages */
+body[data-lang="ar"] .section-header,
+body[data-lang="eg"] .section-header,
+body[data-lang="he"] .section-header,
+body[data-lang="ir"] .section-header,
+body[data-lang="pk"] .section-header {
+ text-align: right !important;
+}
+
+/* Keep navigation normal for RTL languages */
+body[data-lang="ar"] .back-to-main-top,
+body[data-lang="eg"] .back-to-main-top,
+body[data-lang="he"] .back-to-main-top,
+body[data-lang="ir"] .back-to-main-top,
+body[data-lang="pk"] .back-to-main-top,
+body[data-lang="ar"] .language-selector,
+body[data-lang="eg"] .language-selector,
+body[data-lang="he"] .language-selector,
+body[data-lang="ir"] .language-selector,
+body[data-lang="pk"] .language-selector {
+ text-align: left !important;
+ direction: ltr !important;
+}
+
+/* Corrected footer signature centering for RTL */
+body[data-lang="ar"] .signature-box,
+body[data-lang="eg"] .signature-box,
+body[data-lang="he"] .signature-box,
+body[data-lang="ir"] .signature-box,
+body[data-lang="pk"] .signature-box,
+body[data-lang="ar"] .signature-box .section-text,
+body[data-lang="eg"] .signature-box .section-text,
+body[data-lang="he"] .signature-box .section-text,
+body[data-lang="ir"] .signature-box .section-text,
+body[data-lang="pk"] .signature-box .section-text {
+  text-align: center !important;
+}
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .back-to-main-top {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: rgba(230, 126, 34, 0.9);
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 25px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: all 0.3s ease;
+      z-index: 100;
+      border: 2px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .back-to-main-top:hover {
+      background: rgba(230, 126, 34, 1);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(230, 126, 34, 0.4);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    .content-container {
+      background: rgba(0,0,0,0.7);
+      padding: 40px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      border: 2px solid rgba(230, 126, 34, 0.2);
+      backdrop-filter: blur(10px);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+      background: rgba(0,0,0,0.7);
+      padding: 30px;
+      border-radius: 15px;
+      border: 3px solid rgba(230, 126, 34, 0.3);
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 3em;
+      font-weight: 800;
+      text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #e67e22;
+      margin-bottom: 15px;
+    }
+
+    .subtitle {
+      font-size: 1.5em;
+      font-weight: bold;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+      font-style: italic;
+      color: #e67e22;
+    }
+
+    .disclaimer {
+      background: rgba(0,0,0,0.5);
+      padding: 15px 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-style: italic;
+      font-size: 0.87em;
+      color: #f5f5f5;
+      text-align: center;
+    }
+
+    .section-header {
+      font-size: 1.8em;
+      margin-bottom: 20px;
+      color: #e67e22;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+      border-bottom: 2px solid rgba(230, 126, 34, 0.5);
+      padding-bottom: 10px;
+    }
+
+    .section-text {
+      font-size: 1.1em;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.95);
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .strong-text {
+      font-weight: 700;
+      color: rgba(255,255,255,1);
+    }
+
+    .quote-box {
+      background: rgba(230, 126, 34, 0.2);
+      border-left: 4px solid #e67e22;
+      padding: 20px;
+      margin: 25px 0;
+      font-style: italic;
+      border-radius: 8px;
+    }
+
+    .book-list {
+      margin: 20px 0;
+    }
+
+    .book-list ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .book-list li {
+      margin: 12px 0;
+      padding: 12px;
+      background: rgba(230, 126, 34, 0.15);
+      border-radius: 8px;
+      border-left: 3px solid #e67e22;
+    }
+
+    .bullet-points ul {
+      margin: 15px 0;
+      padding-left: 25px;
+    }
+
+    .bullet-points li {
+      margin: 8px 0;
+      color: rgba(255,255,255,0.95);
+    }
+
+    .signature-box {
+      text-align: center;
+      margin-top: 30px;
+      padding: 20px;
+      border-top: 2px solid rgba(230, 126, 34, 0.3);
+    }
+
+    .back-button {
+      display: block;
+      width: 200px;
+      margin: 30px auto;
+      padding: 15px;
+      background: rgba(0,0,0,0.3);
+      color: white;
+      text-decoration: none;
+      text-align: center;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .back-button:hover {
+      background: rgba(0,0,0,0.5);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(230, 126, 34, 0.4);
+    }
+
+    .footer {
+      background: rgba(0,0,0,0.8);
+      padding: 20px;
+      text-align: center;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 0.9em;
+      color: rgba(255,255,255,0.6);
+      margin-top: 50px;
+    }
+
+    /* Audio Player Bar Styles */
+    .audio-player-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid rgba(255, 140, 66, 0.5);
+      padding: 12px 20px;
+      z-index: 9999;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    }
+
+    .audio-player-container {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .tts-btn {
+      background: linear-gradient(135deg, #ff8c42, #e67e22);
+      color: white;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      min-width: 50px;
+    }
+
+    .tts-btn:hover {
+      background: linear-gradient(135deg, #ff9f5a, #ff8c42);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(255, 140, 66, 0.5);
+      border-color: rgba(255, 255, 255, 0.5);
+    }
+
+    .tts-btn:active {
+      transform: translateY(0);
+    }
+
+    .tts-btn-primary {
+      font-size: 18px;
+      padding: 10px 24px;
+    }
+
+    .tts-btn-secondary {
+      background: linear-gradient(135deg, #555, #333);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .tts-btn-secondary:hover {
+      background: linear-gradient(135deg, #666, #444);
+      border-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .speed-control {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .speed-label {
+      color: white;
+      font-weight: 600;
+      font-size: 14px;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+    }
+
+    .speed-select {
+      background: rgba(255, 255, 255, 0.1);
+      color: white;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      padding: 8px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(5px);
+    }
+
+    .speed-select:hover {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    .speed-select:focus {
+      outline: none;
+      border-color: #ff8c42;
+      box-shadow: 0 0 10px rgba(255, 140, 66, 0.5);
+    }
+
+    /* Adjust body padding when audio player is present */
+    body.has-audio-player {
+      padding-top: 80px;
+    }
+
+    @media (max-width: 768px) {
+      .header h1 {
+        font-size: 2.2em;
+        letter-spacing: 1px;
+      }
+
+      .subtitle {
+        font-size: 1.3em;
+      }
+
+      .content-container {
+        padding: 25px;
+      }
+
+      .section-text {
+        font-size: 1em;
+      }
+
+      .section-header {
+        font-size: 1.4em;
+      }
+
+      .audio-player-bar {
+        padding: 10px 15px;
+      }
+
+      .audio-player-container {
+        gap: 10px;
+      }
+
+      .tts-btn {
+        padding: 8px 16px;
+        font-size: 14px;
+        min-width: 45px;
+      }
+
+      .tts-btn-primary {
+        font-size: 16px;
+        padding: 8px 20px;
+      }
+
+      .speed-label {
+        font-size: 12px;
+      }
+
+      .speed-select {
+        padding: 6px 10px;
+        font-size: 12px;
+      }
+
+      body.has-audio-player {
+        padding-top: 70px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="index.html" class="back-to-main-top" data-translate="nav.backToMain">← BACK TO MAIN</a>
+    
+    <div class="header">
+      <h1 data-translate="memorandum.title">THE CURE THEY HID</h1>
+      <p class="subtitle" data-translate="memorandum.subtitle">A Living Deposition</p>
+      <div class="disclaimer" id="disclaimer-content">
+        <!-- Disclaimer will be loaded via JavaScript -->
+      </div>
+    </div>
+
+    <!-- Content sections will be loaded via JavaScript -->
+    <div id="content-sections"></div>
+
+    <a href="index.html" class="back-button" data-translate="ui.buttons.backToMain">◀ Back to Main</a>
+  </div>
+
+  <div class="footer" data-translate="site.copyright">
+    © TheCureTheyHid.com, 2025
+  </div>
+
+  <!-- Load language system -->
+  <script src="data/language_system.js"></script>
+
+  <!-- Load Text-to-Speech system -->
+  <script src="data/text-to-speech.js"></script>
+
+  <script>
+    // Apply translations and load content
+    async function initializePage() {
+      try {
+        await languageSystem.init();
+        
+        // Apply basic translations
+        document.querySelectorAll('[data-translate]').forEach(element => {
+          const key = element.getAttribute('data-translate');
+          const translation = languageSystem.getText(key);
+          
+          if (element.tagName === 'TITLE') {
+            element.textContent = translation;
+          } else {
+            element.textContent = translation;
+          }
+        });
+        
+        // Load disclaimer
+        const disclaimer = languageSystem.getText('memorandum.disclaimer');
+        document.getElementById('disclaimer-content').innerHTML = disclaimer;
+        
+        // Load content sections
+        loadContentSections();
+        
+        console.log('Memorandum page initialized with translations');
+      } catch (error) {
+        console.error('Error initializing page:', error);
+        // Load basic content without translations
+        loadBasicContent();
+      }
+    }
+
+    function loadContentSections() {
+      const sectionsContainer = document.getElementById('content-sections');
+      const sections = languageSystem.getText('memorandum.sections');
+      
+      if (!sections) {
+        loadBasicContent();
+        return;
+      }
+      
+      let contentHtml = '';
+      
+      // Load all sections dynamically
+      const sectionOrder = [
+        'whatThis',
+        'truthBehind', 
+        'howItBegan',
+        'transformation',
+        'foodLies',
+        'rage',
+        'whyDeposition',
+        'whatsNext',
+        'closing'
+      ];
+      
+      sectionOrder.forEach(sectionKey => {
+        const section = sections[sectionKey];
+        if (section) {
+          contentHtml += createSectionContent(section);
+        }
+      });
+      
+      sectionsContainer.innerHTML = contentHtml;
+    }
+
+    function createSectionContent(section) {
+      let html = `
+        <div class="content-container">
+          <div class="section-header">${section.title}</div>
+      `;
+      
+      // Main content paragraphs
+      if (section.content && Array.isArray(section.content)) {
+        section.content.forEach(paragraph => {
+          html += `<div class="section-text">${paragraph}</div>`;
+        });
+      }
+      
+		// Books list (for truthBehind section)
+		if (section.books) {
+		  html += '<div class="section-text"><span class="strong-text">' + (section.booksIntro || 'The key books that shaped my transformation (all read long before the idea of a song ever crossed my mind):') + '</span></div>';
+		  html += '<div class="book-list"><ul>';
+		  section.books.forEach(book => {
+		    html += `<li>${book}</li>`;
+		  });
+		  html += '</ul></div>';
+		}
+      
+      // Note (for truthBehind section)
+      if (section.note) {
+        html += `<div class="section-text"><em>${section.note}</em></div>`;
+      }
+      
+      // Conclusion paragraphs (for truthBehind section)
+      if (section.conclusion && Array.isArray(section.conclusion)) {
+        section.conclusion.forEach(paragraph => {
+          html += `<div class="section-text">${paragraph}</div>`;
+        });
+      }
+      
+      // Bullet points (for transformation section)
+      if (section.bulletPoints) {
+        html += '<div class="bullet-points"><ul>';
+        section.bulletPoints.forEach(point => {
+          html += `<li>${point}</li>`;
+        });
+        html += '</ul></div>';
+      }
+      
+      // Content2 paragraphs (for transformation section)
+      if (section.content2 && Array.isArray(section.content2)) {
+        section.content2.forEach(paragraph => {
+          html += `<div class="section-text">${paragraph}</div>`;
+        });
+      }
+      
+      // No bullet points list (for transformation section)
+      if (section.noBulletPoints) {
+        html += '<div class="bullet-points"><ul>';
+        section.noBulletPoints.forEach(point => {
+          html += `<li>${point}</li>`;
+        });
+        html += '</ul></div>';
+      }
+      
+      // Content3 paragraphs (for transformation section)
+      if (section.content3 && Array.isArray(section.content3)) {
+        section.content3.forEach(paragraph => {
+          html += `<div class="section-text">${paragraph}</div>`;
+        });
+      }
+      
+      // Principles list (for foodLies section)
+      if (section.principlesList) {
+        html += '<div class="bullet-points"><ul>';
+        section.principlesList.forEach(principle => {
+          html += `<li>${principle}</li>`;
+        });
+        html += '</ul></div>';
+      }
+      
+      // Content2 for foodLies section
+      if (section.content2 && Array.isArray(section.content2)) {
+        section.content2.forEach(paragraph => {
+          html += `<div class="section-text">${paragraph}</div>`;
+        });
+      }
+      
+      // Quote box (for foodLies section)
+      if (section.quote) {
+        html += `<div class="quote-box">${section.quote}</div>`;
+      }
+      
+      // Signature (for closing section)
+      if (section.signature) {
+        html += '<div class="signature-box">';
+        section.signature.forEach(line => {
+          html += `<div class="section-text">${line}</div>`;
+        });
+        html += '</div>';
+      }
+      
+      html += '</div>';
+      return html;
+    }
+
+    function loadBasicContent() {
+      // Fallback content if translations fail
+      const sectionsContainer = document.getElementById('content-sections');
+      sectionsContainer.innerHTML = `
+        <div class="content-container">
+          <div class="section-header">What This Document Is</div>
+          <div class="section-text">
+            This isn't a typical "behind the scenes" story. This is context for anyone who watched the video and thought: 
+            <span class="strong-text">"Who is this guy, and where did this come from?"</span>
+          </div>
+          <div class="section-text">
+            What you heard wasn't just a song about health and nutrition. <span class="strong-text">It was a deposition of lived experience</span>, 
+            the truth earned through lived transformation and not just research, but embodiment. Every line came from lived knowledge, not Google. 
+            Every claim was tested in my own body, not a lab.
+          </div>
+          <div class="section-text">
+            If you're here, you probably want to know the real story. Here it is.
+          </div>
+        </div>
+      `;
+    }
+
+    document.addEventListener('DOMContentLoaded', initializePage);
+
+    // Initialize Text-to-Speech Audio Player
+    document.addEventListener('DOMContentLoaded', () => {
+      if (TextToSpeechPlayer.isSupported()) {
+        createAudioPlayerBar();
+        document.body.classList.add('has-audio-player');
+
+        // Re-initialize TTS when language changes
+        const originalApplyTranslations = window.applyTranslations;
+        window.applyTranslations = async function() {
+          if (originalApplyTranslations) await originalApplyTranslations();
+          ttsPlayer.textQueue = []; // Clear queue to re-extract with new language
+          ttsPlayer.stop(); // Stop any playing audio
+        };
+      }
+    });
+  </script>
+</body>
+</html>

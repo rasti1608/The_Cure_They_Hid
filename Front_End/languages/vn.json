@@ -1,0 +1,420 @@
+{
+	"language": {
+	  "code": "vi",
+	  "name": "Tiếng Việt",
+	  "emoji": "🇻🇳",
+	  "image": "vn.png",
+	  "order": 25
+	},
+  "content": {
+    "site": {
+      "title": "Phương Thuốc Họ Đã Giấu",
+      "subtitle": "\"Đây không phải là bài hát, đây là lời chứng sống\"",
+      "description": "Đây không phải là giải trí. Đây là lời chứng. Đây là bằng chứng.",
+      "copyright": "© TheCureTheyHid.com, 2025"
+    },
+    "nav": {
+      "backToMain": "← TRỞ VỀ TRANG CHÍNH"
+    },
+    "toxicDefinition": {
+      "title": "☢️  ĐỘC HẠI: Tại Sao Tôi Dùng Từ Này",
+      "content": [
+        "Những thực phẩm này chứa các hợp chất:",
+        "• Làm tăng insulin liên tục (<strong>chất độc trao đổi chất</strong>)",
+        "• Tạo ra thay đổi hóa học não gây nghiện", 
+        "• Thúc đẩy viêm nhiễm mãn tính",
+        "• Phá vỡ cân bằng hormone",
+        "• Nuôi dưỡng tế bào ung thư",
+        "",
+        "Đây không phải là cường điệu — đây là <strong>hóa sinh học</strong>.",
+        "",
+        "Những thực phẩm này không chỉ trống rỗng — chúng được thiết kế. Lật nhãn và nó trông như một <strong>bộ thí nghiệm hóa học</strong>: Sodium alginate, maltodextrin, mono- và diglycerides, calcium propionate, TBHQ, titanium dioxide, carrageenan, hương vị bơ nhân tạo, \"hương liệu tự nhiên\" — dù đó là gì đi nữa. Tại sao bạn lại ăn thứ đó? Trong tự nhiên, thứ đó mọc ở đâu?",
+        "",
+        "Cơ thể bạn xử lý những thứ này như độc tố:",
+        "• Gan bạn làm việc quá sức để xử lý nó",
+        "• Tế bào bạn hấp thụ stress", 
+        "• Trao đổi chất của bạn dần dần suy sụp",
+        "",
+        "<strong>Những thực phẩm siêu chế biến này là nguyên nhân chính của các đại dịch bệnh mãn tính hiện đại</strong>: <span style=\"color: #e74c3c;\">Tiểu đường type 2, ADHD, Alzheimer, bệnh tim mạch, và tỷ lệ ung thư</span> đã bùng nổ trong 50 năm qua — và đang tấn công những thế hệ ngày càng trẻ — và bây giờ? <strong>BÂY GIỜ CHÚNG ĐANG NHẮM VÀO TRẺ EM CHÚNG TA!</strong> Những bệnh này đã tồn tại trước đây, nhưng chưa bao giờ ở mức thảm khốc như thế này.",
+        "",
+        "Đó là lý do tôi gọi chúng là <span style=\"color: #e74c3c;\"><strong>ĐỘC HẠI</strong></span>. Bởi vì đó chính xác là những gì chúng — và chính xác là những gì chúng làm."
+      ]
+    },
+    "home": {
+      "videoSection": {
+        "title": "Tài Liệu Hỗ Trợ",
+        "description": "Lời chứng đầy đủ giải thích cách đạt được sự thay đổi này và tại sao nó quan trọng.",
+        "buttonText": "📋 ĐỌC BẢN GHI NHỚ"
+      },
+      "exhibits": {
+        "title": "Bằng Chứng Tài Liệu",
+        "exhibitA": {
+          "title": "BẰNG CHỨNG A: TRƯỚC",
+          "subtitle": "SỰ SUY THOÁI<br>~45 HÌNH ẢNH"
+        },
+        "exhibitB": {
+          "title": "BẰNG CHỨNG B: SAU", 
+          "subtitle": "SỰ PHỤC HỒI<br>~32 HÌNH ẢNH"
+        },
+        "exhibitC": {
+          "title": "BẰNG CHỨNG C: BẰNG CHỨNG THỨC ĂN",
+          "subtitle": "PHƯƠNG THUỐC ẨN GIẤU<br>~958 HÌNH ẢNH"
+        },
+        "exhibitD": {
+          "title": "BẰNG CHỨNG D: KHÔNG BAO GIỜ ĂN",
+          "subtitle": "LỜI DỐI HỌ ĐÃ CHO BẠN<br>~323 HÌNH ẢNH - ☢️  <span class=\"toxic-link\">ĐỘC HẠI</span> THỰC PHẨM"
+        },
+        "note": "Những bằng chứng này hỗ trợ lời chứng và cung cấp tài liệu hình ảnh về sự thay đổi đạt được thông qua việc tuân theo các nguyên tắc được nêu trong bản ghi nhớ."
+      },
+      "transcript": {
+        "title": "ĐỌC TOÀN BỘ LỜI CHỨNG",
+        "description": "Không che giấu. Không chỉnh sửa. Toàn bộ lời bài \"Phương Thuốc Họ Đã Giấu - Tỉnh Dậy Đi!\"",
+        "buttonText": "📄 XEM BẢN SAO"
+      },
+"feedback": {
+  "title": "PHẢN HỒI",
+  "text": "Nghĩ là hay không? Nghĩ là bullshit không? Dù sao - tao muốn nghe.<br>📧 <a href=\"mailto:IronRUST@TheCureTheyHid.com\" style=\"color: #e67e22; text-decoration: none;\"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>𝕏 <a href=\"https://x.com/IronRUST_X\" target=\"_blank\" style=\"color: #e67e22; text-decoration: none;\"><strong>@IronRUST_X</strong></a>"
+}
+    },
+    "memorandum": {
+      "title": "PHƯƠNG THUỐC HỌ ĐÃ GIẤU",
+      "subtitle": "Một Lời Chứng Sống",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Tuyên bố từ chối:</span> Để làm rõ, tôi không có liên kết với bất kỳ tác giả hoặc nhà xuất bản nào được đề cập. Tôi không nhận được tiền, sự ủng hộ, hoặc kết nối theo bất kỳ cách nào. Đây chỉ đơn giản là những cuốn sách đã làm tôi hiểu. Chúng có ý nghĩa. Chúng giúp định hình lại cách tôi nhìn thức ăn, sức khỏe, và sự thật. Tôi không quảng cáo chúng, tôi chỉ chia sẻ những gì đã hiệu quả, vì nó đã thay đổi mọi thứ đối với tôi.",
+      "sections": {
+        "whatThis": {
+          "title": "Tài Liệu Này Là Gì",
+          "content": [
+            "Đây không phải là câu chuyện \"hậu trường\" thông thường. Đây là bối cảnh cho bất kỳ ai đã xem video và nghĩ: <span class=\"strong-text\">\"Người này là ai, và điều này đến từ đâu?\"</span>",
+            "Những gì các bạn nghe không chỉ là một bài hát về sức khỏe và dinh dưỡng. <span class=\"strong-text\">Đó là lời chứng của kinh nghiệm sống</span>, sự thật đạt được thông qua sống thực tế chứ không chỉ nghiên cứu, mà là thể hiện. Mỗi dòng đến từ kiến thức sống, không phải Google. Mỗi tuyên bố được thử nghiệm trong chính cơ thể tôi, không phải trong phòng thí nghiệm.",
+            "Nếu các bạn ở đây, có lẽ các bạn muốn biết câu chuyện thực sự. Đây rồi."
+          ]
+        },
+        "truthBehind": {
+          "title": "🔍 Sự Thật Đằng Sau Bài Hát",
+          "content": [
+            "<span class=\"strong-text\">Bài hát này không được lên kế hoạch.</span>",
+            "Khi tôi bắt đầu sự thay đổi của mình khoảng 2 năm trước, âm nhạc thậm chí không có trong radar của tôi. Tôi không biết tôi có thể tạo ra bất cứ thứ gì như thế này. Bài hát đến sau, rất lâu sau, khi cuối cùng tôi có điều gì đó thực sự để nói và phát hiện ra tôi có cách để nói nó.",
+            "<span class=\"strong-text\">Mỗi cái tên tôi đề cập trong bài hát? Tôi đã sống với tiếng nói của họ trong nhiều năm.</span>",
+            "Tôi không nghiên cứu những bác sĩ này để đề cập tên họ. Tôi đọc sách của họ, hấp thụ podcast của họ, và để trí tuệ của họ định hình lại cách tôi nghĩ về thức ăn, sức khỏe, và sự thật. Và có thể liệt kê nhiều hơn nữa, nhưng đây là nền tảng của sự thay đổi của tôi."
+          ],
+          "booksIntro": "Những cuốn sách chính đã định hình sự thay đổi của tôi (tất cả đều được đọc rất lâu trước khi ý tưởng về một bài hát xuất hiện trong đầu tôi):",
+          "books": [
+            "<span class=\"strong-text\">Metabolical</span> - Tiến sĩ Robert Lustig",
+            "<span class=\"strong-text\">Young Forever</span> - Tiến sĩ Mark Hyman",
+            "<span class=\"strong-text\">Why We Get Sick</span> - Tiến sĩ Ben Bikman",
+            "<span class=\"strong-text\">Good Energy</span> - Casey Means"
+          ],
+          "note": "Thành thật mà nói, tôi chưa đọc Cancer as a Metabolic Disease của Tiến sĩ Thomas Seyfried, mặc dù tôi đã hấp thụ hàng giờ phỏng vấn của ông và hiểu phương pháp của ông.",
+          "conclusion": [
+            "<span class=\"strong-text\">Tôi đã nghe có lẽ hàng trăm giờ tất cả những chiến binh vĩ đại này.</span>",
+            "Vì vậy khi cuối cùng tôi ngồi xuống viết, những từ ngữ không đến từ nghiên cứu. Chúng đến từ <span class=\"strong-text\">bên trong tôi. Từ sự đắm chìm. Từ sự thật sống.</span>"
+          ]
+        },
+        "howItBegan": {
+          "title": "🔥 Đây là cách tất cả bắt đầu, khoảnh khắc thay đổi mọi thứ:",
+          "content": [
+            "Tất cả bắt đầu với một khoảnh khắc. Một podcast khiến tôi đứng hình.",
+            "Tiến sĩ Mark Hyman là khách mời trên <em>Tucker Carlson Tonight</em> (Mùa 3, Tập 29), được phát sóng trên Fox Nation vào tháng 3 năm 2023.",
+            "Ông nhìn thẳng vào mắt Tucker và nói điều gì đó như:",
+            "<em>\"Bạn có biết nguyên nhân số một gây ung thư là gì không?\"</em><br><em>\"Đường.\"</em>",
+            "Và thế thôi.<br>Khoảnh khắc đó đã phá vỡ mọi thứ.<br>Tôi sẽ không bao giờ quên nó.",
+            "Ông tiếp tục giải thích rằng <span class=\"strong-text\">carbohydrate tinh chế, tinh bột, bột mì, ngũ cốc chế biến không khác gì đường.</span> Thực tế, thường tệ hơn. <span class=\"strong-text\">Đối với cơ thể bạn, tất cả đều là đường.</span>",
+            "Đó là lúc nó đánh vào tôi.<br>Tôi từng nghĩ tránh bánh mì là để trông đẹp.<br>Đột nhiên tôi nhận ra, đây không phải về vanity.<br>Đây là về survival.<br>Đây là về các bệnh mãn tính bùng nổ ở khắp mọi nơi.<br>Đây là về ung thư.",
+            "Cuộc phỏng vấn đó dẫn tôi đến Young Forever, nơi Hyman lặp đi lặp lại:",
+            "\"Starch is sugar. Starch is sugar. Flour is sugar.\"",
+            "Ông thậm chí dừng lại trong cuốn sách để xin lỗi về việc nói điều này quá thường xuyên, nhưng sau đó giải thích nó quá quan trọng để không nói.<br>Và ông đúng.<br>Tôi nghe lại những chương đó nhiều lần. Giống như cuối cùng ai đó đã bẻ khóa đầu tôi và đổ sự thật vào.",
+            "Nhưng có một câu khác cũng tác động mạnh mẽ: \"Food is not like medicine. Food IS medicine.\"",
+            "Đó là lúc mọi thứ click. Đây không phải về ăn kiêng. Đây là về chữa lành. Đây là về việc sử dụng thức ăn như thuốc mà nó luôn được dự định.",
+            "Nhưng đó chỉ là khởi đầu.",
+            "Tôi trở nên ám ảnh. Tôi bắt đầu đào sâu vào một thế giới mà tôi thậm chí không biết là tồn tại.",
+            "Điều đó dẫn tôi đến Tiến sĩ Lustig và cuốn sách Metabolical của ông, tiết lộ hai sự thật lớn:",
+            "Thức ăn không chỉ ảnh hưởng đến cân nặng, mà nó thúc đẩy hầu như mọi bệnh mãn tính.",
+            "Chúng ta đã bị nói dối. Có hệ thống. Bởi ngành thực phẩm, bởi các tập đoàn, thậm chí bởi các bộ phận của hệ thống y tế.",
+            "Không chỉ là lựa chọn sai. Đây là sự nhầm lẫn được thiết kế. Thiết kế gây nghiện. Lợi nhuận trên sự thật.",
+            "Sau đó đến Ben Bikman, người đầu tiên thực sự dạy tôi insulin là gì.<br>Nó làm gì.<br>Tại sao nó quan trọng.<br>Và cách kiểm soát insulin là chìa khóa của mọi thứ.<br>Không có ai tốt hơn ông trong toàn vũ trụ về chủ đề này và một khi bạn hiểu nó, không có gì trông giống như trước.",
+            "Thomas Seyfried cho tôi thấy ung thư thực sự là gì - không phải bí ẩn mà họ nói với chúng ta, mà là sự sụp đổ trao đổi chất.<br>Và Good Energy của Casey Means thêm một góc nhìn khác về hiểu biết sức khỏe trao đổi chất.",
+            "Mỗi cuốn sách.<br>Mỗi bác sĩ.<br>Mỗi sự thật.<br>Không chỉ là học tập, đây là deprogramming.",
+            "Tôi đã nghe nhiều tiếng nói xuất sắc khác trong lĩnh vực này, nhưng đây là những nhà tư tưởng nền tảng đã lật ngược toàn bộ thế giới của tôi.",
+            "Lustig. Hyman. Bikman.<br>Không thể thương lượng.",
+            "Seyfried cũng thuộc về đây, đơn giản vì ung thư không chỉ là vận rủi. Nó là trao đổi chất.",
+            "Có những người khác, và tôi có thể kể thêm nhiều tên. Nhưng đây là những người đã xây dựng nền tảng mà tôi hiện đang đứng trên."
+          ]
+        },
+        "transformation": {
+          "title": "💪 Sự Thay Đổi",
+          "content": [
+            "<span class=\"strong-text\">Tôi sẽ tròn 51 tuổi vào tháng 8 này. Sự thay đổi này không xảy ra ở tuổi 20 hay 30, mà diễn ra ở cuối tuổi 40.</span>",
+            "<span class=\"strong-text\">Những hình ảnh tự nói lên tất cả:</span>"
+          ],
+          "bulletPoints": [
+            "<span class=\"strong-text\">Trước:</span> Suốt cuộc đời tôi",
+            "<span class=\"strong-text\">Sau:</span> 49+"
+          ],
+          "content2": [
+            "<span class=\"strong-text\">Đây là những hình ảnh thật. Không chỉnh sửa. Không filter, không Photoshop. Đây là tôi.</span>",
+            "<span class=\"strong-text\">Sự thay đổi diễn ra trong chưa đầy một năm.</span>"
+          ],
+          "noBulletPoints": [
+            "Không steroid",
+            "Không bột protein", 
+            "Không thực phẩm bổ sung",
+            "Không chương trình trả phí",
+            "Không \"biohacks\""
+          ],
+          "content3": [
+            "<span class=\"strong-text\">Chỉ thức ăn thật, nấu ở nhà và những nguyên tắc mà các bác sĩ này đã dạy trong nhiều năm.</span>",
+            "<span class=\"strong-text\">Đây là lần đầu tiên trong đời tôi có thể thấy cơ bụng.</span>",
+            "Không phải lần đầu tiên kể từ đại học, không phải lúc tôi trông đẹp nhất, mà <span class=\"strong-text\">lần đầu tiên. Bao giờ hết.</span>",
+            "Và tôi đã ở tuổi 50.",
+            "Nhưng đây không phải về việc theo đuổi six-pack. Đó chỉ là tác dụng phụ. Những gì thay đổi là năng lượng, tâm trí, mối quan hệ với thức ăn, sự hiểu biết về sự thật của tôi.",
+            "<span class=\"strong-text\">Đây không phải là thay đổi thẩm mỹ. Đây là tái sinh trao đổi chất.</span>"
+          ]
+        },
+        "foodLies": {
+          "title": "🍎 Những Lời Dối Trá Về Thức Ăn và Giải Pháp Thực Sự",
+          "content": [
+            "<span class=\"strong-text\">Điều tôi học được: Bạn phải đi 100%.</span>",
+            "Đó là điều không ai nói với bạn. Mọi người nói tôi đi quá xa, và có lẽ với họ, tôi có đi xa. Nhưng thành thật mà nói, cái \"quá xa\" này chính là cách mọi người nên ăn.",
+            "Hầu hết mọi người đã đang sống ở mức cực đoan, chỉ là theo hướng sai. Họ gọi thói quen của tôi là intense trong khi họ ăn dầu hạt, đường, ngũ cốc, và thuốc như thể đó là bình thường.",
+            "<span class=\"strong-text\">Trong nhiều năm, tôi cũng giống họ.</span> Ngay cả khi tôi cố gắng giảm cân hoặc trở nên khỏe mạnh, và tôi đã làm, nhiều lần, nhưng đó là đau khổ liên tục. Luôn đói, luôn chiến đấu với thức ăn. Vì tôi luôn để cửa sau mở. Vì tôi không hiểu các nguyên tắc:"
+          ],
+          "principlesList": [
+            "\"Chà... một chút bánh mì thôi cũng ổn\"",
+            "\"Chỉ một miếng ở đây đó thôi\"",
+            "\"Tôi ăn sạch hầu hết thời gian, chỉ là không hoàn toàn\""
+          ],
+          "content2": [
+            "Nhưng cái <em>\"một chút thôi\"</em> đó là thứ đã giữ tôi mắc kẹt. Vì miễn là bạn vẫn để đường và tinh bột làm tăng insulin, bạn vẫn đang trong chu kỳ nghiện, tăng đột biến, sụp đổ, đói. Lặp đi lặp lại."
+          ],
+          "quote": "Nó nhắc tôi về việc nói chuyện với một người nghiện rượu nói: \"Ồ tôi đã bỏ, tôi chỉ uống vài ly mỗi ngày thôi.\"",
+          "content3": [
+            "Đó là nơi tôi mắc kẹt trong nhiều năm. Nhưng một khi tôi hoàn toàn từ bỏ rác rưởi, đó là lúc cuối cùng tôi được tự do.",
+            "<span class=\"strong-text\">Không chỉ gầy. Trong sạch.</span>",
+            "Và với sự trong sạch đó đến điều tôi chưa bao giờ mong đợi: <span class=\"strong-text\">sự no thực sự.</span> Không phải kiểu đến từ việc nhồi nhét bản thân, mà kiểu mà bạn chỉ... ổn. Thỏa mãn. Cân bằng. <span class=\"strong-text\">Không luôn đói.</span>",
+            "Trước đây, tôi luôn chiến đấu với thức ăn. Luôn nghĩ về miếng tiếp theo. Bây giờ? Tôi không đau khổ. Tôi không đói. Tôi đang sống và vẫn không tăng cân.",
+            "<span class=\"strong-text\">Cơ thể bạn vẫn muốn phát triển.</span> Bạn chỉ cần ngừng đầu độc nó và bắt đầu nuôi nó cho những gì nó thực sự được tạo ra.",
+            "Họ nói với bạn một khi bạn đạt 40 hoặc 50, tất cả đều đi xuống. \"Bạn không thể tăng cơ nữa.\" \"Đã quá muộn.\" \"Chỉ tập trung vào duy trì thôi.\"",
+            "<span class=\"strong-text\">ĐÓ LÀ TÀI NÓI!</span>",
+            "Tôi đã xây dựng nhiều cơ bắp ở lưng, cánh tay, và ngực trong 18-24 tháng qua hơn tôi đã làm trong 20 năm qua."
+          ]
+        },
+        "rage": {
+          "title": "🔥 Cơn Giận Đã Châm Ngòi",
+          "content": [
+            "<span class=\"strong-text\">Điều cuối cùng khiến tôi viết bài hát này không phải là lý thuyết. Đó là nỗi đau.</span>",
+            "<span class=\"strong-text\">Nhìn cha mẹ tôi héo úa.</span>",
+            "Cả hai đều ở độ tuổi 70. Cha tôi thừa cân, tiểu đường type 2, sống sót sau ung thư ruột kết. Mẹ tôi đang đi theo con đường tương tự.",
+            "<span class=\"strong-text\">Mười viên thuốc, ba lần một ngày. Mỗi người.</span>",
+            "Họ tin rằng đó chỉ là già, vẫn nghĩ tôi là người cực đoan, nhưng tôi là người đi bộ, người di chuyển, người sống.",
+            "<span class=\"strong-text\">Mẹ tôi đã giảm khoảng 40 pound gần đây, và không phải vì tôi coaching bà, mà vì bà bắt đầu chú ý. Cả hai đều vậy. Từ từ, họ bắt đầu lắng nghe những gì tôi nói, thấy cách tôi sống, và tự thực hiện những thay đổi nhỏ. Tôi đã thuyết phục cả hai đi bộ thay vì lái xe một block. Nhưng quan trọng hơn, họ bắt đầu quan sát những gì họ đưa vào miệng.</span> Không hoàn hảo. Không hoàn toàn. Nhưng đã bắt đầu. Và đó là tất cả. Chỉ cần nhận ra rằng <span class=\"strong-text\">thức ăn là nền tảng - những gì bạn ăn quan trọng hơn bất cứ thứ gì khác - đó đã là một chiến thắng lớn.</span> Dù họ có đi hết con đường hay không, ít nhất bây giờ họ thấy được.",
+            "<span class=\"strong-text\">Nhưng sự thật?</span> Nó vẫn giống như cố gắng kéo ai đó ra khỏi một chiếc thuyền đang chìm mà người đó đã chấp nhận việc chết đuối.",
+            "<span class=\"strong-text\">Đó là điều cuối cùng đã đốt cháy ngọn lửa.</span> Vì tôi không chỉ tức giận cho bản thân. Tôi tức giận cho tất cả những người đã bị nói dối.",
+            "Hàng triệu người được nói: <em>\"Đây chỉ là cách già đi trông như thế nào.\"</em>",
+            "<span class=\"strong-text\">Không. Không phải vậy.</span>",
+            "Và đó là lý do tôi viết bài hát. Không phải vì tôi có kế hoạch. Không phải vì tôi muốn thu hút sự chú ý. Vì tôi đã quá tức giận và không có nơi nào khác để đặt ngọn lửa."
+          ]
+        },
+        "whyDeposition": {
+          "title": "⚖️ Tại Sao Bài Hát Này Không Phải Là Bài Hát, Mà Là Lời Chứng",
+          "content": [
+            "<span class=\"strong-text\">Tôi có thể làm điều này về bất cứ thứ gì.</span>",
+            "Và rất có thể, tôi sẽ làm.",
+            "Còn rất nhiều thứ tôi thấy trong thế giới này, trong hệ thống này, trong bản thân tôi - cần được nói ra.",
+            "Nhưng cái này đã chọn tôi.",
+            "<span class=\"strong-text\">Vì tôi không chỉ trích dẫn khoa học. Tôi là kết quả của nó.</span>",
+            "Mỗi dòng trong bài hát này là điều tôi đã sống. Mỗi tuyên bố là điều tôi đã thử nghiệm. Mỗi bác sĩ tôi đề cập là người đã thực sự thay đổi cuộc đời tôi.",
+            "<span class=\"strong-text\">Đây không phải là giải trí. Đây là lời chứng.</span>"
+          ]
+        },
+        "whatsNext": {
+          "title": "🚀 Tiếp Theo Là Gì",
+          "content": [
+            "<span class=\"strong-text\">Nếu bạn đến được đây, bạn đã đang đặt những câu hỏi đúng.</span>",
+            "Có lẽ bạn đã đấu tranh với những lời dối trá tương tự mà tôi đã tin trong nhiều thập kỷ. Có lẽ bạn đã mệt mỏi với việc chiến đấu với chính cơ thể mình. Có lẽ bạn đang nhìn ai đó bạn yêu héo úa với những viên thuốc và tự hỏi liệu có cách khác không.",
+            "<span class=\"strong-text\">Có đấy.</span>",
+            "<span class=\"strong-text\">Bắt đầu với những bác sĩ và cuốn sách tôi đề cập và cho thấy trong video.</span> Không phải vì tôi bảo bạn, mà vì họ đã cứu mạng tôi. Lời nói của họ đã trở thành lộ trình để tôi thoát khỏi lồng.",
+            "<span class=\"strong-text\">Và đây là điều khiến nó khác biệt với mọi câu chuyện thay đổi khác bạn đã thấy:</span>",
+            "<span class=\"strong-text\">Tôi không bán gì cho bạn cả. Không có chương trình, không có thực phẩm bổ sung, không có coaching, không có kế hoạch ăn uống. Chỉ có sự thật và những cuốn sách đã thay đổi cuộc đời tôi.</span>",
+            "<span class=\"strong-text\">Mọi trang web khác như thế này đều kết thúc bằng \"Đăng ký chương trình $297 của tôi\" hoặc \"Mua bộ thực phẩm bổ sung của tôi.\" Tôi nói với bạn hãy đi đọc sách của những bác sĩ đã nói điều này trong nhiều năm.</span>",
+            "<span class=\"strong-text\">Thế thôi. Đó là toàn bộ mô hình kinh doanh. Mua vài cuốn sách. Bắt đầu học. Bắt đầu sống.</span>",
+            "<span class=\"strong-text\">Không có bullshit. Không có mánh khóe. Không có lợi nhuận từ nỗi đau của bạn.</span>",
+            "<span class=\"strong-text\">Nó thực sự và chân thực.</span>",
+            "<span class=\"strong-text\">Đọc sách. Nghe podcast. Đặt câu hỏi với mọi thứ bạn được nói về thức ăn, sức khỏe, và tuổi già.</span>",
+            "Và nhớ: <span class=\"strong-text\">cơ thể bạn vẫn muốn chữa lành.</span> Bạn chỉ cần ngừng đầu độc nó và bắt đầu nuôi nó bằng sự thật.",
+            "<span class=\"strong-text\">Xem lại các bằng chứng. Bằng chứng đều ở đó.</span>",
+            "<span class=\"strong-text\">Những hình ảnh. Sự thay đổi. Kết quả.</span>",
+            "<span class=\"strong-text\">Đây không phải là lý thuyết. Đây là bằng chứng.</span>"
+          ]
+        },
+        "closing": {
+          "title": "💖 Thông Điệp Cuối",
+          "content": [
+            "<span class=\"strong-text\">Ngay cả khi điều này không bao giờ viral, không bao giờ đến được hàng triệu người, nếu nó tạo ra một tác động thực sự, thì đó là đủ.</span>",
+            "Nếu một người nhìn thấy video này và nghĩ: <em>\"Chờ đã... người này ở tuổi 50 và đã làm điều này?\"</em> và sau đó đào sâu hơn, và khám phá Lustig, Hyman, Bikman, hoặc thậm chí bắt đầu đọc những cuốn sách họ viết...",
+            "Thì nó đã tạo ra sự khác biệt. Thì tôi không chỉ tạo ra tiếng ồn. <span class=\"strong-text\">Tôi đã tạo ra thay đổi.</span>",
+            "Và đó là lý do tại sao việc tạo ra bài hát này theo cách này lại dễ dàng với tôi, vì nó không bị ép buộc. Nó đến từ điều gì đó thực sự.",
+            "<span class=\"strong-text\">Và nếu nó tác động mạnh đến bạn, nếu nó cộng hưởng nhiều hơn bạn mong đợi, đặc biệt là đối với những người đã biết sự thật này... đó là lý do. Vì nó không đến từ kịch bản. Nó đến từ tôi. Từ trái tim tôi. Từ ngọn lửa sống.</span>",
+            "<span class=\"strong-text\">Đây không chỉ là một track. Đây là LỜI CHỨNG SỐNG của sự thay đổi!</span>",
+            "<span class=\"strong-text\">Sự thật đang chờ bạn. Câu hỏi duy nhất là: bạn đã sẵn sàng đi 100% chưa?</span>"
+          ],
+          "signature": [
+            "<em>IronRUST</em>",
+            "<em>Bằng Chứng Sống Rằng Không Bao Giờ Là Quá Muộn</em>"
+          ]
+        }
+      }
+    },
+    "exhibits": {
+      "exhibitA": {
+        "title": "BẰNG CHỨNG A: HÌNH ẢNH TRƯỚC",
+        "subtitle": "45 Hình Ảnh - Sự Suy Thoái",
+        "photoLabel": "Hình Ảnh Trước",
+        "ageLabel": "(Những Năm Trẻ)"
+      },
+      "exhibitB": {
+        "title": "BẰNG CHỨNG B: HÌNH ẢNH SAU", 
+        "subtitle": "32 Hình Ảnh - Sự Phục Hồi",
+        "photoLabel": "Hình Ảnh Sau",
+        "ageLabel": "(Tuổi 49-50)"
+      },
+      "exhibitC": {
+        "title": "BẰNG CHỨNG C: PHƯƠNG THUỐC ẨN GIẤU",
+        "subtitle": "958 Hình Ảnh – Những Gì Họ Không Muốn Bạn Thấy",
+	    "label": {
+		"shop": "🛒 Cách Tôi Mua Sắm",
+		"storeWalk": "📷 Tham Quan Siêu Thị",
+		"meat": "🥩 Thịt Thật Tôi Mua",
+		"seafood": "🐟 Lựa Chọn Hải Sản Sạch",
+		"cheese": "🧀 Phô Mai Tôi Tin Tưởng",
+		"yogurt": "🥛 Sữa Chua Tốt Nhất Tôi Tìm Thấy",
+		"eggs": "🥚 Trứng Tôi Luôn Ăn",
+		"oils": "🛢️ Dầu Tốt Tôi Sử Dụng",
+		"butter": "🧈 Bơ Thay Vì Margarine",
+		"fruit": "🍎 Trái Cây Tự Nhiên",
+		"berries": "🫐 Quả Mọng Tươi",
+		"nuts": "🥜 Hạt & Hạt Giống",
+		"avocado": "🥑 Bơ – Chất Béo Lành Mạnh",
+		"steak": "🍖 Bít Tết",
+		"100steak": "🍖 Bít Tết 100% Ăn Cỏ",
+		"liver": "🩸 Gan - Kho Dinh Dưỡng",
+		"rawMilk": "🥛 Sữa Tươi Hoặc Sữa Nguyên Chất",
+		"simpleMeal": "🍽️ Bữa Ăn Đơn Giản Tại Nhà",
+		"pantry": "📦 Thiết Yếu Tủ Đồ Của Tôi",
+		"grill": "🔥 Nướng Hoàn Hảo",
+		"breakfast": "🍳 Bữa Sáng Thật Của Tôi",
+		"hydration": "💧 Những Gì Tôi Uống Hàng Ngày",
+		"cleanSnack": "🍗 Snack Sạch (Tự Làm)",
+		"homemade": "🏡 Nấu Tại Nhà",
+		"saturday": "🎯 Mua Sắm Thứ Bảy",
+		"tcho": "🍫 Sô Cô La Đen 85%+"
+	    },        
+        "description": [
+          "Mọi người luôn hỏi, \"Vậy bạn ăn gì?\" Vì vậy tôi bắt đầu ghi chép mọi thứ.",
+          "Phương thuốc không bao giờ nằm trong thuốc viên hay đơn thuốc. Nó ẩn giấu ngay trước mắt bạn — trên đĩa của bạn.",
+          "Đây rồi: gần hai năm thức ăn thật. Không filter. Không đoán mò. Chỉ có bằng chứng."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Tuyên bố từ chối:</span> Tôi không có liên kết với bất kỳ thương hiệu nào xuất hiện trong những hình ảnh này. Tôi nhận zero tiền từ họ. Đây chỉ là những sản phẩm tôi tình cờ sử dụng, dựa trên lựa chọn cá nhân của tôi lúc đó. Không tài trợ. Không quảng cáo. Chỉ thức ăn thật và minh bạch hoàn toàn.",
+        "photoLabel": "Hình Ảnh Thức Ăn"
+      },
+      "exhibitD": {
+        "title": "BẰNG CHỨNG D: THỰC PHẨM ĐỘC HẠI",
+        "subtitle": "323 Hình Ảnh – Những Gì Họ Cho Bạn Ăn Để Giữ Bạn Ốm",
+	    "label": {
+	      "sugarDrinks": "🥤 Đồ Uống Có Đường",
+	      "cereal": "🌾 Ngũ Cốc Ăn Sáng (Độc Hại)",
+	      "processedMeat": "🥓 Thịt Chế Biến",
+	      "candy": "🍬 Kẹo & Đồ Ngọt",
+	      "bakery": "🧁 Rác Bánh Kẹo",
+	      "chips": "🍟 Khoai Tây Chiên & Snack",
+	      "seedOils": "🛢️ Dầu Hạt",
+	      "frozen": "🥶 Thực Phẩm Đông Lạnh Chế Biến",
+	      "fastFood": "🍔 Rác Thức Ăn Nhanh",
+	      "veganFake": "🌱 Thịt Chay Giả",
+	      "fakeMeat": "🧪 Thịt Nuôi Cấy Hoặc Giả",
+	      "colorants": "🎨 Màu Nhân Tạo",
+	      "additives": "⚠️ Chất Bảo Quản & Phụ Gia",
+	      "bread": "🥖 Bánh Mì Tinh Chế",
+	      "iceCream": "🍨 Kem Với Sirô Ngô",
+	      "desserts": "🍰 Món Tráng Miệng Siêu Ngọt",
+	      "pizza": "🍕 Pizza Mua Ở Cửa Hàng",
+	      "instant": "⏱️ Bữa Ăn Tức Thì",
+	      "sauces": "🥫 Nước Sốt Chứa Đường Ẩn",
+	      "energyBars": "🧃 Thanh Protein/Năng Lượng",
+	      "sportsDrink": "🥵 Đồ Uống Thể Thao",
+	      "baby": "🍼 Thực Phẩm Trẻ Em Đầy Đường",
+	      "marketing": "🧠 Nhãn Lừa Dối",
+	      "cafe": "☕ Đồ Uống Cafe Có Đường",
+	      "lowFat": "📉 Lời Dối Ít Béo",
+	      "fakeYogurt": "🍓 Sữa Chua Đầy Đường",
+	      "gmo": "🌽 Snack Làm Từ Ngô GMO",
+	      "diet": "🧪 Sản Phẩm Diet (Khoa Học Giả)",
+	      "supplements": "💊 Hype Thực Phẩm Bổ Sung",
+	      "microwave": "📡 Rác Vi Sóng",
+	      "barbecueSauce": "🔥 Tương BBQ Đầy Đường"
+	    },        
+		  "description": [
+		    "Cái \"100%\" tôi đề cập trong bản ghi nhớ cần làm rõ — và đó là lý do tôi tạo ra phần này. Không phải về việc chết đói và khổ sở. Mà là về việc hiểu những gì KHÔNG nên ăn. Nhiều người tập trung vào việc thêm thực phẩm \"đúng\" trong khi vẫn giữ một số thứ độc hại — và điều đó không bao giờ hiệu quả.<br><br>",
+		    "Đây không phải về việc sao chép chính xác những gì tôi ăn. Đây là về một việc: loại bỏ chất độc trao đổi chất khiến bạn mắc kẹt. Miễn là bạn vẫn ăn carbohydrate tinh chế, đường, và rác siêu chế biến, bạn vẫn đang móc câu. Bạn vẫn đang nuôi nghiện. Bạn vẫn bị mắc kẹt trong chu kỳ insulin.",
+		    "Và đừng nghĩ việc ăn một nắm việt quất hoặc rắc một số \"chất chống oxy hóa\" lên trên sẽ抵消 nó. Bạn có thể ăn tất cả quả mọng và hạt chia mà bạn muốn — nếu bạn không loại bỏ những thứ độc hại, thì không quan trọng. Không có gì thay đổi.",
+		    "100% có nghĩa là bạn hoàn toàn cắt bỏ những thứ này — để cơ thể bạn cuối cùng có thể reset, phục hồi, và thoát ra.<br><br>Chỉ khi chất độc đã biến mất thì thức ăn thật mới có thể bắt đầu chữa lành bạn.",
+		    "Ghi chú: Tôi chụp tất cả những hình ảnh này trong một chuyến đi đến siêu thị địa phương của mình. Tôi nghĩ nó có thể mất 15–20 phút. Nó trở thành hơn một giờ. Tôi đã quên những lối đi này còn tồn tại — vì tôi không bao giờ đi xuống chúng nữa. Chuyến đi thường lệ của tôi là hình chữ U: rau, thịt, sữa, xong. Nhưng việc đi qua trung tâm cửa hàng khiến tôi rõ ràng — ít nhất 80%, có thể 90%, là rác siêu chế biến, gây nghiện. Một khi tôi bắt đầu, tôi không thể dừng lại. Nó ở khắp mọi nơi. Nếu tôi chỉ chụp những gì tôi thực sự mua, nó sẽ mất năm phút."
+		  ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">TUYÊN BỐ TỪ CHỐI:</span> Phần này dựa trên kinh nghiệm cá nhân, nghiên cứu, và hành trình sức khỏe của tôi. Những thực phẩm được hiển thị ở đây là những sản phẩm tôi cá nhân chọn tránh — hoàn toàn — dựa trên những gì tôi đã học và cách chúng ảnh hưởng đến tôi. Đây không phải là lời khuyên y tế. Tôi không phải bác sĩ. Tôi không nói với bạn phải làm gì. Tôi đang cho thấy những gì tôi đã loại bỏ khỏi cuộc sống mình — vì nó đã thay đổi mọi thứ đối với tôi. Các nhãn \"độc hại\" và \"không bao giờ\" phản ánh lập trường cá nhân của tôi về những mặt hàng này. Không phải về việc tấn công các thương hiệu cụ thể. Mà là về việc phơi bày các mô hình — thực phẩm siêu chế biến, tinh chế, gây nghiện đã khiến tôi ốm và mắc kẹt. Những gì bạn chọn làm với thông tin đó hoàn toàn tùy thuộc vào bạn.",
+        "photoLabel": "Thực Phẩm Độc Hại",
+        "warningLabel": "☢️  ĐỘC HẠI 🚫 KHÔNG BAO GIỜ"
+      }
+    },
+    "transcript": {
+      "title": "PHƯƠNG THUỐC HỌ ĐÃ GIẤU",
+      "subtitle": "Bản Sao Lời Chứng Đầy Đủ", 
+      "description": "Không che giấu. Không chỉnh sửa. Toàn bộ lời bài \"Phương Thuốc Họ Đã Giấu - Tỉnh Dậy Đi!\"",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Tuyên bố từ chối:</span> Bất kỳ công ty hoặc sản phẩm nào được đề cập trong những lời này chỉ được sử dụng như một ví dụ về các mô hình ngành rộng hơn. Không có gì ở đây nhằm mục đích nhắm vào một thương hiệu hay thực thể cụ thể. Đây là cuộc phản đối chống lại sự lừa dối có hệ thống — không phải tấn công cá nhân.",
+      "sections": {
+        "doctorsCut": "Doctor's Cut - Tuyên Bố Mở Đầu",
+        "primaryEvidence": "Bằng Chứng Chính - Sự Lừa Dối", 
+        "declaration": "Tuyên Bố Kháng Cự",
+        "cancerTestimony": "Lời Chứng Ung Thư - Sự Thật Trao Đổi Chất",
+        "politicalChallenge": "Thách Thức Chính Trị - Trách Nhiệm MAHA",
+        "finalDeclaration": "Tuyên Bố Cuối Cùng Của Chiến Tranh",
+        "closingStatement": "Tuyên Bố Kết Thúc",
+        "extendedEvidence": "Bằng Chứng Mở Rộng - Sự Lừa Dối Ngũ Cốc",
+        "systemicCorruption": "Tham Nhũng Có Hệ Thống - Mô Hình Kinh Doanh",
+        "callToAwakening": "Lời Kêu Gọi Thức Tỉnh",
+        "finalEvidence": "Bằng Chứng Cuối Cùng - Sự Minh Oan Thức Ăn Thật"
+      },
+      "lyrics": {
+        "doctorsCut": "Được rồi,\n\nĐÂY KHÔNG PHẢI LÀ BÀI HÁT ĐÂY LÀ LỜI CHỨNG SỐNG!\nCho mỗi cuộc đời bị phá hủy bởi thức ăn giả, khoa học giả, và những bác sĩ được mua chuộc.\nĐây là cho những người họ cố gắng giữ ốm...\nChúng ta đã tỉnh dậy và chúng ta đang đến nhanh.",
+        "primaryEvidence": "Họ cho chúng ta ăn dối từ nôi đến phòng cấp cứu,\nNhững quả bom đường trong ngũ cốc của bạn cái chết ngọt ngào trong lọ.\n\"Một calorie là một calorie\" được, nói thế với khoa học đi,\nTrong khi họ xây dựng những ngai vàng tỷ đô trên bạo lực trao đổi chất.\n\nLustig phá vỡ nó đầu tiên \"Cái đó là chất độc trực tiếp.\"\nFructose đánh vào gan như bourbon nhỏ giọt, không cảnh báo.\n\"Chỉ cần chạy bộ là hết,\" họ nói nên bạn uống, tin tưởng.\nBây giờ bạn bị tiểu đường, trầm cảm, và thất bại.\n\nHyman giương cao lá cờ \"thức ăn đang giết chúng ta một cách lén lút,\"\nTrong khi Kellogg's trở nên giàu có bằng cách làm cho chất độc trông có vẻ khỏe mạnh.\nBikman thả ra sự thật insulin là bóng ma trong phòng,\nNhưng bác sĩ của bạn mắc kẹt ở năm '92, viết nên sự hủy diệt.",
+        "declaration": "Tôi không sợ hét lên đây là tội ác\nHọ rút tiền trong khi đầu độc tâm trí bạn!\nĐây không phải vận rủi đây là bệnh tật được thiết kế!\nChúng ta đã tỉnh dậy bây giờ hãy nghe tiếng la của chúng ta!\n\nTôi không sợ mang cuộc chiến\nĐến hệ thống cho ung thư ăn mỗi đêm!\nChúng ta không phải gia súc của bạn chúng ta không phải cừu của bạn.\nChúng ta đã xong với những lời dối của bạn bây giờ chúng ta chạy trên đường phố.",
+        "cancerTestimony": "Seyfried thả bom ung thư không phải số phận.\nĐó là sự sụp đổ trao đổi chất bạn đã điều phối.\nBạn đã phá hủy tế bào của chúng ta bằng đường, giết chết mitochondria sạch sẽ,\nRồi đổ lỗi cho gen của chúng ta không, quên cái quy trình đó đi.\n\nGlucose. Glutamine. Đó là nhiên liệu cao cấp của ung thư.\nLàm đói con thú. Cắt dây. Thả ngọn lửa.\nBạn bán chemo như Skittles và gọi đó là chăm sóc,\nTrong khi những phương thuốc thật thối rữa, bị chôn vùi, bị tước đoạt.\n\nNhịn ăn giết chết khối u sự thật, nó đã được chứng minh.\nNói thế trong phòng họp hãy xem Big Pharma nổi điên.\nHọ muốn bạn đau khổ hơn là nhịn ăn một ngày,\nVì những người được chữa lành không trả tiền cho họ.",
+        "politicalChallenge": "Bây giờ RFK có ghế, có mic, có bánh lái\nTrump đã trao cho anh ta quyền lực vậy thỏa thuận thực sự là gì?\nBạn đã hứa cuộc thanh trừng, cuộc cách mạng MAHA\nNhưng công lý đâu, không chỉ là giải pháp?\n\nGọi Red 40 là \"chất độc\" được, vậy vung rìu lên!\nNgừng họp báo và bắt đầu thả sự thật.\nBobby, đừng trở thành ma trong bộ vest và cà vạt\nChúng tôi bỏ phiếu cho chiến tranh không phải thêm những lời dối thỏa hiệp.",
+        "finalDeclaration": "Chúng ta không sợ thắp que diêm!\nPhơi bày gian lận đốt cháy lô hàng!\nLustig, Bikman, Hyman, Means\nCác chiến binh sự thật không quỳ gối trước nữ hoàng hay vua!\n\nChúng ta không sợ bẻ gãy xiềng xích\nCác chiến binh trao đổi chất sinh ra từ đau đớn!\nUng thư. Tiểu đường. ADHD.\nMỗi lời dối họ bán CHÚNG TA THOÁT RA!",
+        "closingStatement": "Họ không bao giờ muốn bạn khỏe họ muốn bạn yếu.\nÓm, nghiện, tê liệt, và quá mệt để nói.\nNhưng chúng ta thấy bây giờ. Mỗi động thái.\nVà chúng ta không quay lại chúng ta đang phá vỡ.\n\nCHO ĐI!",
+        "extendedEvidence": "Họ gọi nó là \"ngũ cốc nguyên hạt,\" nhưng đó là mánh lới,\nTước bỏ chất xơ, tăng đường máu xem hệ thống của bạn ốm yếu.\nBột mì không phải thức ăn đó là tinh bột cải trang,\nBiến thành đường quá nhanh sẽ làm mắt bạn đen tối.\n\nMark Hyman phá vỡ \"Đường và tinh bột, cùng một con đường,\"\nThẳng đến địa ngục insulin và mã tiểu đường.\nKhông chỉ bánh ngọt đó là bánh sandwich của bạn, bánh mì nướng của bạn,\nBạn nghĩ đó là thức ăn sức khỏe? Không, đó là ma trao đổi chất.\n\nLustig cho thấy khoa học ngũ cốc tinh chế bốc cháy,\nMitochondria nghẹt thở, viêm nhiễm bay lên.\nĐó không phải \"một calorie là một calorie,\" đó là mánh lới,\nBột trắng đánh mạnh hơn đường, mang theo ung thư.\n\nBạn cảm thấy mệt mỏi? Mờ mắt? Không thể giảm bụng?\nĐó không phải tuổi tác, đó là thức ăn chế biến trong ruột bạn.\nBột mì chỉ là đường đeo mặt nạ khỏe mạnh,\nCướp cơn đói của bạn, giữ bạn tại chỗ.",
+        "systemicCorruption": "Calley & Casey Means nói thẳng không lùi bước,\n\"Bác sĩ kiếm lời khi bạn ốm, không phải khi bạn ăn.\"\nHọ vận động bữa trưa trường học với rác huỳnh quang,\nRồi nói với người nghèo \"không đủ khả năng\" thức ăn thật.\n\nNhưng bây giờ họ bán thực phẩm bổ sung, chuyện gì vậy?\nBạn đang chiến đấu với hệ thống hay chỉ làm bữa ăn của bạn?\nThực phẩm lớn bán bùn dầu hạt và nói đó là \"cân bằng và thông minh,\"\nTrong khi con em chúng ta dậy thì sớm, và gia đình tan vỡ.\n\nĐó là hệ thống, đó là gian lận, đó là tấn công,\nVà bạn vẫn tự hỏi tại sao không thể phục hồi?\nHãy bật dậy!",
+        "callToAwakening": "Bạn cảm thấy hỏng? Bạn không phải. Bạn đã bị phản bội.\nBởi những tỷ phú chơi Chúa trong phòng thí nghiệm đầy lưỡi dao.\nBởi kim tự tháp thực phẩm được mua và chính sách bị bẻ cong,\nBởi áo trắng có nhà tài trợ họ đã đăng ký sức khỏe của bạn.\n\nĐây không phải về ăn kiêng đây là chiến tranh cho ý chí của bạn,\nNơi thức ăn giả giết chậm và sự im lặng có thể giết.\nNhưng chúng ta đang phá vỡ sự im lặng đó, với sự thật trong huyết quản,\nKhông còn bẫy tinh bột, không còn xiềng insulin.",
+        "finalEvidence": "Họ đã sợ hãi mẹ bạn khỏi cho ăn trứng,\nNói cholesterol giết nhưng họ đang gãy chân bạn.\nStatin buổi sáng, Ozempic suốt đời,\nNhững giải pháp giả trong khi họ mài dao.\n\nNhưng sự thật đã ra ngoài lòng đỏ là vua,\nVitamin tổng hợp của thiên nhiên, đầy đủ cánh.\nCholine cho não, protein cho lửa,\nLòng đỏ đó cung cấp nhiên liệu cho chiến binh, không phải kẻ nói dối doanh nghiệp.\n\nHọ đã quỷ hóa thịt, đẩy thực vật vào hộp,\nNhưng những dầu đậu nành đó giết trong khi họ xếp cổ phiếu.\nBen Bikman nói đừng sợ chất béo,\nSợ insulin đó đang vung gậy.\n\n100% ăn cỏ đó là mã,\nNơi bò đi tự do, và dinh dưỡng nổ tung.\nKhông phải chất độc trang trại chứa đầy ngũ cốc,\nMà sắt, kẽm, B12 trong mỗi tĩnh mạch.\n\nProtein xây dựng cơ bắp đó là sự sống, đó là sửa chữa,\nNhưng họ nói với con bạn thịt đỏ là ác mộng?\nKhông!... đó là rửa não trên đĩa,\nTrong khi 1 trong 3 trẻ em bây giờ mang cân nặng mãn tính.\n\nChúng ta cần steak. Chúng ta cần sức mạnh. Chúng ta cần sự thật trên nĩa,\nKhông phải goo hồng và dầu hạt ép trong bóng tối.\nThịt đỏ không phải kẻ phản diện nó đã là phương thuốc,\nCho sức mạnh, cho sự tập trung, cho tương lai thuần khiết.\n\nVậy chiên những quả trứng, nướng ribeye đó,\nNuôi con bạn mạnh mẽ, đừng để bullshit bay.\nVì trong khi họ đẩy ngũ cốc đầy lừa dối,\nChúng ta đang lấy lại sức khỏe.\n\nBây giờ phá vỡ chu kỳ và chuyền trứng.\nVì tôi đã làm được và bạn sẽ là người tiếp theo!"
+      }
+    },
+    "ui": {
+      "navigation": {
+        "first": "⏮ Đầu",
+        "previous": "◀ Trước", 
+        "next": "Tiếp ▶",
+        "last": "Cuối ⏭",
+        "page": "Trang",
+        "of": "của",
+        "photos": "Hình Ảnh",
+  		"subtitleNote": "Những Gì Họ Không Muốn Bạn Thấy"
+      },
+      "modal": {
+        "close": "×",
+        "prevArrow": "◀",
+        "nextArrow": "▶"
+      },
+      "buttons": {
+        "backToMain": "◀ Trở Về Trang Chính"
+      }
+    }
+  }
+}

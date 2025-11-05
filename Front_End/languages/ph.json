@@ -1,0 +1,421 @@
+
+{
+	"language": {
+	  "code": "tl",
+	  "name": "Filipino",
+	  "emoji": "🇵🇭",
+	  "image": "ph.png",
+	  "order": 24
+	},
+  "content": {
+    "site": {
+      "title": "Ang Lunas na Tinago Nila",
+      "subtitle": "\"Ito ay hindi awit, ito ay buhay na patunay\"",
+      "description": "Ito ay hindi libangan. Ito ay patunay. Ito ay ebidensya.",
+      "copyright": "© TheCureTheyHid.com, 2025"
+    },
+    "nav": {
+      "backToMain": "← BALIK SA MAIN"
+    },
+    "toxicDefinition": {
+      "title": "☢️  TOXIC: Bakit Ginagamit Ko Ang Salitang Ito",
+      "content": [
+        "Ang mga pagkaing ito ay may mga compound na:",
+        "• Pinapataas ang insulin nang paulit-ulit (<strong>metabolic poison</strong>)",
+        "• Gumagawa ng addictive brain chemistry changes", 
+        "• Nagdudulot ng chronic inflammation",
+        "• Sinisira ang hormonal balance",
+        "• Pinakakain ang cancer cells",
+        "",
+        "Hindi ito hyperbole — ito ay <strong>biochemistry</strong>.",
+        "",
+        "Ang mga pagkaing ito ay hindi lang walang laman — engineered sila. I-flip ang label at mukhang <strong>chemistry set</strong>: Sodium alginate, maltodextrin, mono- at diglycerides, calcium propionate, TBHQ, titanium dioxide, carrageenan, artificial butter flavor, \"natural flavors\" — ano man ang ibig sabihin nun. Bakit ninyo kakainin yan? Saan sa kalikasan tumubo yan?",
+        "",
+        "Tinuturing ng katawan ninyo na lason ang mga yan:",
+        "• Sobrang trabaho ng liver ninyo para i-process yan",
+        "• Naaabsorb ng cells ninyo ang stress", 
+        "• Unti-unting nagiging sira ang metabolism ninyo",
+        "",
+        "<strong>Ang mga ultra-processed foods na ito ang pangunahing dahilan ng mga modernong chronic disease epidemics</strong>: <span style=\"color: #e74c3c;\">Type 2 diabetes, ADHD, Alzheimer's, cardiovascular disease, at cancer rates</span> na sumabog sa nakaraang 50 taon — at ngayon tumatama na sa mas batang henerasyon — at ngayon? <strong>NGAYON TINATARGET NILA ANG MGA ANAK NATIN!</strong> Naging existent na ang mga sakit na ito dati, pero hindi sa catastrophic levels na ito.",
+        "",
+        "Kaya tinatawag ko silang <span style=\"color: #e74c3c;\"><strong>TOXIC</strong></span>. Kasi yan talaga ang mga yan — at yan talaga ang ginagawa nila."
+      ]
+    },
+    "home": {
+      "videoSection": {
+        "title": "Mga Suportang Dokumento",
+        "description": "Ang kumpletong patunay na nagpapaliwanag kung paano nakamit ang pagbabagong ito at bakit ito mahalaga.",
+        "buttonText": "📋 BASAHIN ANG MEMORANDUM"
+      },
+      "exhibits": {
+        "title": "Dokumentaryang Ebidensya",
+        "exhibitA": {
+          "title": "EBIDENSYA A: DATI",
+          "subtitle": "ANG PAGKAKABAGSAK<br>~45 LARAWAN"
+        },
+        "exhibitB": {
+          "title": "EBIDENSYA B: PAGKATAPOS", 
+          "subtitle": "ANG PAGBANGON<br>~32 LARAWAN"
+        },
+        "exhibitC": {
+          "title": "EBIDENSYA C: PATUNAY NG PAGKAIN",
+          "subtitle": "ANG NAKATAGONG LUNAS<br>~958 LARAWAN"
+        },
+        "exhibitD": {
+          "title": "EBIDENSYA D: HUWAG KAKAININ",
+          "subtitle": "ANG KASINUNGALINGANG PINAKAKAEN SA INYO<br>~323 LARAWAN - ☢️  <span class=\"toxic-link\">TOXIC</span> NA PAGKAIN"
+        },
+        "note": "Ang mga ebidensyang ito ay sumusuporta sa patunay at nagbibigay ng visual na dokumentasyon ng pagbabagong nakamit sa pamamagitan ng pagsunod sa mga prinsipyong nakasaad sa memorandum."
+      },
+      "transcript": {
+        "title": "BASAHIN ANG BUONG PATUNAY",
+        "description": "Walang filter. Walang edit. Buong lyrics ng \"Ang Lunas na Tinago Nila - Gumising Na!\"",
+        "buttonText": "📄 TINGNAN ANG TRANSCRIPT"
+      },
+"feedback": {
+  "title": "FEEDBACK",
+  "text": "Akala mo astig? Akala mo bullshit? Kahit ano - gusto kong marinig.<br>📧 <a href=\"mailto:IronRUST@TheCureTheyHid.com\" style=\"color: #e67e22; text-decoration: none;\"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>𝕏 <a href=\"https://x.com/IronRUST_X\" target=\"_blank\" style=\"color: #e67e22; text-decoration: none;\"><strong>@IronRUST_X</strong></a>"
+}
+    },
+    "memorandum": {
+      "title": "ANG LUNAS NA TINAGO NILA",
+      "subtitle": "Isang Buhay na Patunay",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Disclaimer:</span> Para maging malinaw, wala akong koneksyon sa kahit alinman sa mga nabanggit na may-akda o publisher. Hindi ako nakakakuha ng bayad, endorsement, o konektado sa kahit anong paraan. Ito lang yung mga libro na naging malinaw sa akin. Gumana. Nakatulong na baguhin kung paano ko nakikita ang pagkain, kalusugan, at katotohanan. Hindi ko ito pinopromote, sinashare ko lang kung ano ang gumana, kasi binago nito ang lahat para sa akin.",
+      "sections": {
+        "whatThis": {
+          "title": "Ano Ang Dokumentong Ito",
+          "content": [
+            "Ito ay hindi typical na \"behind the scenes\" na kwento. Ito ay konteksto para sa sinumang nakapanood ng video at naisip: <span class=\"strong-text\">\"Sino ba itong taong ito, at saan galing ito?\"</span>",
+            "Ang narinig ninyo ay hindi lang awit tungkol sa kalusugan at nutrition. <span class=\"strong-text\">Ito ay patunay ng naranasang pagbabago</span>, ang katotohanang nakamit sa pamamagitan ng pamumuhay at hindi lang pananaliksik, kundi pagsasabuhay. Bawat linya ay galing sa buhay na kaalaman, hindi sa Google. Bawat claim ay nasubok sa aking sariling katawan, hindi sa lab.",
+            "Kung nandito kayo, malamang gusto ninyong malaman ang tunay na kwento. Eto na."
+          ]
+        },
+        "truthBehind": {
+          "title": "🔍 Ang Katotohanan sa Likod ng Awit",
+          "content": [
+            "<span class=\"strong-text\">Hindi planado ang awiting ito.</span>",
+            "Noong nagsimula ako sa aking transformation mga 2 taon na ang nakalipas, wala sa isip ko ang musika. Hindi ko alam na makakagawa ako ng ganito. Ang awit ay dumating na lang, matagal na, noong mayroon na akong tunay na masasabi at natuklasan ko na may paraan para masabi ito.",
+            "<span class=\"strong-text\">Bawat pangalang binanggit ko sa awit? Kasama ko ang mga boses nila ng mga taon.</span>",
+            "Hindi ko ginawa research ang mga doktor na ito para lang banggitin. Binasa ko ang mga libro nila, nakinig sa mga podcast nila, at hinayaan ko ang kanilang karunungan na baguhin kung paano ko nakikita ang pagkain, kalusugan, at katotohanan. At marami pa sanang pwedeng ilista, pero ito ang mga pundasyon ng aking pagbabago."
+          ],
+          "booksIntro": "Ang mga pangunahing libro na nag-shape sa aking transformation (nabasa lahat bago pa naisip ang awit):",
+          "books": [
+            "<span class=\"strong-text\">Metabolical</span> - Dr. Robert Lustig",
+            "<span class=\"strong-text\">Young Forever</span> - Dr. Mark Hyman",
+            "<span class=\"strong-text\">Why We Get Sick</span> - Dr. Ben Bikman",
+            "<span class=\"strong-text\">Good Energy</span> - Casey Means"
+          ],
+          "note": "Totoo, hindi ko pa nabasa ang Cancer as a Metabolic Disease ni Dr. Thomas Seyfried, kahit na nakinig ako ng maraming oras sa mga interview niya at naiintindihan ko ang approach niya.",
+          "conclusion": [
+            "<span class=\"strong-text\">Nakinig ako ng siguro daan-daang oras sa lahat ng mga dakilang mandirigma na ito.</span>",
+            "Kaya noong umupo na ako para sumulat, ang mga salita ay hindi galing sa research. Galing sa <span class=\"strong-text\">loob ko. Sa pagkalublob. Sa buhay na katotohanan.</span>"
+          ]
+        },
+        "howItBegan": {
+          "title": "🔥 Ganito nagsimula ang lahat, ang sandaling nagbago ang lahat:",
+          "content": [
+            "Nagsimula ang lahat sa isang sandali. Isang podcast na tumigil sa akin.",
+            "Si Dr. Mark Hyman ay guest sa <em>Tucker Carlson Tonight</em> (Season 3, Episode 29), na nag-air sa Fox Nation noong March 2023.",
+            "Tumingin siya kay Tucker sa mata at nagsabi ng ganito:",
+            "<em>\"Alam mo ba kung ano ang number one driver ng cancer?\"</em><br><em>\"Asukal.\"</em>",
+            "At yun na.<br>Ang isang sandaling yun ay binasag ang lahat.<br>Hindi ko makakalimutan yon.",
+            "Nagpatuloy siyang magpaliwanag na <span class=\"strong-text\">ang refined carbs, starch, harina, processed grains ay walang pagkakaiba sa asukal.</span> Sa totoo lang, mas masama pa. <span class=\"strong-text\">Para sa katawan ninyo, lahat yan ay asukal.</span>",
+            "Doon ko naintindihan.<br>Dati iniisip ko na iwas sa tinapay para lang maganda tingnan.<br>Biglang narealize ko, hindi ito tungkol sa vanity.<br>Ito ay tungkol sa survival.<br>Ito ay tungkol sa mga chronic disease na sumasabog sa lahat ng dako.<br>Ito ay tungkol sa cancer.",
+            "Ang isang interview na yun ay naging daan sa Young Forever, kung saan paulit-ulit na sinasabi ni Hyman:",
+            "\"Starch is sugar. Starch is sugar. Flour is sugar.\"",
+            "Huminto pa siya sa libro para humingi ng tawad sa kadalasan niyang pagsasabi nito, pero nagpaliwanag na masyadong mahalaga para hindi sabihin.<br>At tama siya.<br>Paulit-ulit kong pinakinggan ang mga kabanata na yun. Parang may nakapasok sa utak ko at nagbuhos ng katotohanan.",
+            "Pero may isa pang linya na tumama nang kasing-lakas: \"Food is not like medicine. Food IS medicine.\"",
+            "Doon nag-click ang lahat. Hindi ito tungkol sa pag-diet. Ito ay tungkol sa paggaling. Ito ay tungkol sa paggamit ng pagkain bilang gamot na dapat nang maging.",
+            "Pero simula pa lang yun.",
+            "Naging obsessed ako. Nagsimulang humukay sa mundo na hindi ko alam na umiiral.",
+            "Yun ang nagtulak sa akin kay Dr. Lustig at sa libro niyang Metabolical, na naglabas ng dalawang malaking katotohanan:",
+            "Ang pagkain ay hindi lang nakakaapekto sa timbang, kundi nagdudulot ng halos lahat ng chronic disease.",
+            "Sinungaling tayo. Sistematiko. Ng food industry, ng mga korporasyon, pati ng mga parte ng medical system.",
+            "Hindi lang bad choices. Engineered confusion ito. Addictive design. Tubo sa ibabaw ng katotohanan.",
+            "Tapos dumating si Ben Bikman, ang unang tao na nagturo sa akin kung ano talaga ang insulin.<br>Ano ang ginagawa nito.<br>Bakit ito mahalaga.<br>At kung paano ang pagkontrol sa insulin ang susi sa lahat.<br>Walang mas magaling pa sa kanya sa buong universe sa topic na ito at kapag naintindihan mo na, wala nang magmumukhang pareho.",
+            "Si Thomas Seyfried ay nagpakita sa akin kung ano talaga ang cancer - hindi ang mystery na sinasabi nila, kundi metabolic breakdown.<br>At ang Good Energy ni Casey Means ay nagdagdag ng isa pang perspective sa pag-unawa sa metabolic health.",
+            "Bawat libro.<br>Bawat doktor.<br>Bawat katotohanan.<br>Hindi lang pag-aaral ito, deprogramming ito.",
+            "Nakinig ako sa marami pang mga brilliant na boses sa field na ito, pero ito ang mga cornerstone thinkers na binaligtad ang buong mundo ko.",
+            "Lustig. Hyman. Bikman.<br>Hindi negotiable.",
+            "Kasama din si Seyfried, dahil ang cancer ay hindi lang bad luck. Metabolic ito.",
+            "May iba pa, at pwede ko pang banggitin ang mas marami. Pero ito ang mga nagtatayo ng pundasyon na kinatatayuan ko ngayon."
+          ]
+        },
+        "transformation": {
+          "title": "💪 Ang Pagbabago",
+          "content": [
+            "<span class=\"strong-text\">Magiging 51 ako ngayong August. Ang transformation na ito ay hindi nangyari sa 20s o 30s ko, kundi sa late 40s ko.</span>",
+            "<span class=\"strong-text\">Nagsasalita na ang mga larawan:</span>"
+          ],
+          "bulletPoints": [
+            "<span class=\"strong-text\">Dati:</span> Sa buong buhay ko",
+            "<span class=\"strong-text\">Ngayon:</span> 49+"
+          ],
+          "content2": [
+            "<span class=\"strong-text\">Tunay na larawan ito. Walang edit. Walang filter, walang Photoshop. Ako ito.</span>",
+            "<span class=\"strong-text\">Ang transformation ay tumagal ng wala pang isang taon.</span>"
+          ],
+          "noBulletPoints": [
+            "Walang steroids",
+            "Walang powders", 
+            "Walang supplements",
+            "Walang paid programs",
+            "Walang \"biohacks\""
+          ],
+          "content3": [
+            "<span class=\"strong-text\">Tunay na pagkain lang, niluto sa bahay at mga prinsipyong itinuro ng mga doktor na ito ng mga taon.</span>",
+            "<span class=\"strong-text\">Ito ang unang pagkakataon sa buhay ko na nakita ko ang abs ko.</span>",
+            "Hindi unang beses mula college, hindi pinakmaganda kong hitsura, kundi <span class=\"strong-text\">unang beses. Kailanman.</span>",
+            "At nasa 50s na ako.",
+            "Pero hindi ito tungkol sa paghabol ng six-pack. Side effect lang yun. Ang nagbago ay ang energy ko, isip ko, relasyon ko sa pagkain, pag-unawa ko sa katotohanan.",
+            "<span class=\"strong-text\">Hindi ito cosmetic shift. Metabolic rebirth ito.</span>"
+          ]
+        },
+        "foodLies": {
+          "title": "🍎 Ang mga Kasinungalingan sa Pagkain at Tunay na Solusyon",
+          "content": [
+            "<span class=\"strong-text\">Ito ang natutunan ko: Kailangan mong 100% ka.</span>",
+            "Yan ang hindi sinasabi sa inyo ng kahit sino. Sinasabi ng mga tao na sobra ako, at siguro para sa kanila, sobra nga. Pero totoo, ang \"sobra\" na ito ang dapat na paraan ng pagkain ng lahat.",
+            "Karamihan ng mga tao ay nasa extreme na rin, sa maling direksyon lang. Sinasabi nilang intense ang mga gawi ko habang kumakain sila ng seed oils, asukal, grains, at pills na parang normal.",
+            "<span class=\"strong-text\">Mga taon din akong katulad nila.</span> Kahit na sumubok akong mag-lose ng weight o maging healthy, at ginawa ko naman, ilang beses, pero patuloy na paghihirap yun. Palaging gutom, palaging nakikipaglaban sa pagkain. Kasi lagi kong iniiwang bukas ang back door. Kasi hindi ko naintindihan ang mga prinsipyo:"
+          ],
+          "principlesList": [
+            "\"Well... konting tinapay lang okay naman\"",
+            "\"Isang kagat lang dito doon\"",
+            "\"Mostly clean naman ako, hindi lang completely\""
+          ],
+          "content2": [
+            "Pero yung <em>\"konti lang\"</em> na yan ang nakakulong sa akin. Kasi habang pinapahayaan mo pa ring tumaas ang insulin mo dahil sa asukal at starch, nandoon ka pa rin sa addiction cycle, ang spike, crash, gutom. Paulit-ulit."
+          ],
+          "quote": "Parang nakikipag-usap ako sa alcoholic na nagsasabi: \"Ah tumigil na ako, konting shots na lang araw-araw.\"",
+          "content3": [
+            "Doon ako nakulong ng mga taon. Pero noong tuluyan kong iniwanan ang basura, doon ako naging malaya.",
+            "<span class=\"strong-text\">Hindi lang payat. Malinaw.</span>",
+            "At kasama ng clarity na yun ay dumating ang hindi ko inaasahan: <span class=\"strong-text\">tunay na pagkabusog.</span> Hindi yung galing sa pagkain ng sobra-sobra, kundi yung... okay ka lang. Satisfied. Balanced. <span class=\"strong-text\">Hindi laging gutom.</span>",
+            "Dati, palagi akong nakikipaglaban sa pagkain. Palagi kong iniisip ang susunod na kagat. Ngayon? Hindi ako naghihirap. Hindi ako nagugutom. Buhay ako at hindi pa rin tumataba.",
+            "<span class=\"strong-text\">Gusto pa rin ng katawan mo na lumaki.</span> Tigilan mo lang ang paglalason dito at simulang pakainin ito para sa ginawa talaga ito.",
+            "Sinasabi nila kapag umabot ka ng 40 o 50, pababa na lahat. \"Hindi ka na makakagawa ng muscle.\" \"Huli na ang lahat.\" \"Mag-focus na lang sa pag-maintain.\"",
+            "<span class=\"strong-text\">BULL****!</span>",
+            "Mas marami akong nabuildang muscle sa likod, braso, at dibdib ko sa nakaraang 18-24 na buwan kaysa sa nakaraang 20 taon."
+          ]
+        },
+        "rage": {
+          "title": "🔥 Ang Galit na Nag-spark Nito",
+          "content": [
+            "<span class=\"strong-text\">Ang nagtulak sa akin na isulat ang awiting ito ay hindi theory. Sakit yun.</span>",
+            "<span class=\"strong-text\">Ang panonood sa mga magulang kong naglalaho.</span>",
+            "Pareho silang nasa 70s. Ang tatay ko ay overweight, type 2 diabetes, nakasurvive sa colon cancer. Ang nanay ko ay papatungo sa parehong daan.",
+            "<span class=\"strong-text\">Sampung pills, tatlong beses sa isang araw. Bawat isa.</span>",
+            "Naniniwala sila na yan lang ang pagtanda, iniisip pa rin na ako ang extreme, pero ako ang naglalakad, gumagalaw, nabubuhay.",
+            "<span class=\"strong-text\">Nabawasan ng halos 40 pounds ang nanay ko kamakailan, at hindi dahil nag-coach ako sa kanya, kundi dahil nagsimulang mag-pay attention siya. Pareho sila. Unti-unti, nagsimula silang makinig sa sinasabi ko, nakita kung paano ako nabubuhay, at nagsimulang gumawa ng sariling mga maliit na pagbabago. Nakonvince ko silang pareho na maglakad sa halip na magmaneho ng isang block. Pero mas importante, nagsimula silang mag-observe kung ano ang nilalagay nila sa bibig nila.</span> Hindi perfectly. Hindi fully. Pero nagsimula na. At yun na ang lahat. Ang pag-realize lang na <span class=\"strong-text\">ang pagkain ang pundasyon - na ang kinakain ninyo ang pinaka-importante - malaking panalo na yan.</span> Sumunod man sila sa buong daan o hindi, nakikita na nila ngayon.",
+            "<span class=\"strong-text\">Pero ang totoo?</span> Parang sinusubukan kong hilahin ang isang tao mula sa lumulubog na bangka na tinanggap na ang paglulunod.",
+            "<span class=\"strong-text\">Yun ang nag-ignite ng apoy.</span> Kasi hindi lang ako galit para sa sarili ko. Galit ako para sa lahat ng nasinungalingan.",
+            "Milyun-milyong tao na sinasabihan: <em>\"Ganyan lang talaga ang pagkatanda.\"</em>",
+            "<span class=\"strong-text\">Hindi. Hindi ganyan.</span>",
+            "At yun ang dahilan kung bakit ko sinulat ang awit. Hindi dahil may plano ako. Hindi dahil gusto kong mag-attention. Kasi galit na galit ako at wala nang ibang pwedeng lagyan ng apoy."
+          ]
+        },
+        "whyDeposition": {
+          "title": "⚖️ Bakit Hindi Ito Awit, Kundi Patunay",
+          "content": [
+            "<span class=\"strong-text\">Pwede kong ginawang tungkol sa kahit ano.</span>",
+            "At malamang, gagawin ko.",
+            "Marami pa sa mundo na ito, sa system na ito, sa loob ko - na kailangan sabihin.",
+            "Pero ito ang pumili sa akin.",
+            "<span class=\"strong-text\">Kasi hindi lang ako nag-quote ng science. Ako ang resulta nito.</span>",
+            "Bawat linya sa awiting ito ay naranasan ko. Bawat claim ay nasubok ko. Bawat doktor na binanggit ko ay taong literal na nagbago ng buhay ko.",
+            "<span class=\"strong-text\">Hindi ito entertainment. Ito ay testimony.</span>"
+          ]
+        },
+        "whatsNext": {
+          "title": "🚀 Ano Ang Susunod",
+          "content": [
+            "<span class=\"strong-text\">Kung umabot kayo dito, nagtanong na kayo ng tamang mga tanong.</span>",
+            "Siguro nakikipaglaban kayo sa mga kasinungalingang pinaniwala ko rin ng mga dekada. Siguro pagod na kayo sa pakikipaglaban sa sariling katawan. Siguro nakikita ninyo ang minamahal ninyong naglalaho sa mga pills at nagtatanong kung may ibang paraan.",
+            "<span class=\"strong-text\">Meron.</span>",
+            "<span class=\"strong-text\">Simulan ninyo sa mga doktor at libro na binanggit at pinakita ko sa video.</span> Hindi dahil sinasabi ko sa inyo, kundi dahil naging daan nila sa pagligtas ng buhay ko. Ang mga salita nila ang naging roadmap ko palabas ng kulungan.",
+            "<span class=\"strong-text\">At ito ang pagkakaiba nito sa lahat ng transformation stories na nakita ninyo:</span>",
+            "<span class=\"strong-text\">Wala akong binebenta sa inyo. Walang programs, walang supplements, walang coaching, walang meal plans. Katotohanan lang at mga libro na nagbago ng buhay ko.</span>",
+            "<span class=\"strong-text\">Lahat ng ibang site na katulad nito ay nagtatapos sa \"Sign up sa aking $297 program\" o \"Bilhin ang aking supplement stack.\" Sinasabi ko sa inyo na magbasa ng mga libro ng mga doktor na nagsasabi na nito ng mga taon.</span>",
+            "<span class=\"strong-text\">Yun lang. Yun ang buong business model. Bumili ng mga libro. Simulang matuto. Simulang mabuhay.</span>",
+            "<span class=\"strong-text\">Walang BS. Walang gimmicks. Walang tubo sa inyong sakit.</span>",
+            "<span class=\"strong-text\">Totoo at authentic ito.</span>",
+            "<span class=\"strong-text\">Basahin ang mga libro. Makinig sa mga podcast. Tanungin ang lahat ng sinabi sa inyo tungkol sa pagkain, kalusugan, at pagtanda.</span>",
+            "At tandaan: <span class=\"strong-text\">gusto pa rin ng katawan ninyo na gumaling.</span> Tigilan ninyo lang ang paglalason dito at simulang pakainin ito ng katotohanan.",
+            "<span class=\"strong-text\">Balikan ang mga exhibits. Andoon lahat ng patunay.</span>",
+            "<span class=\"strong-text\">Mga larawan. Pagbabago. Mga resulta.</span>",
+            "<span class=\"strong-text\">Hindi ito theory. Ito ay ebidensya.</span>"
+          ]
+        },
+        "closing": {
+          "title": "💖 Huling Mensahe",
+          "content": [
+            "<span class=\"strong-text\">Kahit hindi na ito maging viral, kahit hindi umabot sa milyun-milyon, kung may isang tunay na impact ito, sapat na yun.</span>",
+            "Kung may isang tao na makakita ng video na ito at mag-isip: <em>\"Teka... 50s na itong taong ito at ginawa niya ito?\"</em> tapos mag-dig deeper, at matuklasan sina Lustig, Hyman, Bikman, o kahit magsimulang magbasa ng mga libro nila...",
+            "May nagawa ito. Hindi ako gumawa ng ingay lang. <span class=\"strong-text\">Gumawa ako ng pagbabago.</span>",
+            "At yun ang dahilan kung bakit napakadaling gumawa ng awiting ito sa ganitong paraan, kasi hindi pinilit. Galing ito sa totoo.",
+            "<span class=\"strong-text\">At kung malakas ang impact nito sa inyo, kung mas umabot pa sa inaasahan ninyo, lalo na sa mga nakakaalam na ng katotohanang ito... kaya nga. Kasi hindi ito galing sa script. Galing ito sa akin. Sa puso ko. Sa buhay na apoy.</span>",
+            "<span class=\"strong-text\">Hindi lang ito track. Ito ay BUHAY NA PATUNAY ng transformation!</span>",
+            "<span class=\"strong-text\">Naghihintay sa inyo ang katotohanan. Ang tanong lang: handa na ba kayong 100%?</span>"
+          ],
+          "signature": [
+            "<em>IronRUST</em>",
+            "<em>Buhay na Patunay na Hindi Huli ang Lahat</em>"
+          ]
+        }
+      }
+    },
+    "exhibits": {
+      "exhibitA": {
+        "title": "EBIDENSYA A: MGA LARAWANG DATI",
+        "subtitle": "45 Larawan - Ang Pagkakabagsak",
+        "photoLabel": "Larawang Dati",
+        "ageLabel": "(Mga Batang Taon Ko)"
+      },
+      "exhibitB": {
+        "title": "EBIDENSYA B: MGA LARAWANG PAGKATAPOS", 
+        "subtitle": "32 Larawan - Ang Pagbangon",
+        "photoLabel": "Larawang Pagkatapos",
+        "ageLabel": "(Edad 49-50)"
+      },
+      "exhibitC": {
+        "title": "EBIDENSYA C: ANG NAKATAGONG LUNAS",
+        "subtitle": "958 Larawan – Ang Hindi Nila Gustong Makita Ninyo",
+        "label": {
+          "shop": "🛒 Paano Ako Namimili",
+          "storeWalk": "📷 Ikot sa Grocery",
+          "meat": "🥩 Tunay na Karne na Binibili Ko",
+          "seafood": "🐟 Malinis na Seafood Choices",
+          "cheese": "🧀 Cheese na Pinagkakatiwalaan Ko",
+          "yogurt": "🥛 Pinakang Yogurt na Nakita Ko",
+          "eggs": "🥚 Itlog na Laging Kinakain Ko",
+          "oils": "🛢️ Mabuting Oils na Ginagamit Ko",
+          "butter": "🧈 Butter Kaysa Margarine",
+          "fruit": "🍎 Natural na Prutas",
+          "berries": "🫐 Fresh na Berries",
+          "nuts": "🥜 Nuts at Seeds",
+          "avocado": "🥑 Avocado – Healthy Fat",
+          "steak": "🍖 Steak",
+          "100steak": "🍖 100% Grass-Fed na Steak",
+          "liver": "🩸 Liver - Nutrient Powerhouse",
+          "rawMilk": "🥛 Raw o Whole Milk",
+          "simpleMeal": "🍽️ Simpleng Home Meal",
+          "pantry": "📦 Mga Pantry Essentials Ko",
+          "grill": "🔥 Grilled Perfection",
+          "breakfast": "🍳 Tunay na Breakfast Ko",
+          "hydration": "💧 Araw-araw na Iniinom Ko",
+          "cleanSnack": "🍗 Clean Snack (Homemade)",
+          "homemade": "🏡 Niluto sa Bahay",
+          "saturday": "🎯 Saturday Grocery Haul",
+          "tcho": "🍫 85%+ Dark Chocolate"
+        },
+        "description": [
+          "Laging tinatanong ng mga tao, \"Ano ba kinakain mo?\" Kaya nagsimula akong mag-document ng lahat.",
+          "Ang lunas ay hindi sa mga pills o prescription. Nakatago ito sa harapan ninyo - sa inyong plato.",
+          "Ito na yun: halos dalawang taon ng tunay na pagkain. Walang filter. Walang hula-hula. Patunay lang."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Disclaimer:</span> Wala akong kaugnayan sa kahit alinmang brand na nakikita sa mga larawang ito. Zero compensation ako sa kanila. Ito lang yung mga produktong nagamit ko, base sa sarili kong pagpili noon. Walang sponsorship. Walang promotion. Tunay na pagkain at kumpletong transparency lang.",
+        "photoLabel": "Larawan ng Pagkain"
+      },
+      "exhibitD": {
+        "title": "EBIDENSYA D: TOXIC NA PAGKAIN",
+        "subtitle": "323 Larawan – Pinakakaen Sa Inyo Para Magkasakit Kayo",
+        "label": {
+          "sugarDrinks": "🥤 Matamis na Inumin",
+          "cereal": "🌾 Breakfast Cereals (Toxic)",
+          "processedMeat": "🥓 Processed Meat",
+          "candy": "🍬 Candy at Matamis",
+          "bakery": "🧁 Bakery Junk",
+          "chips": "🍟 Chips at Snacks",
+          "seedOils": "🛢️ Seed Oils",
+          "frozen": "🥶 Frozen Processed Foods",
+          "fastFood": "🍔 Fast Food Garbage",
+          "veganFake": "🌱 Fake Vegan Meat",
+          "fakeMeat": "🧪 Lab-Grown o Fake Meat",
+          "colorants": "🎨 Artificial Colors",
+          "additives": "⚠️ Preservatives at Additives",
+          "bread": "🥖 Refined Bread",
+          "iceCream": "🍨 Ice Cream na may Corn Syrup",
+          "desserts": "🍰 Ultra-Sweet Desserts",
+          "pizza": "🍕 Store-Bought Pizza",
+          "instant": "⏱️ Instant Meals",
+          "sauces": "🥫 Hidden Sugar Sauces",
+          "energyBars": "🧃 Protein/Energy Bars",
+          "sportsDrink": "🥵 Sports Drinks",
+          "baby": "🍼 Sugar-Laced Baby Foods",
+          "marketing": "🧠 Deceptive Labels",
+          "cafe": "☕ Sugary Café Drinks",
+          "lowFat": "📉 Low-Fat Lies",
+          "fakeYogurt": "🍓 Yogurt na Puno ng Sugar",
+          "gmo": "🌽 GMO Corn-Based Snacks",
+          "diet": "🧪 Diet Products (Fake Science)",
+          "supplements": "💊 Supplement Hype",
+          "microwave": "📡 Microwaveable Garbage",
+          "barbecueSauce": "🔥 BBQ Sauce na Puno ng Sugar"
+        },
+        "description": [
+          "Ang \"100%\" na nabanggit ko sa memorandum ay kailangan ng paglilinaw — at yan ang dahilan kung bakit ginawa ko ang section na ito. Hindi ito tungkol sa pagkagutom at paghihirap. Ito ay tungkol sa pag-unawa kung ano ang hindi kakainin. Maraming tao ang sumusubong magdagdag ng \"tamang\" pagkain habang pinapanatili pa rin ang ilan sa mga toxic — at hindi yan gumagana kailanman.<br><br>",
+          "Hindi ito tungkol sa exact na pakokopyahin ang kinakain ko. Ito ay tungkol sa isang bagay: ang pag-alis ng metabolic poison na nagpapakulong sa inyo. Habang kumakain pa kayo ng refined carbs, asukal, at ultra-processed garbage, naka-hook pa kayo. Pinakakain pa ninyo ang addiction. Nakulong pa kayo sa insulin cycle.",
+          "At huwag mag-isip na ang pagkain ng konting blueberries o paglagay ng \"antioxidants\" sa taas ay magkakansel dyan. Pwede kayong kumain ng lahat ng berries at chia seeds na gusto ninyo — kung hindi ninyo aalisin ang toxic stuff, walang kwenta. Walang magbabago.",
+          "100% ay nangangahulugang tuluyan ninyong hinahiwalay ang mga bagay na to — para sa wakas ay makapag-reset, makarecover, at makalaya ang katawan ninyo.<br><br>Kapag nawala na lang ang lason ay makakapagsimulang mag-heal sa inyo ang real food.",
+          "Note: Kinuha ko ang lahat ng larawan na ito sa isang biyahe sa local grocery store ko. Akala ko 15-20 minutes lang. Naging mahigit isang oras. Nakalimutan ko na nga na existing pa ang mga aisle na to — kasi hindi na ako pumupunta doon. Ang usual trip ko ay U-shape: vegetables, meat, dairy, tapos. Pero ang paglalakad sa gitna ng store ay nagpalinaw — at least 80%, siguro 90%, ay ultra-processed, addictive na garbage. Noong nagsimula ako, hindi na ako nakatigil. Nasa lahat ng dako. Kung kinuha ko lang ang larawan ng actually binibili ko, 5 minutes lang sana."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">DISCLAIMER:</span> Ang section na ito ay base sa personal experience ko, research, at health journey. Ang mga pagkaing ipinakita dito ay mga produktong personal kong piniling iwasan — completely — base sa natutunan ko at kung paano ako naapektuhan nila. Hindi ito medical advice. Hindi ako doktor. Hindi ko sinasabi sa inyo kung ano ang dapat ninyong gawin. Ipinakikita ko sa inyo ang inalis ko sa buhay ko — kasi binago nito ang lahat para sa akin. Ang mga label na \"toxic\" at \"never\" ay sumasalamin sa personal na position ko sa mga items na ito. Hindi ito pag-atake sa specific brands. Ito ay pag-expose ng patterns — ultra-processed, refined, addictive foods na naging dahilan kung bakit ako nagkasakit at nakulong. Kung ano ang gagawin ninyo sa information na yan ay nasa inyo na completely.",
+        "photoLabel": "Toxic na Pagkain",
+        "warningLabel": "☢️  TOXIC 🚫 NEVER"
+      }
+    },
+    "transcript": {
+      "title": "ANG LUNAS NA TINAGO NILA",
+      "subtitle": "Kumpletong Transcript ng Patunay", 
+      "description": "Walang filter. Walang edit. Kumpletong lyrics ng \"Ang Lunas na Tinago Nila - Gumising Na!\"",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Disclaimer:</span> Ang kahit anong company o produktong nabanggit sa mga lyrics na ito ay ginagamit lang bilang halimbawa ng mas malawakang industry patterns. Walang intensyon dito na i-single out ang isang brand o entity. Ito ay protesta laban sa systemic deception - hindi personal attack.",
+      "sections": {
+        "doctorsCut": "Doctor's Cut - Panimulang Pahayag",
+        "primaryEvidence": "Pangunahing Ebidensya - Ang Panlilinlang", 
+        "declaration": "Deklarasyon ng Pagtutol",
+        "cancerTestimony": "Patunay sa Cancer - Metabolic Truth",
+        "politicalChallenge": "Political Challenge - MAHA Accountability",
+        "finalDeclaration": "Huling Deklarasyon ng Digmaan",
+        "closingStatement": "Panapos na Pahayag",
+        "extendedEvidence": "Extended Evidence - Ang Panlilinlang sa Butil",
+        "systemicCorruption": "Systemic Corruption - Ang Business Model",
+        "callToAwakening": "Tawag sa Paggising",
+        "finalEvidence": "Huling Ebidensya - Real Food Vindication"
+      },
+      "lyrics": {
+        "doctorsCut": "Oo,\n\nHINDI ITO AWIT ITO AY BUHAY NA PATUNAY!\nPara sa bawat buhay na winasak ng fake food, fake science, at binayarang mga doktor.\nIto para sa mga sinubukang panatilihing may sakit...\nGumising na tayo at mabilis tayong paparating.",
+        "primaryEvidence": "Pinakayin nila tayo ng kasinungalingan mula sa duyan hanggang ER,\nMga sugar bombs sa cereal ninyo matamis na kamatayan sa isang bote.\n\"Calorie is calorie\" oo, sabihin yan sa science,\nHabang nagtayo sila ng billion-dollar na trono sa metabolic violence.\n\nSi Lustig ang unang sumira \"Yan ay tuwiran lason.\"\nAng fructose ay tumatama sa liver parang bourbon drip, walang babala.\n\"Takbuhin lang yan,\" sabi nila kaya uminom kayo, naniniwala.\nNgayon diabetes kayo, depressed, at talo na.\n\nNagtaas ng bandila si Hyman \"kinakamty tayo ng pagkain ng lihim,\"\nHabang yumaman ang Kellogg's sa pagpapanggap na healthy ang lason.\nNagbato ng katotohanan si Bikman - ang insulin ay multo sa kwarto,\nPero nakulong ang doktor ninyo sa '92, nagsusulat ng kapahamakan.",
+        "declaration": "Hindi ako takot sumigaw ito ay krimen\nNagko-cash sila ng mga check habang nilalason ang isip ninyo!\nHindi ito bad luck ito ay engineered disease!\nGising na tayo ngayon marinig ninyo ang sigaw namin!\n\nHindi ako takot dalhin ang laban\nSa sistemang nagpapakain ng cancer tuwing gabi!\nHindi kami inyong baka hindi kami inyong tupa.\nTapos na kami sa mga kasinungalingan ninyo ngayon takbo namin sa mga kalye.",
+        "cancerTestimony": "Nagbomba si Seyfried - ang cancer ay hindi tadhana.\nIto ay metabolic collapse na inorganisa ninyo.\nSinira ninyo ang mga cells namin ng asukal, pinatay ang mitochondria,\nTapos sinisi ninyo ang genes namin - hindi, kalimutan yan.\n\nGlucose. Glutamine. Yan ang high-octane ng cancer.\nPagutmuhin ang hayop. Putulin ang cord. Patayin ang apoy.\nBinebenta ninyo ang chemo parang Skittles at tinatawag ninyong pag-aalaga,\nHabang nababaon ang tunay na lunas, tinatakpan.\n\nPinapatay ng fasting ang mga tumor - katotohanan, napatunayan.\nSabihin yan sa boardroom tignan ninyo ang galit ng Big Pharma.\nGusto nila kayong mag-suffer kaysa mag-fast ng isang araw,\nKasi ang mga taong gumaling ay hindi nagbabayad sa kanila.",
+        "politicalChallenge": "Ngayon si RFK ay may upuan, may mikropono, may manibela\nBinigay ni Trump sa kanya ang kapangyarihan ano ang tunay na deal?\nNangako kayo ng purge, ng MAHA revolution\nPero nasaan ang hustisya, hindi lang resolution?\n\nTinawag ninyong \"lason\" ang Red 40 oo, gamitin ang palakol!\nTigil sa press conference at magsimulang maglagay ng facts.\nBobby, huwag maging multo sa suit at tie\nBumoto kami para sa digmaan hindi para sa mas maraming compromise na kasinungalingan.",
+        "finalDeclaration": "Hindi kami takot magsindi ng posporo!\nI-expose ang fraud sunugin ang batch!\nLustig, Bikman, Hyman, Means\nMga mandirigma ng katotohanan hindi lumaluhod sa mga reyna o hari!\n\nHindi kami takot basagin ang tanikala\nMga metabolic warriors na ipinanganak sa sakit!\nCancer. Diabetes. ADHD.\nBawat kasinungalingang ibinenta nila LUMAYA KAMI!",
+        "closingStatement": "Hindi nila kayo gustong gumaling gusto nila kayong mahina.\nMay sakit, addict, manhid, at pagod na para magsalita.\nPero nakikita na namin ngayon. Bawat galaw.\nAt hindi na kami babalik dumadaan kami.\n\nTARA NA!",
+        "extendedEvidence": "Tinawag nila itong \"whole grain,\" pero trick yan,\nTanggalin ang fiber, taasan ang dugo tignan ang system ninyong magkasakit.\nAng harina ay hindi pagkain ito ay starch na nakatago,\nNagiging asukal nang napakabilis ma-blackout ang mata ninyo.\n\nBinasag ni Mark Hyman \"Asukal at starch, iisang daan,\"\nTuwirang patungo sa insulin hell at diabetic code.\nHindi lang cake ito ang sandwich ninyo, toast ninyo,\nAkala ninyo health food? Hindi, ito ang metabolic ghost.\n\nIpinakita ni Lustig ang science - nagliliyab ang refined grains,\nNasasakal ang mitochondria, lumilipad ang inflammation.\nHindi \"calorie is calorie,\" yan ay trickery,\nMas malakas pa ang white flour kaysa asukal, may kasamang cancer.\n\nPagod kayo? Malabo? Hindi mabawasan ang tiyan?\nHindi yan edad, yan ang processed food sa tiyan ninyo.\nAng harina ay asukal lang na may healthy na mukha,\nHinahijack ang gutom ninyo, pinapanatili kayo sa lugar.",
+        "systemicCorruption": "Sabi ni Calley at Casey Means nang direkta walang urong,\n\"Kumikita ang mga doktor kapag may sakit kayo, hindi kapag kumakain.\"\nNag-lobby sila ng fluorescent na basura sa school lunches,\nTapos sinabi sa mga mahirap \"hindi kaya\" ang tunay na pagkain.\n\nPero ngayon nagbebenta sila ng supplements, ano ba yan?\nNakikipaglaban ba kayo sa system o ginagawa lang ninyo ang meal ninyo?\nNagbebenta ang big food ng seed oil sludge at sinasabing \"balanced at smart,\"\nHabang umabot ng puberty nang maaga ang mga bata, nagiging sira ang mga pamilya.\n\nSystemic ito, rigged ito, attack ito,\nAt nagtataka pa kayo bakit hindi kayo makabangon?\nMag-bounce tayo!",
+        "callToAwakening": "Pakiramdam ninyo sira kayo? Hindi. Natraydor kayo.\nNg mga bilyonaryo na naglalaro ng Diyos sa lab na puno ng blade.\nNg mga biniling food pyramids at baluktot na policies,\nNg mga white coats na may sponsors nag-enlist sila sa kalusugan ninyo.\n\nHindi ito tungkol sa diet ito ay digmaan para sa kalooban ninyo,\nKung saan pumapatay nang mahinay ang fake food at makakapatay ang katahimikan.\nPero binabbasag namin ang katahimikang yan, may katotohanan sa mga ugat namin,\nWalang mas maraming starch traps, walang mas maraming insulin chains.",
+        "finalEvidence": "Pinatakot nila ang nanay ninyo sa pagpapakain ng itlog,\nSinabi na pumapatay ang cholesterol pero binabali nila ang mga binti ninyo.\nStatin sa umaga, Ozempic habambuhay,\nFake fixes habang tinutulis nila ang kutsilyo.\n\nPero lumabas na ang katotohanan - ang yolk ay hari,\nAng multivitamin ng kalikasan, puno ng mga pakpak.\nCholine para sa utak, protein para sa apoy,\nAng yolk na yan ay nagbibigay ng lakas sa mga mandirigma, hindi sa mga corporate liars.\n\nGinawa nilang demonyo ang karne, itinulak ang mga halaman sa kahon,\nPero pumapatay ang soy oils na yan habang nag-aayos sila ng stocks.\nSabi ni Ben Bikman huwag matakot sa taba,\nMatakot sa insulin na yan na umaalog ng bat.\n\n100% grass-fed yan ang code,\nKung saan naglalakad nang malaya ang mga baka, at sumasabog ang nutrients.\nHindi feedlot poison na puno ng butil,\nKundi iron, zinc, B12 sa bawat ugat.\n\nNagtatayo ng muscle ang protein ito ay buhay, ito ay repair,\nPero sinasabi nila sa mga bata ninyo na bangungot ang red meat?\nHindi!... yan ay brainwash sa plato,\nHabang 1 sa 3 bata ngayon ay may chronic weight.\n\nKailangan namin ng steak. Kailangan namin ng lakas. Kailangan namin ng katotohanan sa tinidor,\nHindi pink goo at seed oil na piniga sa dilim.\nAng red meat ay hindi kontrabida ito ang lunas,\nPara sa lakas, para sa focus, para sa malinis na kinabukasan.\n\nKaya magprito ng itlog, i-sear ang ribeye,\nPalaguin ng malakas ang mga anak ninyo, huwag paluhurin ang bullshit.\nKasi habang nagtutulak sila ng cereal na puno ng panlilinlang,\nBinabawi namin ang kalusugan namin.\n\nNgayon basagin ang cycle at ipasa ang itlog.\nKasi ginawa ko na ito at kayo ang susunod!"
+      }
+    },
+    "ui": {
+      "navigation": {
+        "first": "⏮ Una",
+        "previous": "◀ Nauna", 
+        "next": "Susunod ▶",
+        "last": "Huli ⏭",
+        "page": "Pahina",
+        "of": "ng",
+        "photos": "Larawan",
+  		"subtitleNote": "Ang Hindi Nila Gustong Makita Ninyo"
+      },
+      "modal": {
+        "close": "×",
+        "prevArrow": "◀",
+        "nextArrow": "▶"
+      },
+      "buttons": {
+        "backToMain": "◀ Balik sa Main"
+      }
+    }
+  }
+}

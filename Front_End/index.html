@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-translate="site.title">The Cure They Hid</title>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JXFDK8T9E7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JXFDK8T9E7');
+  </script>
+  <!-- Twitter conversion tracking base code -->
+	<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+	twq('config','p05zb');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+  
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('shared/background.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: white;
+      min-height: 100vh;
+    }
+    
+    .flag-icon {
+      width: 20px;
+      height: 14px;
+      object-fit: cover;
+      border-radius: 2px;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    .flag-fallback {
+      font-weight: bold;
+      font-size: 12px;
+      margin-right: 6px;
+      color: #ddd;
+    }
+
+    .flag-container {
+      display: inline-flex;
+      align-items: center;
+      margin-right: 6px;
+    }    
+
+    /* LANGUAGE SELECTOR STYLES - REPOSITIONED */
+    .language-selector {
+      text-align: center;
+      margin: -20px 0;
+      font-family: 'Arial', sans-serif;
+      display: none; /* Hidden by default, shown when 2+ languages */
+    }
+
+    .language-dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .language-current {
+      background: rgba(230, 126, 34, 0.9);
+      color: white;
+      padding: 12px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 15px;
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 100px;
+      justify-content: center;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .language-current:hover {
+      background: rgba(230, 126, 34, 1);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(230, 126, 34, 0.5);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    .language-arrow {
+      font-size: 12px;
+      transition: transform 0.3s ease;
+    }
+
+    .language-dropdown.open .language-arrow {
+      transform: rotate(180deg);
+    }
+
+    .language-options {
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0, 0, 0, 0.95);
+      border-radius: 12px;
+      margin-top: 8px;
+      min-width: 140px;
+      overflow: hidden;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateX(-50%) translateY(-10px);
+      transition: all 0.3s ease;
+      border: 2px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+      z-index: 1000;
+    }
+
+    .language-dropdown.open .language-options {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .language-option {
+      padding: 12px 16px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+      color: white;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+    }
+
+    .language-option:hover {
+      background: rgba(230, 126, 34, 0.7);
+    }
+
+    .language-option.current {
+      background: rgba(230, 126, 34, 0.5);
+      cursor: default;
+    }
+
+    .flag-emoji {
+      font-size: 16px;
+      width: 20px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      text-align: center;
+    }
+
+    .hero-section {
+      margin-bottom: 50px;
+      margin-top: -10px;
+    }
+
+    .title-container {
+      padding: 15px 40px;
+      border-radius: 20px;
+      margin: 0 auto 20px auto; 
+      display: inline-block;
+      text-align: center;
+      max-width: 90vw;
+    }
+
+    .sticky-title {
+      position: sticky;
+      top: -20px;
+      z-index: 500;
+      text-align: center;
+      margin: -40px 0 20px 0;
+    }
+
+    @media (min-width: 769px) {
+      .sticky-title {
+        position: static;
+        top: auto;
+      }
+    }
+
+    .blood-title {
+      max-width: none;
+      width: auto;
+      height: auto;
+      filter: drop-shadow(4px 4px 8px rgba(0,0,0,0.8));
+      transition: all 0.3s ease;
+      display: block;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 768px) and (max-width: 1024px) {
+      .blood-title {
+        max-width: 75vw;
+        width: 75vw;
+      }
+      
+      .title-container {
+        max-width: 78vw;
+      }
+    }
+
+    @media (min-width: 1000px) and (max-height: 800px) {
+      .blood-title {
+        max-width: 60vw;
+        width: 60vw;
+        margin: 0 auto;
+        display: block;
+      }
+      
+      .title-container {
+        max-width: 65vw;
+        margin: 0 auto;
+        text-align: center;
+      }
+      
+      .sticky-title {
+        text-align: center;
+      }
+    }
+
+    .blood-title:hover {
+      transform: scale(1.02);
+      filter: drop-shadow(6px 6px 12px rgba(0,0,0,0.9));
+    }
+
+    .subtitle {
+      font-size: 1.5em;
+      font-weight: bold;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+      font-style: italic;
+    }
+
+    .description {
+      font-size: 1.2em;
+      max-width: 900px;
+      line-height: 1.5;
+      margin-bottom: 40px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+      font-weight: bold;
+    }
+
+    .video-section {
+      background: rgba(0,0,0,0.6);
+      padding: 40px;
+      border-radius: 20px;
+      margin-bottom: 50px;
+      border: 3px solid rgba(230, 126, 34, 0.3);
+      backdrop-filter: blur(10px);
+    }
+
+    .memorandum-section {
+      background: rgba(0,0,0,0.6);
+      padding: 30px;
+      border-radius: 20px;
+      margin-bottom: 50px;
+      border: 3px solid rgba(230, 126, 34, 0.3);
+      backdrop-filter: blur(10px);
+    }
+
+    .section-title {
+      font-size: 1.8em;
+      margin-bottom: 15px;
+      color: #e67e22;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .section-description {
+      font-size: 1.1em;
+      color: rgba(255,255,255,0.9);
+      margin-bottom: 25px;
+      line-height: 1.5;
+    }
+
+    .memorandum-button {
+      display: inline-block;
+      background: linear-gradient(135deg, #e67e22, #d35400);
+      color: white;
+      text-decoration: none;
+      padding: 20px 40px;
+      border-radius: 15px;
+      font-weight: 800;
+      font-size: 1.2em;
+      letter-spacing: 2px;
+      margin: 20px 0;
+      transition: all 0.3s ease;
+      border: 3px solid rgba(255,255,255,0.3);
+      text-transform: uppercase;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    }
+
+    .memorandum-button:hover {
+      transform: translateY(-5px) scale(1.05);
+      box-shadow: 0 15px 40px rgba(230, 126, 34, 0.6);
+      border-color: rgba(255,255,255,0.6);
+    }
+
+    .exhibits-section {
+      background: rgba(0,0,0,0.6);
+      padding: 30px;
+      border-radius: 20px;
+      margin-bottom: 50px;
+      border: 3px solid rgba(255,255,255,0.2);
+      backdrop-filter: blur(10px);
+    }
+
+    .exhibits-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .exhibit-button {
+      color: white;
+      text-decoration: none;
+      padding: 25px 20px;
+      border-radius: 15px;
+      font-size: 1em;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      border: 3px solid rgba(255,255,255,0.2);
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+
+    .exhibit-button.exhibit-a {
+      background: linear-gradient(135deg, #f4d03f, #f1c40f);
+    }
+
+    .exhibit-button.exhibit-a:hover {
+      transform: translateY(-5px) scale(1.02);
+      box-shadow: 0 15px 30px rgba(244, 208, 63, 0.4);
+      border-color: rgba(255,255,255,0.4);
+      background: linear-gradient(135deg, #f7dc6f, #f4d03f);
+    }
+
+    .exhibit-button.exhibit-b {
+      background: linear-gradient(135deg, #27ae60, #229954);
+    }
+
+    .exhibit-button.exhibit-b:hover {
+      transform: translateY(-5px) scale(1.02);
+      box-shadow: 0 15px 30px rgba(39, 174, 96, 0.4);
+      border-color: rgba(255,255,255,0.4);
+      background: linear-gradient(135deg, #58d68d, #27ae60);
+    }
+
+    .exhibit-button.exhibit-c {
+      background: linear-gradient(135deg, #8e44ad, #7d3c98);
+    }
+
+    .exhibit-button.exhibit-c:hover {
+      transform: translateY(-5px) scale(1.02);
+      box-shadow: 0 15px 30px rgba(142, 68, 173, 0.4);
+      border-color: rgba(255,255,255,0.4);
+      background: linear-gradient(135deg, #a569bd, #8e44ad);
+    }
+
+    .exhibit-button.exhibit-d {
+      background: linear-gradient(135deg, #e74c3c, #c0392b);
+    }
+
+    .exhibit-button.exhibit-d:hover {
+      transform: translateY(-5px) scale(1.02);
+      box-shadow: 0 15px 30px rgba(231, 76, 60, 0.4);
+      border-color: rgba(255,255,255,0.4);
+      background: linear-gradient(135deg, #ec7063, #e74c3c);
+    }
+
+    .exhibit-title {
+      display: block;
+      font-size: 1.1em;
+      margin-bottom: 8px;
+      font-weight: 900;
+    }
+
+    .exhibit-subtitle {
+      display: block;
+      font-size: 0.8em;
+      opacity: 0.9;
+      font-weight: normal;
+      text-transform: none;
+      letter-spacing: 0.5px;
+      line-height: 1.3;
+    }
+
+    .exhibits-note {
+      font-size: 0.95em;
+      color: rgba(255,255,255,0.8);
+      text-align: center;
+      margin-top: 25px;
+      font-style: italic;
+      line-height: 1.5;
+    }
+
+    .transcript-section {
+      background: rgba(0,0,0,0.6);
+      padding: 30px;
+      border-radius: 20px;
+      margin-bottom: 30px;
+      border: 3px solid rgba(255,255,255,0.2);
+      backdrop-filter: blur(10px);
+    }
+
+    .transcript-description {
+      font-size: 1em;
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    .transcript-button {
+      display: inline-block;
+      background: linear-gradient(135deg, #34495e, #2c3e50);
+      color: white;
+      text-decoration: none;
+      padding: 15px 30px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 1em;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      border: 2px solid rgba(255,255,255,0.3);
+      text-transform: uppercase;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    }
+
+    .transcript-button:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 12px 30px rgba(52, 73, 94, 0.4);
+      border-color: rgba(255,255,255,0.5);
+    }
+
+    /* Listen Button Styles */
+    .listen-button {
+      display: inline-block;
+      background: linear-gradient(135deg, #3498db, #2980b9);
+      color: white;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      padding: 12px 24px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 1em;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      text-transform: uppercase;
+      margin: 10px 10px 10px 0;
+    }
+
+    .listen-button:hover {
+      background: linear-gradient(135deg, #5dade2, #3498db);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(52, 152, 219, 0.5);
+      border-color: rgba(255, 255, 255, 0.5);
+    }
+
+    .listen-button:active {
+      transform: translateY(0);
+    }
+
+    .footer {
+      background: rgba(0,0,0,0.8);
+      padding: 20px;
+      text-align: center;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 0.9em;
+      color: rgba(255,255,255,0.6);
+      margin-top: 50px;
+    }
+    
+	.feedback-section {
+	  background: rgba(0,0,0,0.6);
+	  padding: 30px;
+	  border-radius: 20px;
+	  margin-bottom: 30px;
+	  border: 3px solid rgba(255,255,255,0.2);
+	  backdrop-filter: blur(10px);
+	}
+	
+	.feedback-text {
+	  font-size: 1.1em;
+	  color: rgba(255,255,255,0.9);
+	  line-height: 1.5;
+	  text-align: center;
+	}    
+
+    /* TOXIC LINK STYLES */
+    .toxic-link {
+      color: #f1c40f !important;
+      text-decoration: underline;
+      cursor: pointer;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      position: relative;
+      z-index: 100;
+      display: inline-block;
+    }
+
+    .toxic-link:hover {
+      color: #f4d03f !important;
+      text-shadow: 0 0 12px rgba(241, 196, 15, 0.8);
+      transform: scale(1.05);
+    }
+
+    /* SIMPLE WIKIPEDIA-STYLE TOOLTIP */
+    .toxic-tooltip {
+      position: fixed;
+      background: #fcf4d4;
+      color: #333;
+      padding: 12px;
+      border-radius: 6px;
+      max-width: 400px;
+      border: 1px solid #ccc;
+      z-index: 10000;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      font-size: 11px;
+      line-height: 1.3;
+      display: none;
+      font-family: Arial, sans-serif;
+      pointer-events: none;
+    }
+
+    .toxic-tooltip h4 {
+      color: #d73502;
+      margin: 0 0 8px 0;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    /* MOBILE MODAL */
+    .toxic-modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(0, 0, 0, 0.8);
+      z-index: 20000;
+      display: none;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .toxic-modal-content {
+      background: white;
+      color: #333;
+      padding: 20px;
+      border-radius: 8px;
+      max-height: 80vh;
+      overflow-y: auto;
+      position: relative;
+      margin-top: 10vh;
+    }
+
+    .toxic-modal-close {
+      position: sticky;
+      top: 0;
+      float: right;
+      margin-bottom: 10px;
+      font-size: 24px;
+      font-weight: bold;
+      cursor: pointer;
+      color: #999;
+      line-height: 1;
+      z-index: 1000;
+      background: white;
+      padding: 10px;
+      border-radius: 0 0 0 10px;
+    }
+
+    .toxic-modal-close:hover {
+      color: #333;
+    }
+
+    .toxic-modal h4 {
+      color: #d73502;
+      margin: 0 0 15px 0;
+      font-size: 18px;
+      padding-right: 30px;
+    }
+
+/* Desktop: hide mobile banner by default */
+.mobile-banner {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  /* Language Selector Mobile Styles */
+  .language-selector {
+    margin: 15px 0;
+  }
+  
+  .language-current {
+    padding: 10px 16px;
+    font-size: 14px;
+    min-width: 90px;
+  }
+  
+  .language-options {
+    min-width: 120px;
+    max-height: 70vh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .language-option {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  /* Title and Banner Mobile Styles */
+  .blood-title {
+    max-width: 85vw;
+    width: 85vw;
+  }
+
+  .title-container {
+    padding: 10px 10px;
+    margin: 20px auto 15px auto;
+    max-width: 88vw;
+  }
+
+  .desktop-banner {
+    display: none;
+  }
+
+  .mobile-banner {
+    display: inline;
+  }
+
+  /* General Layout Mobile Styles */
+  .subtitle {
+    font-size: 1.3em;
+  }
+
+  .description {
+    font-size: 1em;
+    padding: 0 15px;
+  }
+
+  .video-section {
+    padding: 10px;
+    margin-bottom: 30px;
+  }
+
+  .video-section iframe {
+    height: 250px;
+    border-radius: 10px;
+  }
+
+  .memorandum-section, 
+  .exhibits-section, 
+  .transcript-section {
+    padding: 20px;
+    margin-bottom: 30px;
+  }
+
+  .exhibits-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .memorandum-button, 
+  .transcript-button {
+    padding: 15px 25px;
+    font-size: 1em;
+  }
+
+  /* Mobile tooltip adjustments */
+  .toxic-tooltip {
+    max-width: 90vw;
+    left: 5vw !important;
+    right: 5vw !important;
+    transform: none !important;
+  }
+}
+
+  </style>
+</head>
+<body>
+	
+<!--<div id="exhibit-d-banner" style="
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+  text-align: center;
+  padding: 12px 20px;
+  font-weight: bold;
+  font-family: sans-serif;
+  font-size: 1.05rem;
+  border-bottom: 3px solid #e67e22;
+  letter-spacing: 0.5px;
+">
+  <span class="desktop-banner">
+    ⚠️ COMING SOON: Exhibit D – What NOT to Eat 🍟🥤🍩❌ — Come back soon 👀🔙
+  </span>
+  <span class="mobile-banner">
+    ⚠️ COMING SOON: Exhibit D<br>What NOT to Eat 🍟🥤🍩❌<br>Come back soon 👀🔙
+  </span>
+</div>-->
+  
+  <!-- BLOOD TITLE - STICKY HEADER -->
+  <div class="sticky-title">
+    <div class="title-container" style="margin: 0;">
+      <img src="shared/The_Cure_They_Hid.png" alt="The Cure They Hid" class="blood-title">
+    </div>
+    
+    <!-- LANGUAGE SELECTOR - NOW POSITIONED BELOW TITLE -->
+    <div class="language-selector" id="languageSelector">
+      <div class="language-dropdown" id="languageDropdown">
+        <div class="language-current" id="languageCurrent">
+          <span class="flag-emoji" id="currentFlag">🇺🇸</span>
+          <span class="language-name" id="currentLanguage">EN</span>
+          <span class="language-arrow">▼</span>
+        </div>
+        <div class="language-options" id="languageOptions">
+          <!-- Options populated dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- HERO SECTION -->
+    <div class="hero-section">
+      <p class="subtitle" data-translate="site.subtitle">"This ain't a song, it's a goddamn deposition"</p>
+      <p class="description" data-translate="site.description">
+        This is not entertainment. This is testimony. This is evidence.
+      </p>
+    </div>
+
+    <!-- VIDEO SECTION -->
+    <div class="video-section">
+      <iframe width="100%" height="400" src="https://www.youtube.com/embed/xeL5uuJ59Kg" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius: 12px;"></iframe>
+    </div>
+
+    <!-- MEMORANDUM SECTION -->
+    <div class="memorandum-section">
+      <h2 class="section-title" data-translate="home.videoSection.title">Supporting Documentation</h2>
+      <p class="section-description" data-translate="home.videoSection.description">The complete deposition explaining how this transformation was achieved and why it matters.</p>
+      <div>
+        <a href="the-cure-memorandum.html" class="memorandum-button" data-translate="home.videoSection.buttonText">
+          📋 READ THE MEMORANDUM
+        </a>
+        <button id="listen-memorandum" class="listen-button">🔊 Listen</button>
+      </div>
+    </div>
+
+    <!-- EXHIBITS SECTION -->
+    <div class="exhibits-section">
+      <h2 class="section-title" data-translate="home.exhibits.title">Documentary Evidence</h2>
+      
+      <div class="exhibits-container">
+        <a href="exhibit_a.html" class="exhibit-button exhibit-a">
+          <span class="exhibit-title" data-translate="home.exhibits.exhibitA.title">EXHIBIT A: BEFORE</span>
+          <span class="exhibit-subtitle" data-translate="home.exhibits.exhibitA.subtitle">THE DECLINE<br>~45 PHOTOS</span>
+        </a>
+
+        <a href="exhibit_b.html" class="exhibit-button exhibit-b">
+          <span class="exhibit-title" data-translate="home.exhibits.exhibitB.title">EXHIBIT B: AFTER</span>
+          <span class="exhibit-subtitle" data-translate="home.exhibits.exhibitB.subtitle">THE RECOVERY<br>~32 PHOTOS</span>
+        </a>
+
+        <a href="exhibit_c.html" class="exhibit-button exhibit-c">
+          <span class="exhibit-title" data-translate="home.exhibits.exhibitC.title">EXHIBIT C: FOOD EVIDENCE</span>
+          <span class="exhibit-subtitle" data-translate="home.exhibits.exhibitC.subtitle">THE HIDDEN CURE<br>~958 PHOTOS</span>
+        </a>
+
+        <a href="exhibit_d.html" class="exhibit-button exhibit-d">
+          <span class="exhibit-title" data-translate="home.exhibits.exhibitD.title">EXHIBIT D: NEVER TO EAT</span>
+          <span class="exhibit-subtitle" data-translate="home.exhibits.exhibitD.subtitle">THE LIE THEY FED YOU<br>~323 PHOTOS - ☢️ <span class="toxic-link">TOXIC</span> FOODS</span>
+        </a>
+      </div>
+
+      <p class="exhibits-note" data-translate="home.exhibits.note">These exhibits support the deposition and visually document the transformation achieved by following the principles outlined in the memorandum.</p>
+    </div>
+
+    <!-- TRANSCRIPT SECTION -->
+    <div class="transcript-section">
+      <h2 class="section-title" data-translate="home.transcript.title">READ THE FULL DEPOSITION TRANSCRIPT</h2>
+      <p class="transcript-description" data-translate="home.transcript.description">Unfiltered. Uncensored. Full lyrics of "The Cure They Hid - Wake The F🍟🍔🍕 Up!"</p>
+      <div>
+        <a href="deposition-transcript.html" class="transcript-button" data-translate="home.transcript.buttonText">
+          📄 VIEW TRANSCRIPT
+        </a>
+        <button id="listen-transcript" class="listen-button">🔊 Listen</button>
+      </div>
+    </div>
+
+    <!-- FEEDBACK SECTION - NOW USING TRANSLATION SYSTEM -->
+    <div class="feedback-section">
+      <h2 class="section-title" data-translate="home.feedback.title">FEEDBACK</h2>
+      <p class="feedback-text" data-translate="home.feedback.text">Think it's fire? Think it's bullshit? Either way — I want to hear it.<br>
+        📧 <a href="mailto:IronRUST@TheCureTheyHid.com" style="color: #e67e22; text-decoration: none;"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>
+        𝕏 <a href="https://x.com/IronRUST_X" target="_blank" style="color: #e67e22; text-decoration: none;"><strong>@IronRUST_X</strong></a>
+      </p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer" data-translate="site.copyright">
+    © TheCureTheyHid.com, 2025
+  </div>
+
+  <!-- Load language system -->
+  <script src="data/language_system.js"></script>
+
+  <!-- Load Text-to-Speech system -->
+  <script src="data/text-to-speech.js"></script>
+
+  <!-- TOXIC TOOLTIP FUNCTIONALITY -->
+  <script>
+    let tooltipInitialized = false;
+    let currentTooltip = null;
+
+    // Wait for language system to finish loading and applying translations
+    document.addEventListener('DOMContentLoaded', function() {
+      // Wait a bit for language system to load
+      setTimeout(() => {
+        console.log('Attempting to initialize toxic tooltips...');
+        initializeToxicTooltips();
+      }, 1500);
+      
+      // Also try after a longer delay as backup
+      setTimeout(() => {
+        if (!tooltipInitialized) {
+          console.log('Backup initialization of toxic tooltips...');
+          initializeToxicTooltips();
+        }
+      }, 3000);
+    });
+
+    function initializeToxicTooltips() {
+      const toxicElements = document.querySelectorAll('.toxic-link');
+      console.log('Found toxic elements:', toxicElements.length);
+      
+      if (toxicElements.length === 0) {
+        console.log('No toxic elements found, will retry...');
+        return;
+      }
+      
+      tooltipInitialized = true;
+      
+      toxicElements.forEach((element, index) => {
+        console.log('Setting up simple tooltip for element', index);
+        
+        // Clean slate - replace element to remove all existing listeners
+        const cleanElement = element.cloneNode(true);
+        element.parentNode.replaceChild(cleanElement, element);
+        
+        // Check if mobile
+        const isMobile = window.innerWidth <= 767;
+        
+        if (isMobile) {
+          // Mobile: Click to show modal
+          cleanElement.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            showMobileModal();
+          });
+        } else {
+          // Desktop: Simple hover tooltip
+          cleanElement.addEventListener('mouseenter', showSimpleTooltip);
+          cleanElement.addEventListener('mouseleave', hideSimpleTooltip);
+          cleanElement.addEventListener('click', handleToxicClick);
+        }
+        
+        console.log('Simple tooltip setup complete for element', index, isMobile ? '(MOBILE)' : '(DESKTOP)');
+      });
+    }
+
+    function handleToxicClick(e) {
+      console.log('Desktop: Navigating to exhibit_d.html');
+      // Allow normal navigation
+      return true;
+    }
+
+    function showSimpleTooltip(e) {
+      console.log('Showing simple Wikipedia-style tooltip');
+      
+      // Remove any existing tooltip
+      hideSimpleTooltip();
+      
+      const tooltip = document.createElement('div');
+      tooltip.className = 'toxic-tooltip';
+      tooltip.id = 'toxicTooltip';
+      
+      // Get full content from language system
+      let content = '';
+      
+      try {
+        if (typeof languageSystem !== 'undefined' && languageSystem.languages && languageSystem.currentLanguage) {
+          const toxicDef = languageSystem.languages[languageSystem.currentLanguage]?.toxicDefinition;
+          if (toxicDef && toxicDef.title && toxicDef.content) {
+            console.log('Using language system data for tooltip');
+            content = `<h4>${toxicDef.title}</h4>`;
+            toxicDef.content.forEach(line => {
+              if (line.trim() === '') {
+                content += '<div style="margin: 3px 0;"></div>';
+              } else {
+                content += `<div style="margin: 2px 0; font-size: 11px;">${line}</div>`;
+              }
+            });
+          }
+        }
+      } catch (error) {
+        console.log('Error getting language data:', error);
+      }
+      
+      // Fallback content if language system fails
+      if (!content) {
+        console.log('Using fallback content for tooltip');
+        content = `
+          <h4>🔬 TOXIC: Why I Use This Word</h4>
+          
+          <div style="margin: 2px 0;">These foods contain compounds that:</div>
+          <div style="margin: 1px 0; padding-left: 6px;">• Spike insulin repeatedly (metabolic poison)</div>
+          <div style="margin: 1px 0; padding-left: 6px;">• Create addictive brain chemistry changes</div>
+          <div style="margin: 1px 0; padding-left: 6px;">• Drive chronic inflammation</div>
+          <div style="margin: 1px 0; padding-left: 6px;">• Disrupt hormonal balance</div>
+          <div style="margin: 1px 0; padding-left: 6px;">• Feed cancer cells (glucose + glutamine)</div>
+          
+          <div style="margin: 4px 0;">This isn't hyperbole — it's biochemistry.</div>
+          
+          <div style="margin: 3px 0;">These foods are not just empty — they're engineered. Flip the label and it looks like a chemistry set: Sodium alginate, maltodextrin, mono- and diglycerides, calcium propionate, TBHQ, titanium dioxide, carrageenan, artificial butter flavor, "natural flavors" — whatever that even means. Why would you eat that? Where in nature did that grow?</div>
+          
+          <div style="margin: 3px 0;">Your body treats this stuff like toxins:</div>
+          <div style="margin: 1px 0; padding-left: 6px;">• Your liver works overtime to process it</div>
+          <div style="margin: 1px 0; padding-left: 6px;">• Your cells absorb the stress</div>
+          <div style="margin: 1px 0; padding-left: 6px;">• Your metabolism gradually breaks down</div>
+          
+          <div style="margin: 4px 0;">These ultra-processed foods are the primary drivers of modern chronic disease epidemics: Type 2 diabetes, ADHD, Alzheimer's, cardiovascular disease, and cancer rates that have exploded in the last 50 years — and are now hitting younger and younger generations, even kids. These diseases existed before, but never at these catastrophic levels.</div>
+          
+          <div style="margin: 3px 0;">That's why I call them toxic. Because that's exactly what they are — and exactly what they do.</div>
+        `;
+      }
+      
+      // Position like Wikipedia tooltip - PROPER POSITIONING
+      let tooltipX = e.clientX + 15;
+      let tooltipY = e.clientY + 15;
+      
+      // Create tooltip first to measure its actual size
+      tooltip.style.cssText = `
+        position: fixed;
+        top: -9999px;
+        left: -9999px;
+        background: #fcf4d4;
+        color: #333;
+        padding: 12px;
+        border-radius: 6px;
+        max-width: 400px;
+        border: 1px solid #ccc;
+        z-index: 10000;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        font-size: 11px;
+        line-height: 1.3;
+        display: block;
+        font-family: Arial, sans-serif;
+        pointer-events: none;
+        visibility: hidden;
+      `;
+      
+      tooltip.innerHTML = content;
+      document.body.appendChild(tooltip);
+      
+      // Now measure the ACTUAL tooltip size
+      const tooltipRect = tooltip.getBoundingClientRect();
+      const tooltipWidth = tooltipRect.width;
+      const tooltipHeight = tooltipRect.height;
+      
+      console.log('Actual tooltip size:', tooltipWidth, 'x', tooltipHeight);
+      
+      // SMART POSITIONING using real measurements
+      // Keep on screen horizontally
+      if (tooltipX + tooltipWidth > window.innerWidth - 10) {
+        tooltipX = e.clientX - tooltipWidth - 15; // Show to the left
+      }
+      
+      // Keep on screen vertically using REAL height
+      if (tooltipY + tooltipHeight > window.innerHeight - 10) {
+        tooltipY = e.clientY - tooltipHeight - 15; // Show above cursor
+      }
+      
+      // Make sure tooltip doesn't go above screen
+      if (tooltipY < 10) {
+        tooltipY = 10;
+      }
+      
+      // Make sure tooltip doesn't go left of screen
+      if (tooltipX < 10) {
+        tooltipX = 10;
+      }
+      
+      // Now position it properly and make it visible
+      tooltip.style.cssText = `
+        position: fixed;
+        top: ${tooltipY}px;
+        left: ${tooltipX}px;
+        background: #fcf4d4;
+        color: #333;
+        padding: 12px;
+        border-radius: 6px;
+        max-width: 400px;
+        border: 1px solid #ccc;
+        z-index: 10000;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        font-size: 11px;
+        line-height: 1.3;
+        display: block;
+        font-family: Arial, sans-serif;
+        pointer-events: none;
+        visibility: visible;
+      `;
+      currentTooltip = tooltip;
+      
+      console.log('Simple tooltip shown at:', tooltipX, tooltipY);
+    }
+
+    function hideSimpleTooltip() {
+      if (currentTooltip) {
+        currentTooltip.remove();
+        currentTooltip = null;
+      }
+    }
+
+    function showMobileModal() {
+      console.log('Showing mobile modal');
+      
+      // Remove any existing modal
+      hideMobileModal();
+      
+      const modal = document.createElement('div');
+      modal.className = 'toxic-modal';
+      modal.id = 'toxicModal';
+      
+      // Get full content from language system or use fallback
+      let fullContent = '';
+      
+      try {
+        if (typeof languageSystem !== 'undefined' && languageSystem.languages && languageSystem.currentLanguage) {
+          const toxicDef = languageSystem.languages[languageSystem.currentLanguage]?.toxicDefinition;
+          if (toxicDef && toxicDef.title && toxicDef.content) {
+            fullContent = `<h4>${toxicDef.title}</h4>`;
+            toxicDef.content.forEach(line => {
+              if (line.trim() === '') {
+                fullContent += '<br>';
+              } else {
+                fullContent += `<p style="margin: 8px 0; line-height: 1.4;">${line}</p>`;
+              }
+            });
+          }
+        }
+      } catch (error) {
+        console.log('Using fallback content for mobile modal');
+      }
+      
+      if (!fullContent) {
+        fullContent = `
+          <h4>🔬 TOXIC: Why I Use This Word</h4>
+          
+          <p>These foods contain compounds that:</p>
+          <p>• Spike insulin repeatedly (metabolic poison)<br>
+          • Create addictive brain chemistry changes<br>
+          • Drive chronic inflammation<br>
+          • Disrupt hormonal balance<br>
+          • Feed cancer cells (glucose + glutamine)</p>
+          
+          <p><strong>This isn't hyperbole — it's biochemistry.</strong></p>
+          
+          <p>These foods are not just empty — they're engineered. Flip the label and it looks like a chemistry set: Sodium alginate, maltodextrin, mono- and diglycerides, calcium propionate, TBHQ, titanium dioxide, carrageenan, artificial butter flavor, "natural flavors" — whatever that even means. Why would you eat that? Where in nature did that grow?</p>
+          
+          <p>Your body treats this stuff like toxins:</p>
+          <p>• Your liver works overtime to process it<br>
+          • Your cells absorb the stress<br>
+          • Your metabolism gradually breaks down</p>
+          
+          <p><strong>These ultra-processed foods are the primary drivers of modern chronic disease epidemics</strong>: Type 2 diabetes, ADHD, Alzheimer's, cardiovascular disease, and cancer rates that have exploded in the last 50 years — and are now hitting younger and younger generations, even kids. These diseases existed before, but never at these catastrophic levels.</p>
+          
+          <p>That's why I call them <strong>toxic</strong>. Because that's exactly what they are — and exactly what they do.</p>
+        `;
+      }
+      
+      modal.innerHTML = `
+        <div class="toxic-modal-content">
+          <span class="toxic-modal-close" onclick="closeMobileModalAndNavigate()">&times;</span>
+          ${fullContent}
+        </div>
+      `;
+      
+      modal.style.display = 'block';
+      document.body.appendChild(modal);
+      
+      // Close on background click
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) {
+          closeMobileModalAndNavigate();
+        }
+      });
+      
+      console.log('Mobile modal shown');
+    }
+
+    function hideMobileModal() {
+      const modal = document.getElementById('toxicModal');
+      if (modal) {
+        modal.remove();
+      }
+    }
+
+    function closeMobileModalAndNavigate() {
+      console.log('Closing mobile modal and navigating to exhibit_d.html');
+      hideMobileModal();
+      // Small delay to let modal close smoothly, then navigate
+      setTimeout(() => {
+        window.location.href = 'exhibit_d.html';
+      }, 100);
+    }
+
+    // Make functions global for the close button
+    window.hideMobileModal = hideMobileModal;
+    window.closeMobileModalAndNavigate = closeMobileModalAndNavigate;
+
+    // Also try to initialize after language system loads
+    window.addEventListener('load', function() {
+      setTimeout(() => {
+        if (!tooltipInitialized) {
+          console.log('Window load - attempting to initialize tooltips...');
+          initializeToxicTooltips();
+        }
+      }, 1000);
+    });
+
+    // Initialize Listen buttons for Memorandum and Transcript
+    document.addEventListener('DOMContentLoaded', () => {
+      if (TextToSpeechPlayer.isSupported()) {
+        // Memorandum Listen button
+        const memorandumBtn = document.getElementById('listen-memorandum');
+        if (memorandumBtn) {
+          memorandumBtn.addEventListener('click', () => {
+            window.location.href = 'the-cure-memorandum.html';
+          });
+        }
+
+        // Transcript Listen button
+        const transcriptBtn = document.getElementById('listen-transcript');
+        if (transcriptBtn) {
+          transcriptBtn.addEventListener('click', () => {
+            window.location.href = 'deposition-transcript.html';
+          });
+        }
+      } else {
+        // Hide buttons if TTS not supported
+        const memorandumBtn = document.getElementById('listen-memorandum');
+        const transcriptBtn = document.getElementById('listen-transcript');
+        if (memorandumBtn) memorandumBtn.style.display = 'none';
+        if (transcriptBtn) transcriptBtn.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>

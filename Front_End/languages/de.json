@@ -1,0 +1,420 @@
+{
+	"language": {
+	  "code": "de",
+	  "name": "Deutsch",
+	  "emoji": "🇩🇪",
+	  "image": "de.png",
+	  "order": 3
+	},
+  "content": {
+    "site": {
+      "title": "Das Heilmittel, Das Sie Versteckten",
+      "subtitle": "\"Das ist kein Lied, das ist eine verdammte Aussage\"",
+      "description": "Das ist keine Unterhaltung. Das ist ein Zeugnis. Das sind Beweise.",
+      "copyright": "© TheCureTheyHid.com, 2025"
+    },
+    "nav": {
+      "backToMain": "← ZURÜCK ZUR HAUPTSEITE"
+    },
+    "toxicDefinition": {
+      "title": "☢️  TOXISCH: Warum Ich Dieses Wort Verwende",
+      "content": [
+        "Diese Lebensmittel enthalten Verbindungen, die:",
+        "• Insulin wiederholt ansteigen lassen (<strong>metabolisches Gift</strong>)",
+        "• Süchtige Gehirnchemie-Veränderungen verursachen", 
+        "• Chronische Entzündungen fördern",
+        "• Hormonelles Gleichgewicht stören",
+        "• Krebszellen nähren",
+        "",
+        "Das ist keine Übertreibung — das ist <strong>Biochemie</strong>.",
+        "",
+        "Diese Lebensmittel sind nicht nur leer — sie sind konstruiert. Drehen Sie das Etikett um und es sieht aus wie ein <strong>Chemielabor</strong>: Natriumalginat, Maltodextrin, Mono- und Diglyceride, Calciumpropionat, TBHQ, Titandioxid, Carrageen, künstlicher Buttergeschmack, \"natürliche Aromen\" — was auch immer das bedeutet. Warum würden Sie das essen? Wo in der Natur ist das gewachsen?",
+        "",
+        "Ihr Körper behandelt dieses Zeug wie Toxine:",
+        "• Ihre Leber arbeitet Überstunden, um es zu verarbeiten",
+        "• Ihre Zellen absorbieren den Stress", 
+        "• Ihr Stoffwechsel bricht allmählich zusammen",
+        "",
+        "<strong>Diese ultra-verarbeiteten Lebensmittel sind die Haupttreiber der modernen chronischen Krankheitsepidemien</strong>: <span style=\"color: #e74c3c;\">Typ-2-Diabetes, ADHS, Alzheimer, Herz-Kreislauf-Erkrankungen und Krebsraten</span>, die in den letzten 50 Jahren explodiert sind — und jetzt immer jüngere Generationen treffen — und jetzt? <strong>JETZT ZIELEN SIE AUF UNSERE KINDER AB!</strong> Diese Krankheiten existierten vorher, aber nie auf diesen katastrophalen Niveaus.",
+        "",
+        "Deshalb nenne ich sie <span style=\"color: #e74c3c;\"><strong>TOXISCH</strong></span>. Weil das genau das ist, was sie sind — und genau das, was sie tun."
+      ]
+    },
+    "home": {
+      "videoSection": {
+        "title": "Unterstützende Dokumentation",
+        "description": "Die vollständige Aussage erklärt, wie diese Transformation erreicht wurde und warum es wichtig ist.",
+        "buttonText": "📋 MEMORANDUM LESEN"
+      },
+      "exhibits": {
+        "title": "Dokumentarische Beweise",
+        "exhibitA": {
+          "title": "BEWEIS A: VORHER",
+          "subtitle": "DER NIEDERGANG<br>~45 FOTOS"
+        },
+        "exhibitB": {
+          "title": "BEWEIS B: NACHHER", 
+          "subtitle": "DIE GENESUNG<br>~32 FOTOS"
+        },
+        "exhibitC": {
+          "title": "BEWEIS C: LEBENSMITTEL-BEWEISE",
+          "subtitle": "DAS VERSTECKTE HEILMITTEL<br>~958 FOTOS"
+        },
+        "exhibitD": {
+          "title": "BEWEIS D: NIEMALS ZU ESSEN",
+          "subtitle": "DIE LÜGE, DIE SIE IHNEN FÜTTERTEN<br>~323 FOTOS - ☢️  <span class=\"toxic-link\">TOXISCHE</span> LEBENSMITTEL"
+        },
+        "note": "Diese Beweise unterstützen die Aussage und dokumentieren visuell die Transformation, die durch Befolgen der im Memorandum beschriebenen Prinzipien erreicht wurde."
+      },
+      "transcript": {
+        "title": "VOLLSTÄNDIGE AUSSAGE LESEN",
+        "description": "Ungefiltert. Unzensiert. Vollständige Texte von \"Das Heilmittel, Das Sie Versteckten - Wacht Verdammt Auf!\"",
+        "buttonText": "📄 TRANSKRIPT ANSEHEN"
+      },
+"feedback": {
+  "title": "FEEDBACK",
+  "text": "Denkst du, es ist genial? Denkst du, es ist Bullshit? Egal - ich will es hören.<br>📧 <a href=\"mailto:IronRUST@TheCureTheyHid.com\" style=\"color: #e67e22; text-decoration: none;\"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>𝕏 <a href=\"https://x.com/IronRUST_X\" target=\"_blank\" style=\"color: #e67e22; text-decoration: none;\"><strong>@IronRUST_X</strong></a>"
+}
+    },
+    "memorandum": {
+      "title": "DAS HEILMITTEL, DAS SIE VERSTECKTEN",
+      "subtitle": "Eine Lebende Aussage",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Haftungsausschluss:</span> Um das klarzustellen, ich habe keine Verbindung zu den erwähnten Autoren oder Verlagen. Ich werde nicht bezahlt, unterstützt oder bin anderweitig verbunden. Das sind einfach die Bücher, die bei mir geklickt haben. Sie ergaben Sinn. Sie halfen mir, meine Sichtweise auf Essen, Gesundheit und Wahrheit neu zu programmieren. Ich bewerbe sie nicht, ich teile nur mit, was funktioniert hat, weil es alles für mich verändert hat.",
+      "sections": {
+        "whatThis": {
+          "title": "Was Dieses Dokument Ist",
+          "content": [
+            "Das ist keine typische \"Hinter den Kulissen\" Geschichte. Das ist Kontext für jeden, der das Video gesehen hat und dachte: <span class=\"strong-text\">\"Wer ist dieser Typ und woher kommt das?\"</span>",
+            "Was Sie gehört haben, war nicht nur ein Lied über Gesundheit und Ernährung. <span class=\"strong-text\">Es war eine Aussage aus gelebter Erfahrung</span>, die Wahrheit, die durch gelebte Transformation erworben wurde und nicht nur Forschung, sondern Verkörperung. Jede Zeile kam aus gelebtem Wissen, nicht von Google. Jede Behauptung wurde in meinem eigenen Körper getestet, nicht in einem Labor.",
+            "Wenn Sie hier sind, wollen Sie wahrscheinlich die wahre Geschichte wissen. Hier ist sie."
+          ]
+        },
+        "truthBehind": {
+          "title": "🔍 Die Wahrheit Hinter Dem Lied",
+          "content": [
+            "<span class=\"strong-text\">Dieses Lied war nicht geplant.</span>",
+            "Als ich vor etwa 2 Jahren meine Transformation begann, war Musik nicht einmal auf meinem Radar. Ich wusste nicht, dass ich so etwas schaffen könnte. Das Lied kam später, viel später, als ich endlich etwas Echtes zu sagen hatte und entdeckte, dass ich einen Weg hatte, es zu sagen.",
+            "<span class=\"strong-text\">Jeder Name, den ich im Lied erwähne? Ich lebte jahrelang mit ihren Stimmen.</span>",
+            "Ich erforschte diese Ärzte nicht, um sie zu erwähnen. Ich las ihre Bücher, absorbierte ihre Podcasts und ließ ihre Weisheit umformen, wie ich über Essen, Gesundheit und Wahrheit denke. Und es könnte viel mehr zu erwähnen geben, aber das sind die Grundpfeiler meiner Transformation."
+          ],
+          "booksIntro": "Die Schlüsselbücher, die meine Transformation prägten (alle gelesen, lange bevor mir die Idee eines Liedes überhaupt in den Sinn kam):",
+          "books": [
+            "<span class=\"strong-text\">Metabolical</span> - Dr. Robert Lustig",
+            "<span class=\"strong-text\">Young Forever</span> - Dr. Mark Hyman",
+            "<span class=\"strong-text\">Why We Get Sick</span> - Dr. Ben Bikman",
+            "<span class=\"strong-text\">Good Energy</span> - Casey Means"
+          ],
+          "note": "Ich bin ehrlich, ich habe Cancer as a Metabolic Disease von Dr. Thomas Seyfried nicht gelesen, obwohl ich stundenlang seine Interviews absorbiert habe und seinen Ansatz verstehe.",
+          "conclusion": [
+            "<span class=\"strong-text\">Ich habe möglicherweise hunderte von Stunden all dieser großartigen Krieger gehört.</span>",
+            "Als ich mich endlich hinsetzte zu schreiben, kamen die Worte nicht aus der Forschung. Sie kamen <span class=\"strong-text\">aus mir heraus. Aus dem Eintauchen. Aus gelebter Wahrheit.</span>"
+          ]
+        },
+        "howItBegan": {
+          "title": "🔥 Hier ist, wie alles begann, der Moment, der alles veränderte:",
+          "content": [
+            "Alles begann mit einem Moment. Ein Podcast, der mich kalt erwischte.",
+            "Dr. Mark Hyman war Gast bei <em>Tucker Carlson Tonight</em> (Staffel 3, Episode 29), das irgendwann im März 2023 auf Fox Nation ausgestrahlt wurde.",
+            "Er sah Tucker in die Augen und sagte etwa:",
+            "<em>\"Wissen Sie, was der Hauptverursacher von Krebs ist?\"</em><br><em>\"Zucker.\"</em>",
+            "Und das war's.<br>Dieser eine Moment riss alles auf.<br>Ich werde es nie vergessen.",
+            "Er erklärte weiter, dass <span class=\"strong-text\">raffinierte Kohlenhydrate, Stärke, Mehl, verarbeitetes Getreide sich nicht von Zucker unterscheiden.</span> Tatsächlich oft schlimmer. <span class=\"strong-text\">Für Ihren Körper ist alles Zucker.</span>",
+            "Da traf es mich.<br>Ich dachte immer, Brot zu vermeiden wäre gut auszusehen.<br>Plötzlich erkannte ich, das geht nicht um Eitelkeit.<br>Das geht ums Überleben.<br>Das geht um chronische Krankheiten, die überall explodieren.<br>Das geht um Krebs.",
+            "Dieses eine Interview führte mich zu Young Forever, wo Hyman es immer wieder wiederholt:",
+            "\"Stärke ist Zucker. Stärke ist Zucker. Mehl ist Zucker.\"",
+            "Er hält sogar im Buch an, um sich dafür zu entschuldigen, wie oft er es sagt, erklärt dann aber, es sei zu wichtig, es nicht zu sagen.<br>Und er hat recht.<br>Ich spielte diese Kapitel immer wieder ab. Es war, als hätte endlich jemand meinen Schädel aufgeknackt und die Wahrheit hineingegossen.",
+            "Aber da war noch eine Zeile, die genauso hart traf: \"Essen ist nicht wie Medizin. Essen IST Medizin.\"",
+            "Da klickte alles. Das geht nicht ums Diäten. Das geht ums Heilen. Das geht darum, Essen als die Medizin zu verwenden, die es immer sein sollte.",
+            "Aber das war nur der Anfang.",
+            "Ich wurde besessen. Ich begann tiefer in eine Welt zu graben, von der ich nicht einmal wusste, dass sie existierte.",
+            "Das führte mich zu Dr. Lustig und seinem Buch Metabolical, das zwei massive Wahrheiten enthüllte:",
+            "Essen beeinflusst nicht nur das Gewicht, sondern treibt fast jede chronische Krankheit an.",
+            "Wir wurden belogen. Systematisch. Von der Lebensmittelindustrie, von Konzernen, sogar von Teilen des Gesundheitssystems.",
+            "Es sind nicht nur schlechte Entscheidungen. Es ist konstruierte Verwirrung. Süchtiges Design. Profit über Wahrheit.",
+            "Dann kam Ben Bikman, die erste Person, die mir wirklich beibrachte, was Insulin ist.<br>Was es tut.<br>Warum es wichtig ist.<br>Und wie die Kontrolle von Insulin der Schlüssel zu allem ist.<br>Es gibt niemanden im ganzen Universum, der besser in diesem Thema ist, und wenn Sie es einmal verstehen, sieht nichts mehr gleich aus.",
+            "Thomas Seyfried zeigte mir, was Krebs wirklich ist - nicht das Mysterium, das uns erzählt wurde, sondern ein metabolischer Zusammenbruch.<br>Und Casey Means' Good Energy fügte eine weitere Perspektive zum Verständnis der Stoffwechselgesundheit hinzu.",
+            "Jedes Buch.<br>Jeder Arzt.<br>Jede Wahrheit.<br>Es war nicht nur Lernen, es war Deprogrammierung.",
+            "Ich habe viele weitere brillante Stimmen in diesem Bereich gehört, aber das sind die Grunddenker, die meine ganze Welt umgedreht haben.",
+            "Lustig. Hyman. Bikman.<br>Nicht verhandelbar.",
+            "Seyfried gehört auch dazu, einfach weil Krebs nicht nur Pech ist. Es ist metabolisch.",
+            "Es gibt andere, und ich könnte mehr nennen. Aber das sind diejenigen, die das Fundament gebaut haben, auf dem ich jetzt stehe."
+          ]
+        },
+        "transformation": {
+          "title": "💪 Die Transformation",
+          "content": [
+            "<span class=\"strong-text\">Ich werde im August 51. Diese Transformation geschah nicht in meinen 20ern oder 30ern, sondern in meinen späten 40ern.</span>",
+            "<span class=\"strong-text\">Die Fotos sprechen für sich:</span>"
+          ],
+          "bulletPoints": [
+            "<span class=\"strong-text\">Vorher:</span> Mein ganzes Leben lang",
+            "<span class=\"strong-text\">Nachher:</span> 49+"
+          ],
+          "content2": [
+            "<span class=\"strong-text\">Das sind echte Fotos. Unbearbeitet. Keine Filter, kein Photoshop. Das bin ich.</span>",
+            "<span class=\"strong-text\">Die Transformation dauerte weniger als ein Jahr.</span>"
+          ],
+          "noBulletPoints": [
+            "Keine Steroide",
+            "Keine Pulver", 
+            "Keine Nahrungsergänzungsmittel",
+            "Keine bezahlten Programme",
+            "Keine \"Biohacks\""
+          ],
+          "content3": [
+            "<span class=\"strong-text\">Nur echtes Essen, zu Hause gekocht und die Prinzipien, die diese Ärzte seit Jahren lehren.</span>",
+            "<span class=\"strong-text\">Das ist das erste Mal in meinem Leben, dass ich sichtbare Bauchmuskeln habe.</span>",
+            "Nicht das erste Mal seit dem College, nicht das Beste, wie ich je aussah, sondern das <span class=\"strong-text\">erste. Überhaupt.</span>",
+            "Und ich bin in den 50ern.",
+            "Aber es ging nicht darum, einen Sixpack zu jagen. Das war nur der Nebeneffekt. Was sich änderte, war meine Energie, mein Geist, meine Beziehung zum Essen, mein Verständnis der Wahrheit.",
+            "<span class=\"strong-text\">Das war keine kosmetische Veränderung. Es war eine metabolische Wiedergeburt.</span>"
+          ]
+        },
+        "foodLies": {
+          "title": "🍎 Die Essens-Lügen Und Die Echte Lösung",
+          "content": [
+            "<span class=\"strong-text\">Hier ist, was ich gelernt habe: Sie müssen 100% gehen.</span>",
+            "Das ist das, was Ihnen niemand sagt. Die Leute sagen, ich gehe zu Extremen, und vielleicht tue ich das für sie. Aber ehrlich, dieses \"Extrem\" ist, wie jeder essen sollte.",
+            "Die meisten Menschen leben bereits in einem Extrem, nur in die falsche Richtung. Sie nennen meine Gewohnheiten intensiv, während sie Samenöle, Zucker, Getreide und Pillen essen, als wäre es normal.",
+            "<span class=\"strong-text\">Jahrelang war ich wie sie.</span> Selbst als ich versuchte abzunehmen oder gesund zu werden, und das tat ich, mehrmals, aber es war ständiges Leiden. Immer hungrig, immer gegen das Essen kämpfend. Weil ich immer die Hintertür offen ließ. Weil ich die Prinzipien nicht verstand:"
+          ],
+          "principlesList": [
+            "\"Nun... ein wenig Brot ist okay\"",
+            "\"Nur ein Bissen hier und da\"",
+            "\"Ich bin meistens sauber, nur nicht vollständig\""
+          ],
+          "content2": [
+            "Aber dieses <em>\"nur ein wenig\"</em> hielt mich fest. Denn solange Sie immer noch Zucker und Stärke Ihr Insulin ansteigen lassen, sind Sie immer noch im Suchtkreislauf - der Anstieg, der Absturz, der Hunger. Immer wieder."
+          ],
+          "quote": "Es erinnert mich an ein Gespräch mit einem Alkoholiker, der sagt: \"Oh, ich habe aufgehört, ich trinke nur noch ein paar Shots am Tag.\"",
+          "content3": [
+            "Da war ich jahrelang festgefahren. Aber als ich komplett von dem Müll wegkam, dann wurde ich endlich frei.",
+            "<span class=\"strong-text\">Nicht nur schlank. Klar.</span>",
+            "Und mit dieser Klarheit kam etwas, was ich nie erwartet hatte: <span class=\"strong-text\">echte Sättigung.</span> Nicht die Art, die vom Vollstopfen kommt, sondern die Art, wo Sie einfach... gut sind. Zufrieden. Ausgeglichen. <span class=\"strong-text\">Nicht die ganze Zeit hungrig.</span>",
+            "Vorher kämpfte ich immer gegen das Essen. Dachte immer an den nächsten Bissen. Jetzt? Ich leide nicht. Ich verhungere nicht. Ich lebe und nehme trotzdem nicht zu.",
+            "<span class=\"strong-text\">Ihr Körper will immer noch wachsen.</span> Sie müssen nur aufhören, ihn zu vergiften und anfangen, ihn für das zu füttern, wofür er tatsächlich gebaut ist.",
+            "Sie sagen Ihnen, wenn Sie 40 oder 50 erreichen, geht es nur bergab. \"Sie können keine Muskeln mehr aufbauen.\" \"Es ist zu spät.\" \"Konzentrieren Sie sich nur aufs Erhalten.\"",
+            "<span class=\"strong-text\">DAS IST BULLSHIT!</span>",
+            "Ich habe in den letzten 18-24 Monaten mehr Muskeln in Rücken, Armen und Brust aufgebaut als in den letzten 20 Jahren."
+          ]
+        },
+        "rage": {
+          "title": "🔥 Die Wut, Die Es Auslöste",
+          "content": [
+            "<span class=\"strong-text\">Was mich endlich dazu brachte, dieses Lied zu schreiben, war nicht Theorie. Es war Schmerz.</span>",
+            "<span class=\"strong-text\">Meine Eltern schwinden zu sehen.</span>",
+            "Beide in den 70ern. Mein Vater ist übergewichtig, Typ-2-Diabetes, Darmkrebs-Überlebender. Meine Mutter ging denselben Weg.",
+            "<span class=\"strong-text\">Zehn Pillen, dreimal täglich. Jeder.</span>",
+            "Sie glauben, das ist nur das Altern, denken immer noch, ich bin der Extreme, aber ich bin derjenige, der geht, der sich bewegt, der lebt.",
+            "<span class=\"strong-text\">Meine Mutter hat kürzlich etwa 40 Pfund verloren, und nicht weil ich sie trainiert hätte, sondern weil sie aufmerksam wurde. Beide taten es. Langsam begannen sie zuzuhören, was ich sage, zu sehen, wie ich lebe, und ihre eigenen kleinen Änderungen zu machen. Ich brachte beide dazu zu gehen, anstatt einen Block zu fahren. Aber wichtiger, sie begannen zu beobachten, was sie in den Mund steckten.</span> Nicht perfekt. Nicht vollständig. Aber es beginnt. Und das ist alles. Nur zu erkennen, dass <span class=\"strong-text\">Essen das Fundament ist - dass was Sie essen wichtiger ist als alles andere - ist bereits ein riesiger Gewinn.</span> Ob sie es ganz durchziehen oder nicht, zumindest sehen sie es jetzt.",
+            "<span class=\"strong-text\">Aber die Wahrheit?</span> Es ist immer noch wie der Versuch, jemanden aus einem sinkenden Boot zu ziehen, der das Ertrinken bereits akzeptiert hat.",
+            "<span class=\"strong-text\">Das entfachte endlich das Feuer.</span> Denn ich bin nicht nur für mich wütend. Ich bin wütend für jeden, dem gelogen wurde.",
+            "Es sind Millionen von Menschen, denen gesagt wird: <em>\"So sieht das Altern eben aus.\"</em>",
+            "<span class=\"strong-text\">Nein. Tut es nicht.</span>",
+            "Und deshalb schrieb ich das Lied. Nicht weil ich einen Plan hatte. Nicht weil ich Aufmerksamkeit wollte. Weil ich verdammt wütend war und keinen anderen Ort hatte, das Feuer hinzulegen."
+          ]
+        },
+        "whyDeposition": {
+          "title": "⚖️ Warum Dieses Lied Kein Lied Ist, Sondern Eine Aussage",
+          "content": [
+            "<span class=\"strong-text\">Ich hätte das über alles machen können.</span>",
+            "Und höchstwahrscheinlich werde ich das.",
+            "Es gibt so viel mehr, was ich in dieser Welt, in diesem System, in mir selbst sehe - das gesagt werden muss.",
+            "Aber dieses wählte mich.",
+            "<span class=\"strong-text\">Weil ich nicht nur Wissenschaft zitiere. Ich bin ihr Ergebnis.</span>",
+            "Jede Zeile in diesem Lied ist etwas, was ich lebte. Jede Behauptung ist etwas, was ich testete. Jeder Arzt, den ich erwähne, ist jemand, der buchstäblich mein Leben veränderte.",
+            "<span class=\"strong-text\">Das ist keine Unterhaltung. Es ist ein Zeugnis.</span>"
+          ]
+        },
+        "whatsNext": {
+          "title": "🚀 Was Als Nächstes",
+          "content": [
+            "<span class=\"strong-text\">Wenn Sie es so weit geschafft haben, stellen Sie bereits die richtigen Fragen.</span>",
+            "Vielleicht kämpften Sie mit denselben Lügen, an die ich jahrzehntelang glaubte. Vielleicht sind Sie müde, gegen Ihren eigenen Körper zu kämpfen. Vielleicht beobachten Sie jemanden, den Sie lieben, wie er an Pillen dahinschwinded und fragen sich, ob es einen anderen Weg gibt.",
+            "<span class=\"strong-text\">Den gibt es.</span>",
+            "<span class=\"strong-text\">Beginnen Sie mit den Ärzten und Büchern, die ich erwähne und im Video zeige.</span> Nicht weil ich es Ihnen sage, sondern weil sie mein Leben retteten. Ihre Worte wurden meine Roadmap aus dem Käfig.",
+            "<span class=\"strong-text\">Und hier ist, was das von jeder anderen Transformationsgeschichte unterscheidet, die Sie gesehen haben:</span>",
+            "<span class=\"strong-text\">Ich verkaufe Ihnen nichts. Keine Programme, keine Nahrungsergänzungsmittel, kein Coaching, keine Essenspläne. Nur die Wahrheit und die Bücher, die mein Leben veränderten.</span>",
+            "<span class=\"strong-text\">Jede andere Seite wie diese endet mit \"Melden Sie sich für mein 297-Dollar-Programm an\" oder \"Kaufen Sie mein Ergänzungspaket.\" Ich sage Ihnen, Sie sollen Bücher von Ärzten lesen, die das seit Jahren sagen.</span>",
+            "<span class=\"strong-text\">Das ist alles. Das ist das ganze Geschäftsmodell. Kaufen Sie einige Bücher. Beginnen Sie zu lernen. Beginnen Sie zu leben.</span>",
+            "<span class=\"strong-text\">Kein Bullshit. Keine Tricks. Kein Profit von Ihrem Schmerz.</span>",
+            "<span class=\"strong-text\">Es ist echt und authentisch.</span>",
+            "<span class=\"strong-text\">Lesen Sie die Bücher. Hören Sie die Podcasts. Hinterfragen Sie alles, was Ihnen über Essen, Gesundheit und Altern erzählt wurde.</span>",
+            "Und denken Sie daran: <span class=\"strong-text\">Ihr Körper will sich immer noch heilen.</span> Sie müssen nur aufhören, ihn zu vergiften und anfangen, ihn mit Wahrheit zu füttern.",
+            "<span class=\"strong-text\">Besuchen Sie die Beweise erneut. Der Beweis ist alles da.</span>",
+            "<span class=\"strong-text\">Die Fotos. Die Transformation. Die Ergebnisse.</span>",
+            "<span class=\"strong-text\">Das ist keine Theorie. Das sind Beweise.</span>"
+          ]
+        },
+        "closing": {
+          "title": "💖 Abschließende Botschaft",
+          "content": [
+            "<span class=\"strong-text\">Selbst wenn das nie viral wird, nie Millionen erreicht, wenn es eine echte Wirkung hat, reicht das.</span>",
+            "Wenn eine Person dieses Video sieht und denkt: <em>\"Moment... dieser Typ ist in den 50ern und hat das gemacht?\"</em> und dann tiefer geht und Lustig, Hyman, Bikman entdeckt oder sogar anfängt, die Bücher zu lesen, die sie geschrieben haben...",
+            "Dann hat es einen Unterschied gemacht. Dann habe ich nicht nur Lärm gemacht. <span class=\"strong-text\">Ich habe Veränderung gemacht.</span>",
+            "Und deshalb war es so einfach für mich, dieses Lied so zu schaffen, weil es nicht erzwungen war. Es kam aus etwas Echtem.",
+            "<span class=\"strong-text\">Und wenn es Sie hart trifft, wenn es mehr resoniert, als Sie erwartet haben, besonders für diejenigen, die diese Wahrheit bereits kennen... deshalb. Weil es nicht aus einem Skript kam. Es kam von mir. Aus meinem Herzen. Aus gelebtem Feuer.</span>",
+            "<span class=\"strong-text\">Das ist nicht nur ein Track. Es ist eine VERDAMMTE AUSSAGE der Transformation!</span>",
+            "<span class=\"strong-text\">Die Wahrheit wartet auf Sie. Die einzige Frage ist: sind Sie bereit, 100% zu gehen?</span>"
+          ],
+          "signature": [
+            "<em>IronRUST</em>",
+            "<em>Lebender Beweis, Dass Es Nie Zu Spät Ist</em>"
+          ]
+        }
+      }
+    },
+    "exhibits": {
+      "exhibitA": {
+        "title": "BEWEIS A: VORHER FOTOS",
+        "subtitle": "45 Fotos - Der Niedergang",
+        "photoLabel": "Vorher Foto",
+        "ageLabel": "(Meine Jüngeren Jahre)"
+      },
+      "exhibitB": {
+        "title": "BEWEIS B: NACHHER FOTOS", 
+        "subtitle": "32 Fotos - Die Genesung",
+        "photoLabel": "Nachher Foto",
+        "ageLabel": "(Alter 49-50)"
+      },
+      "exhibitC": {
+        "title": "BEWEIS C: DAS VERSTECKTE HEILMITTEL",
+        "subtitle": "958 Fotos – Was Sie Nicht Sehen Sollen",
+	    "label": {
+		"shop": "🛒 Wie Ich Einkaufe",
+		"storeWalk": "📷 Lebensmittelgeschäft-Rundgang",
+		"meat": "🥩 Echtes Fleisch, Das Ich Kaufe",
+		"seafood": "🐟 Saubere Meeresfrüchte-Auswahl",
+		"cheese": "🧀 Käse, Dem Ich Vertraue",
+		"yogurt": "🥛 Bester Joghurt, Den Ich Fand",
+		"eggs": "🥚 Eier, Die Ich Immer Esse",
+		"oils": "🛢️ Gute Öle, Die Ich Verwende",
+		"butter": "🧈 Butter Über Margarine",
+		"fruit": "🍎 Natürliche Früchte",
+		"berries": "🫐 Frische Beeren",
+		"nuts": "🥜 Nüsse & Samen",
+		"avocado": "🥑 Avocado – Gesundes Fett",
+		"steak": "🍖 Steak",
+		"100steak": "🍖 100% Grasgefüttertes Steak",
+		"liver": "🩸 Leber - Nährstoff-Kraftpaket",
+		"rawMilk": "🥛 Rohe oder Vollmilch",
+		"simpleMeal": "🍽️ Einfache Hausmannskost",
+		"pantry": "📦 Meine Vorratskammer-Essentials",
+		"grill": "🔥 Gegrillte Perfektion",
+		"breakfast": "🍳 Mein Echtes Frühstück",
+		"hydration": "💧 Was Ich Täglich Trinke",
+		"cleanSnack": "🍗 Sauberer Snack (Selbstgemacht)",
+		"homemade": "🏡 Zu Hause Gekocht",
+		"saturday": "🎯 Samstags-Lebensmitteleinkauf",
+		"tcho": "🍫 85%+ Dunkle Schokolade"
+	    },        
+        "description": [
+          "Die Leute fragten immer: \"Also was isst du?\" Also begann ich alles zu dokumentieren.",
+          "Das Heilmittel war nie in Pillen oder Rezepten. Es versteckte sich vor aller Augen — auf Ihrem Teller.",
+          "Das ist es: fast zwei Jahre echte Mahlzeiten. Keine Filter. Kein Rätselraten. Nur Beweis."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Haftungsausschluss:</span> Ich bin nicht mit den Marken verbunden, die auf diesen Fotos gezeigt werden. Ich erhalte keine Entschädigung von ihnen. Das sind nur Produkte, die ich zufällig verwendete, basierend auf meinen eigenen Entscheidungen zu der Zeit. Keine Sponsorings. Keine Werbung. Nur echtes Essen und vollständige Transparenz.",
+        "photoLabel": "Essen Foto"
+      },
+      "exhibitD": {
+        "title": "BEWEIS D: TOXISCHE LEBENSMITTEL",
+        "subtitle": "323 Fotos – Was Sie Ihnen Fütterten, Um Sie Krank Zu Halten",
+	    "label": {
+	      "sugarDrinks": "🥤 Zuckerhaltige Getränke",
+	      "cereal": "🌾 Frühstückscerealien (Toxisch)",
+	      "processedMeat": "🥓 Verarbeitetes Fleisch",
+	      "candy": "🍬 Süßigkeiten & Bonbons",
+	      "bakery": "🧁 Bäckerei-Müll",
+	      "chips": "🍟 Chips & Snacks",
+	      "seedOils": "🛢️ Samenöle",
+	      "frozen": "🥶 Tiefgefrorene Verarbeitete Lebensmittel",
+	      "fastFood": "🍔 Fast-Food-Müll",
+	      "veganFake": "🌱 Falsches Veganes Fleisch",
+	      "fakeMeat": "🧪 Laborgezüchtetes oder Falsches Fleisch",
+	      "colorants": "🎨 Künstliche Farben",
+	      "additives": "⚠️ Konservierungsstoffe & Zusätze",
+	      "bread": "🥖 Raffiniertes Brot",
+	      "iceCream": "🍨 Eiscreme mit Maissirup",
+	      "desserts": "🍰 Ultra-Süße Desserts",
+	      "pizza": "🍕 Gekaufte Pizza",
+	      "instant": "⏱️ Instant-Mahlzeiten",
+	      "sauces": "🥫 Versteckte Zucker-Saucen",
+	      "energyBars": "🧃 Protein-/Energieriegel",
+	      "sportsDrink": "🥵 Sportgetränke",
+	      "baby": "🍼 Zuckerhaltige Babynahrung",
+	      "marketing": "🧠 Irreführende Etiketten",
+	      "cafe": "☕ Zuckerhaltige Café-Getränke",
+	      "lowFat": "📉 Fettarme Lügen",
+	      "fakeYogurt": "🍓 Joghurt Voller Zucker",
+	      "gmo": "🌽 GMO-Mais-basierte Snacks",
+	      "diet": "🧪 Diätprodukte (Falsche Wissenschaft)",
+	      "supplements": "💊 Nahrungsergänzungsmittel-Hype",
+	      "microwave": "📡 Mikrowellen-Müll",
+	      "barbecueSauce": "🔥 BBQ-Sauce Voller Zucker"
+	    },        
+		  "description": [
+		    "Die \"100%\", die ich im Memorandum erwähnte, brauchen Klarstellung — und deshalb habe ich diesen Abschnitt erstellt. Es geht nicht ums Verhungern und Leiden. Es geht darum zu verstehen, was NICHT zu essen ist. Viele Leute konzentrieren sich darauf, die \"richtigen\" Lebensmittel hinzuzufügen, während sie immer noch einige der toxischen behalten — und das funktioniert nie.<br><br>",
+		    "Das geht nicht darum, genau zu kopieren, was ich esse. Es geht um eines: das metabolische Gift zu entfernen, das Sie festhält. Solange Sie immer noch raffinierte Kohlenhydrate, Zucker und ultra-verarbeiteten Müll essen, sind Sie am Haken. Sie nähren immer noch die Sucht. Sie sind immer noch im Insulin-Kreislauf gefangen.",
+		    "Und denken Sie nicht, dass das Essen einer Handvoll Blaubeeren oder das Hinzufügen von \"Antioxidantien\" es aufhebt. Sie können alle Beeren und Chiasamen essen, die Sie wollen — wenn Sie das toxische Zeug nicht entfernen, spielt es keine Rolle. Nichts ändert sich.",
+		    "100% bedeutet, dass Sie dieses Zeug vollständig weglassen — damit Ihr Körper sich endlich zurücksetzen, erholen und befreien kann.<br><br>Nur wenn das Gift weg ist, kann echtes Essen anfangen, Sie zu heilen.",
+		    "Hinweis: Ich habe all diese Fotos bei einem Besuch in meinem örtlichen Lebensmittelgeschäft gemacht. Ich dachte, es würde 15–20 Minuten dauern. Es wurden über eine Stunde. Ich hatte vergessen, dass diese Gänge überhaupt existierten — weil ich nie mehr dorthin gehe. Mein üblicher Trip ist ein U-Form: Gemüse, Fleisch, Milchprodukte, fertig. Aber durch die Mitte des Ladens zu gehen machte es klar — mindestens 80%, vielleicht 90%, ist ultra-verarbeitet, süchtig machender Müll. Als ich anfing, konnte ich nicht aufhören. Es war überall. Wenn ich nur fotografiert hätte, was ich tatsächlich kaufe, hätte es fünf Minuten gedauert."
+		  ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">HAFTUNGSAUSSCHLUSS:</span> Dieser Abschnitt basiert auf meiner persönlichen Erfahrung, Forschung und Gesundheitsreise. Die hier gezeigten Lebensmittel sind Produkte, die ich persönlich zu vermeiden wähle — vollständig — basierend auf dem, was ich gelernt habe und wie sie mich beeinflussten. Das ist kein medizinischer Rat. Ich bin kein Arzt. Ich sage Ihnen nicht, was Sie tun müssen. Ich zeige Ihnen, was ich aus meinem Leben entfernt habe — weil es alles für mich veränderte. Die Bezeichnungen \"toxisch\" und \"niemals\" spiegeln meine persönliche Position zu diesen Artikeln wider. Es geht nicht darum, spezifische Marken anzugreifen. Es geht darum, Muster aufzudecken — ultra-verarbeitete, raffinierte, süchtig machende Lebensmittel, die mich krank und festgehalten haben. Was Sie mit diesen Informationen machen, liegt ganz bei Ihnen.",
+        "photoLabel": "Toxisches Lebensmittel",
+        "warningLabel": "☢️  TOXISCH 🚫 NIEMALS"
+      }
+    },
+    "transcript": {
+      "title": "DAS HEILMITTEL, DAS SIE VERSTECKTEN",
+      "subtitle": "Vollständige Aussage", 
+      "description": "Ungefiltert. Unzensiert. Vollständige Texte von \"Das Heilmittel, Das Sie Versteckten - Wacht Verdammt Auf!\"",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Haftungsausschluss:</span> Jede Firma oder jedes Produkt, das in diesen Texten erwähnt wird, wird ausschließlich als Beispiel für breitere Industriemuster verwendet. Nichts hier soll eine Marke oder Entität hervorheben. Das ist ein Protest gegen systematische Täuschung — kein persönlicher Angriff.",
+      "sections": {
+        "doctorsCut": "Ärzte-Schnitt - Eröffnungsaussage",
+        "primaryEvidence": "Primäre Beweise - Die Täuschung", 
+        "declaration": "Widerstandserklärung",
+        "cancerTestimony": "Krebs-Zeugnis - Metabolische Wahrheit",
+        "politicalChallenge": "Politische Herausforderung - MAHA Verantwortlichkeit",
+        "finalDeclaration": "Finale Kriegserklärung",
+        "closingStatement": "Abschlussaussage",
+        "extendedEvidence": "Erweiterte Beweise - Die Getreide-Täuschung",
+        "systemicCorruption": "Systemische Korruption - Das Geschäftsmodell",
+        "callToAwakening": "Aufruf Zum Erwachen",
+        "finalEvidence": "Finale Beweise - Echte Lebensmittel Rechtfertigung"
+      },
+      "lyrics": {
+        "doctorsCut": "Ja,\n\nDAS IST KEIN LIED, DAS IST EINE VERDAMMTE AUSSAGE!\nFür jedes Leben, das durch falsches Essen, falsche Wissenschaft und gekaufte Ärzte zerstört wurde.\nDas ist für diejenigen, die sie krank halten wollten...\nWir sind verdammt aufgewacht und kommen schnell.",
+        "primaryEvidence": "Sie fütterten uns Lügen von der Wiege bis zur Notaufnahme,\nZuckerbomben in Ihren Cerealien, süßer Tod im Glas.\n\"Eine Kalorie ist eine Kalorie\" ja, sagen Sie das der Wissenschaft,\nWährend sie Milliarden-Dollar-Throne auf metabolischer Gewalt bauten.\n\nLustig brach es zuerst \"Dieser Scheiß ist reines Gift.\"\nFruktose trifft die Leber wie ein Bourbon-Tropf, ohne Warnung.\n\"Laufen Sie es einfach ab,\" sagten sie, also tranken Sie es, glaubten es.\nJetzt sind Sie diabetisch, depressiv und besiegt.\n\nHyman hob die Flagge \"Essen tötet uns heimlich,\"\nWährend Kellogg's reich wurde und Gift gesund aussehen ließ.\nBikman ließ die Wahrheit fallen, Insulin ist der Geist im Raum,\nAber Ihr Arzt hängt in '92 fest, kritzelt Verderben.",
+        "declaration": "Ich habe keine Angst zu schreien, es ist ein Verbrechen\nSie kassieren Schecks, während sie Ihren Verstand vergiften!\nDas ist kein Pech, das ist konstruierte Krankheit!\nWir sind verdammt wach, jetzt hört uns schreien!\n\nIch habe keine Angst, den Kampf aufzunehmen\nGegen das System, das jede verdammte Nacht Krebs füttert!\nWir sind nicht Ihr Vieh, wir sind nicht Ihre Schafe.\nWir haben genug von Ihren Lügen, jetzt rennen wir durch die Straßen.",
+        "cancerTestimony": "Seyfried ließ die Bombe fallen, Krebs ist kein Schicksal.\nEs ist ein metabolischer Kollaps, den Sie orchestrieren halfen.\nSie bombardierten unsere Zellen mit Zucker, töteten die Mitochondrien sauber,\nDann beschuldigten Sie unsere Gene, nein, scheiß auf diese Routine.\n\nGlukose. Glutamin. Das ist Krebses Hochoktanig.\nVerhungern Sie das Biest. Schneiden Sie die Schnur. Lassen Sie die Flamme fallen.\nSie verkaufen Chemo wie Skittles und nennen es Pflege,\nWährend echte Heilmittel verrotten, begraben, entblößt.\n\nFasten tötet Tumore, Fakten, es ist bewiesen.\nSagen Sie das im Vorstandszimmer, sehen Sie Big Pharma wüten.\nSie wollen lieber, dass Sie leiden, als einen Tag zu fasten,\nDenn geheilte Menschen lassen sie nicht zahlen.",
+        "politicalChallenge": "Jetzt hat RFK den Stuhl, das Mikrofon, das Steuer\nTrump gab ihm Macht, also was ist der wahre Deal?\nSie versprachen die Säuberung, die MAHA-Revolution\nAber wo ist die Gerechtigkeit, nicht nur Lösung?\n\nNannten Red 40 \"Gift\" ja, also schwingen Sie die Axt!\nHören Sie auf mit Pressekonferenzen und fangen Sie an, Fakten zu liefern.\nBobby, werden Sie nicht zum Geist im Anzug und Krawatte\nWir stimmten für Krieg, nicht mehr Kompromiss-Lügen.",
+        "finalDeclaration": "Wir haben keine Angst, das Streichholz anzuzünden!\nEnthüllen Sie den Betrug, verbrennen Sie die Charge!\nLustig, Bikman, Hyman, Means\nWahrheitskrieger knien nicht vor Königinnen oder Königen!\n\nWir haben keine Angst, die Kette zu zerbrechen\nMetabolische Krieger aus Schmerz geboren!\nKrebs. Diabetes. ADHS.\nJede verdammte Lüge, die sie verkauften, BRECHEN WIR FREI!",
+        "closingStatement": "Sie wollten nie, dass Sie gesund sind, sie wollten, dass Sie schwach sind.\nKrank, süchtig, betäubt und zu müde zum Sprechen.\nAber wir sehen es jetzt. Jeden verdammten Zug.\nUnd wir gehen nicht zurück, wir brechen durch.\n\nLOS GEHT'S!",
+        "extendedEvidence": "Sie nannten es \"Vollkorn,\" aber es ist ein verdammter Trick,\nEntfernen Sie die Ballaststoffe, steigern Sie das Blut, sehen Sie Ihr System erkranken.\nMehl ist kein Essen, es ist Stärke in Verkleidung,\nWird so schnell zu Zucker, dass es Ihre Augen schwärzt.\n\nMark Hyman brach es herunter \"Zucker und Stärke, gleiche Straße,\"\nFührend direkt zur Insulin-Hölle und einem diabetischen Code.\nEs ist nicht nur Kuchen, es ist Ihr Sandwich, Ihr Toast,\nSie denken, es ist gesundes Essen? Nein, es ist der metabolische Geist.\n\nLustig zeigte die Wissenschaft, raffiniertes Getreide entzündet sich,\nMitochondrien ersticken, Entzündung steigt auf.\nEs ist nicht \"eine Kalorie ist eine Kalorie,\" das ist ein verdammter Betrug,\nWeißes Mehl schlägt härter als Zucker, trägt Krebs mit sich.\n\nSie fühlen sich müde? Neblig? Können den Bauch nicht verlieren?\nDas ist nicht das Alter, das ist verarbeitetes Essen in Ihrem Darm.\nMehl ist nur Zucker mit einem gesunden Gesicht,\nEntführt Ihren Hunger, hält Sie an Ort und Stelle.",
+        "systemicCorruption": "Calley & Casey Means sagten es direkt ohne Rückzug,\n\"Ärzte profitieren, wenn Sie krank sind, nicht wenn Sie essen.\"\nSie lobbyierten Schulessen mit fluoreszierendem Müll,\nDann sagten sie uns armen Leuten \"können sich keinen\" echten Snack \"leisten\".\n\nAber jetzt verkaufen sie Nahrungsergänzungsmittel, was ist der Deal?\nKämpfen Sie gegen das System oder machen Sie nur Ihr Essen?\nGroße Lebensmittel verkaufen Samenöl-Schlamm und sagen, es ist \"ausgewogen und klug,\"\nWährend unsere Kinder früh die Pubertät erreichen und Familien auseinanderfallen.\n\nEs ist systemisch, es ist manipuliert, es ist ein verdammter Angriff,\nUnd Sie fragen sich immer noch, warum Sie nicht zurückspringen können?\nLassen Sie uns SPRINGEN!",
+        "callToAwakening": "Sie fühlen sich gebrochen? Sind Sie nicht. Sie wurden verraten.\nVon Milliardären, die Gott in einem Labor voller Klingen spielen.\nVon gekauften Lebensmittelpyramiden und verdrehten Richtlinien,\nVon weißen Kitteln mit Sponsoren, sie haben Ihre Gesundheit eingezogen.\n\nDas geht nicht um Diät, es ist Krieg um Ihren Willen,\nWo falsches Essen langsam tötet und die Stille töten kann.\nAber wir brechen diese Stille, mit Wahrheit in unseren Adern,\nKeine Stärkefallen mehr, keine Insulinketten mehr.",
+        "finalEvidence": "Sie erschreckten Ihre Mutter davon ab, Sie mit Eiern zu füttern,\nSagten, Cholesterin tötet, aber sie brechen Ihre Beine.\nStatin zum Frühstück, Ozempic fürs Leben,\nFalsche Korrekturen, während sie das Messer schärfen.\n\nAber die Wahrheit ist jetzt raus, Eigelb sind Könige,\nNaturs Multivitamin, gepackt mit Flügeln.\nCholin für das Gehirn, Protein für das Feuer,\nDieses Eigelb treibt Krieger an, nicht Konzern-Lügner.\n\nSie dämonisierten Fleisch, drängten Pflanzen in eine Kiste,\nAber diese Sojaöle töten, während sie Aktien aufreihen.\nBen Bikman sagte es, fürchten Sie nicht das Fett,\nFürchten Sie das verdammte Insulin, das den Schläger schwingt.\n\n100% grasgefüttert, das ist der Code,\nWo Kühe frei umherstreifen und Nährstoffe explodieren.\nNicht Mastplatz-Gift mit Getreide gepumpt,\nSondern Eisen, Zink, B12 in jeder Ader.\n\nProtein baut Muskeln auf, es ist Leben, es ist Reparatur,\nAber sie sagen Ihren Kindern, rotes Fleisch ist ein Albtraum?\nNein!... das ist Gehirnwäsche auf einem Teller,\nWährend 1 von 3 Kindern jetzt chronisches Gewicht trägt.\n\nWir brauchen Steak. Wir brauchen Kraft. Wir brauchen Wahrheit auf einer Gabel,\nNicht rosa Schleim und Samenöl im Dunkeln gepresst.\nRotes Fleisch ist nicht der Bösewicht, es war das Heilmittel,\nFür Kraft, für Fokus, für eine reine Zukunft.\n\nAlso braten Sie diese Eier, sehen Sie dieses Ribeye,\nErziehen Sie Ihre Kinder stark, lassen Sie den Bullshit nicht fliegen.\nDenn während sie mit Betrug überzogene Cerealien drücken,\nBeanspruchen wir unsere Gesundheit zurück.\n\nJetzt brechen Sie den Zyklus und reichen Sie die verdammten Eier weiter.\nWeil ich es getan habe und Sie werden der Nächste sein!"
+      }
+    },
+    "ui": {
+      "navigation": {
+        "first": "⏮ Erste",
+        "previous": "◀ Vorherige", 
+        "next": "Nächste ▶",
+        "last": "Letzte ⏭",
+        "page": "Seite",
+        "of": "von",
+        "photos": "Fotos",
+        "subtitleNote": ""
+      },
+      "modal": {
+        "close": "×",
+        "prevArrow": "◀",
+        "nextArrow": "▶"
+      },
+      "buttons": {
+        "backToMain": "◀ Zurück Zur Hauptseite"
+      }
+    }
+  }
+}

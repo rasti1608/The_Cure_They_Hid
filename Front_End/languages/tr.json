@@ -1,0 +1,420 @@
+{
+  "language": {
+    "code": "tr",
+    "name": "Türkçe",
+    "emoji": "🇹🇷",
+    "image": "tr.png",
+    "order": 9
+  },
+  "content": {
+    "site": {
+      "title": "Sakladıkları Tedavi",
+      "subtitle": "\"Bu bir şarkı değil, lanet olası bir ifade\"",
+      "description": "Bu eğlence değil. Bu tanıklık. Bu kanıt.",
+      "copyright": "© TheCureTheyHid.com, 2025"
+    },
+    "nav": {
+      "backToMain": "← Ana Sayfaya Dön"
+    },
+    "toxicDefinition": {
+      "title": "☢️  ZEHİRLİ: Bu Kelimeyi Neden Kullanıyorum",
+      "content": [
+        "Bu yiyecekler şu bileşikleri içeriyor:",
+        "• İnsülini tekrar tekrar yükseltiyor (<strong>metabolik zehir</strong>)",
+        "• Bağımlılık yapan beyin kimyası değişiklikleri yaratıyor", 
+        "• Kronik inflamasyonu tetikliyor",
+        "• Hormonal dengeyi bozuyor",
+        "• Kanser hücrelerini besliyor",
+        "",
+        "Bu abartı değil — bu <strong>biyokimya</strong>.",
+        "",
+        "Bu yiyecekler sadece boş değil — tasarlanmışlar. Etiketi çevirin ve <strong>kimya seti</strong> gibi görünüyor: Sodyum aljinat, maltodekstrin, mono- ve digliseritler, kalsiyum propiyonat, TBHQ, titanyum dioksit, karagenan, yapay tereyağı aroması, \"doğal aromalar\" — bu ne anlama geliyor ki. Neden bunu yiyorsun? Doğada nerede büyüdü bu?",
+        "",
+        "Vücudun buna toksin gibi davranıyor:",
+        "• Karaciğin işlem yapmak için aşırı çalışıyor",
+        "• Hücreleriniz stresi absorbe ediyor", 
+        "• Metabolizman yavaş yavaş bozuluyor",
+        "",
+        "<strong>Bu ultra-işlenmiş yiyecekler modern kronik hastalık salgınlarının birincil itici gücü</strong>: <span style=\"color: #e74c3c;\">Tip 2 diyabet, ADHD, Alzheimer, kardiyovasküler hastalık ve kanser oranları</span> son 50 yılda patladı — ve gittikçe daha genç nesilleri vuruyor — ve şimdi? <strong>ŞİMDİ ÇOCUKLARIMIZI HEDEFLİYORLAR!</strong> Bu hastalıklar daha önce de vardı, ama hiç bu felaket düzeylerde değil.",
+        "",
+        "Bu yüzden onlara <span style=\"color: #e74c3c;\"><strong>ZEHİRLİ</strong></span> diyorum. Çünkü tam olarak öyleler — ve tam olarak öyle davranıyorlar."
+      ]
+    },
+    "home": {
+      "videoSection": {
+        "title": "Destekleyici Belgeler",
+        "description": "Bu dönüşümün nasıl başarıldığını ve neden önemli olduğunu açıklayan tam tanıklık.",
+        "buttonText": "📋 MEMORANDUMU OKU"
+      },
+      "exhibits": {
+        "title": "Belgesel Kanıtlar",
+        "exhibitA": {
+          "title": "KANIT A: ÖNCE",
+          "subtitle": "DÜŞÜŞ<br>~47 FOTOĞRAF"
+        },
+        "exhibitB": {
+          "title": "KANIT B: SONRA",
+          "subtitle": "İYİLEŞME<br>~32 FOTOĞRAF"
+        },
+        "exhibitC": {
+          "title": "KANIT C: YEMEK KANITI",
+          "subtitle": "GİZLİ TEDAVİ<br>~958 FOTOĞRAF"
+        },
+        "exhibitD": {
+          "title": "KANIT D: ASLA YENMEMESİ GEREKENLER",
+          "subtitle": "SANA BESLEDİKLERİ YALAN<br>~323 FOTOĞRAF - ☢️  <span class=\"toxic-link\">ZEHİRLİ</span> YİYECEKLER"
+        },
+        "note": "Bu kanıtlar tanıklığı destekler ve memorandumda ana hatları çizilen ilkeleri takip ederek elde edilen dönüşümü görsel olarak belgeler."
+      },
+      "transcript": {
+        "title": "TAM TANIKLIK TRANSKRİPTİNİ OKU",
+        "description": "Filtresiz. Sansürsüz. \"Sakladıkları Tedavi - Uyan Lanet Olsun!\" tam sözleri",
+        "buttonText": "📄 TRANSKRİPTİ GÖRÜNTÜLE"
+      },
+"feedback": {
+  "title": "FEEDBACK",
+  "text": "Harika olduğunu mu düşünüyorsun? Saçma olduğunu mu düşünüyorsun? Her iki durumda da - duymak istiyorum.<br>📧 <a href=\"mailto:IronRUST@TheCureTheyHid.com\" style=\"color: #e67e22; text-decoration: none;\"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>𝕏 <a href=\"https://x.com/IronRUST_X\" target=\"_blank\" style=\"color: #e67e22; text-decoration: none;\"><strong>@IronRUST_X</strong></a>"
+}
+    },
+    "memorandum": {
+      "title": "SAKLADIKLARI TEDAVİ",
+      "subtitle": "Yaşayan Bir Tanıklık",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Sorumluluk Reddi:</span> Açık olmak gerekirse, bahsedilen herhangi bir yazar veya yayıncı ile bağlantım yok. Para almıyorum, desteklenmiyorum veya herhangi bir şekilde bağlantılı değilim. Bunlar sadece beni etkileyen kitaplar. Mantıklıydılar. Yemek, sağlık ve gerçeğe bakış açımı yeniden şekillendirmeme yardımcı oldular. Onları tanıtmıyorum, sadece işe yaranı paylaşıyorum, çünkü benim için her şeyi değiştirdi.",
+      "sections": {
+        "whatThis": {
+          "title": "Bu Belge Nedir",
+          "content": [
+            "Bu tipik bir \"perde arkası\" hikayesi değil. Videoyu izleyip şöyle düşünen herkes için bir bağlam: <span class=\"strong-text\">\"Bu adam kim ve bu nereden geliyor?\"</span>",
+            "Duyduğunuz şey sadece sağlık ve beslenme hakkında bir şarkı değildi. <span class=\"strong-text\">Bu yaşanmış deneyimin tanıklığıydı</span>, sadece araştırma değil, yaşanmış dönüşüm yoluyla kazanılan gerçek, somutlaşma. Her satır yaşanmış bilgiden geldi, Google'dan değil. Her iddia laboratuvarda değil, kendi vücudumda test edildi.",
+            "Eğer buradasanız, muhtemelen gerçek hikayeyi bilmek istiyorsunuz. İşte burada."
+          ]
+        },
+        "truthBehind": {
+          "title": "🔍 Şarkının Arkasındaki Gerçek",
+          "content": [
+            "<span class=\"strong-text\">Bu şarkı planlanmamıştı.</span>",
+            "Yaklaşık 2 yıl önce dönüşümümü başlattığımda, müzik radarımda bile yoktu. Böyle bir şey yaratabileceğimi bilmiyordum. Şarkı daha sonra geldi, çok sonra, nihayet söyleyecek gerçek bir şeyim olduğunda ve bunu söylemenin bir yolunu keşfettiğimde.",
+            "<span class=\"strong-text\">Şarkıda bahsettiğim her isim? Onların sesleriyle yıllarca yaşadım.</span>",
+            "Bu doktorları isim vermek için araştırmadım. Kitaplarını okudum, podcast'lerini absorbe ettim ve bilgeliklerinin yemek, sağlık ve gerçek hakkındaki düşüncelerimi yeniden şekillendirmesine izin verdim. Listelenebilecek çok daha fazlası var, ama bunlar dönüşümümün temel taşları."
+          ],
+          "booksIntro": "Dönüşümümü şekillendiren anahtar kitaplar (hepsi bir şarkı fikrinin aklımdan geçmesinden çok önce okunmuş):",
+          "books": [
+            "<span class=\"strong-text\">Metabolical</span> - Dr. Robert Lustig",
+            "<span class=\"strong-text\">Young Forever</span> - Dr. Mark Hyman",
+            "<span class=\"strong-text\">Why We Get Sick</span> - Dr. Ben Bikman",
+            "<span class=\"strong-text\">Good Energy</span> - Casey Means"
+          ],
+          "note": "Dürüst olmak gerekirse, Dr. Thomas Seyfried'in 'Cancer as a Metabolic Disease' kitabını okumadım, ancak saatlerce röportajlarını absorbe ettim ve yaklaşımını anlıyorum.",
+          "conclusion": [
+            "<span class=\"strong-text\">Tüm bu büyük savaşçıların muhtemelen yüzlerce saatini dinledim.</span>",
+            "Bu yüzden nihayet yazmaya otururken, kelimeler araştırmadan gelmedi. <span class=\"strong-text\">İçimden geldi. Dalmışlıktan. Yaşanmış gerçekten.</span>"
+          ]
+        },
+        "howItBegan": {
+          "title": "🔥 Her şey nasıl başladı, her şeyi değiştiren o an:",
+          "content": [
+            "Her şey tek bir anla başladı. Beni donduran bir podcast.",
+            "Dr. Mark Hyman Tucker Carlson Tonight'ta (Sezon 3, Bölüm 29) konuktu, 2023 Mart'ında Fox Nation'da yayınlandı.",
+            "Tucker'ın gözlerine bakıp şöyle bir şey söyledi:",
+            "<em>\"Kanserin bir numaralı nedeninin ne olduğunu biliyor musunuz?\"</em><br><em>\"Şeker.\"</em>",
+            "İşte bu kadardı.<br>O tek an her şeyi parçaladı.<br>Asla unutmayacağım.",
+            "Devam etti ve <span class=\"strong-text\">rafine karbonhidratların, nişastanın, unun, işlenmiş tahılların şekerden farklı olmadığını</span> açıkladı. Aslında, genellikle daha kötü. <span class=\"strong-text\">Vücudunuz için, hepsi şeker.</span>",
+            "İşte o zaman anladım.<br>Ekmeği kaçınmanın iyi görünmekle ilgili olduğunu düşünüyordum.<br>Aniden fark ettim, bu kibir meselesi değil.<br>Bu hayatta kalma meselesi.<br>Bu her yerde patlayan kronik hastalıklar meselesi.<br>Bu kanser meselesi.",
+            "O tek röportaj beni Young Forever'a götürdü, Hyman'ın defalarca tekrarladığı yer:",
+            "\"Nişasta şekerdir. Nişasta şekerdir. Un şekerdir.\"",
+            "Kitapta bunu ne kadar sık söylediği için özür dilemek için bile duruyor, ama sonra söylememek için çok önemli olduğunu açıklıyor.<br>Ve haklı.<br>O bölümleri tekrar tekrar oynatıyordum. Sanki nihayet biri kafatasımı kırmış ve içine gerçeği dökmüştü.",
+            "Ama aynı derecede sert çarpan başka bir satır vardı: \"Yemek ilaç gibi değil. Yemek ilaçtır.\"",
+            "İşte o zaman her şey tıkladı. Bu diyet yapmakla ilgili değil. Bu iyileşmekle ilgili. Bu yemeği her zaman olması gereken ilaç olarak kullanmakla ilgili.",
+            "Ama bu sadece başlangıçtı.",
+            "Takıntılı hale geldim. Var olduğunu bile bilmediğim bir dünyayı derinlemesine kazmaya başladım.",
+            "Bu beni Dr. Lustig'e ve Metabolical kitabına götürdü, iki büyük gerçeği ortaya çıkardı:",
+            "Yemek sadece kiloyu etkilemez, neredeyse her kronik hastalığı yönlendirir.",
+            "Bize yalan söylendi. Sistematik olarak. Gıda endüstrisi tarafından, şirketler tarafından, hatta tıp sisteminin parçaları tarafından bile.",
+            "Bu sadece kötü seçimler değil. Bu mühendislik karmaşası. Bağımlılık yapıcı tasarım. Gerçeğin üzerinde kâr.",
+            "Sonra Ben Bikman geldi, bana insülinin ne olduğunu gerçekten öğreten ilk kişi.<br>Ne yaptığını.<br>Neden önemli olduğunu.<br>Ve insülini kontrol etmenin nasıl her şeyin anahtarı olduğunu.<br>Bu konuda tüm evrende ondan daha iyi kimse yok ve bir kez anladığınızda, hiçbir şey aynı görünmüyor.",
+            "Thomas Seyfried bana kanserin gerçekte ne olduğunu gösterdi - bize söylenen gizem değil, metabolik çöküş.<br>Ve Casey Means'in Good Energy'si metabolik sağlığı anlamaya başka bir perspektif ekledi.",
+            "Her kitap.<br>Her doktor.<br>Her gerçek.<br>Bu sadece öğrenmek değildi, deprogramlama.",
+            "Bu alanda başka birçok parlak ses duydum, ama bunlar tüm dünyamı altüst eden köşe taşı düşünürler.",
+            "Lustig. Hyman. Bikman.<br>Pazarlık edilemez.",
+            "Seyfried de ait çünkü kanser sadece şanssızlık değil. Metabolik.",
+            "Başkaları da var ve daha fazlasını isimlendirebilirim. Ama bunlar şu anda üzerinde durduğum temeli atan kişiler."
+          ]
+        },
+        "transformation": {
+          "title": "💪 Dönüşüm",
+          "content": [
+            "<span class=\"strong-text\">Bu Ağustos'ta 51 yaşına giriyorum. Bu dönüşüm 20'li veya 30'lu yaşlarımda değil, 40'lı yaşlarımın sonunda gerçekleşti.</span>",
+            "<span class=\"strong-text\">Fotoğraflar kendileri konuşuyor:</span>"
+          ],
+          "bulletPoints": [
+            "<span class=\"strong-text\">Önce:</span> Hayatım boyunca",
+            "<span class=\"strong-text\">Sonra:</span> 49+"
+          ],
+          "content2": [
+            "<span class=\"strong-text\">Bunlar gerçek fotoğraflar. Düzenlenmemiş. Filtre yok, Photoshop yok. Bu benim.</span>",
+            "<span class=\"strong-text\">Dönüşüm bir yıldan az sürdü.</span>"
+          ],
+          "noBulletPoints": [
+            "Steroid yok",
+            "Toz yok",
+            "Takviye yok",
+            "Ücretli program yok",
+            "\"Biohack\" yok"
+          ],
+          "content3": [
+            "<span class=\"strong-text\">Sadece gerçek yemek, evde pişirilen ve bu doktorların yıllardır öğrettiği prensipler.</span>",
+            "<span class=\"strong-text\">Bu hayatımda ilk kez görünür karın kaslarına sahip olmam.</span>",
+            "Üniversiteden beri ilk kez değil, en iyi göründüğüm zaman değil, ama <span class=\"strong-text\">ilk kez. Hiç.</span>",
+            "Ve 50'li yaşlarımdayım.",
+            "Ama bu altı paket kovalamakla ilgili değildi. Bu sadece yan etkiydi. Değişen şey enerjim, zihnim, yemekle ilişkim, gerçeği anlayışımdı.",
+            "<span class=\"strong-text\">Bu kozmetik bir değişim değildi. Bu metabolik yeniden doğumdu.</span>"
+          ]
+        },
+        "foodLies": {
+          "title": "🍎 Yemek Yalanları ve Gerçek Çözüm",
+          "content": [
+            "<span class=\"strong-text\">İşte öğrendiğim: %100 gitmen gerekiyor.</span>",
+            "Kimsenin sana söylemediği şey bu. İnsanlar aşırıya gittiğimi söylüyor ve belki onlar için öyle. Ama dürüstçe, bu \"aşırı\" herkesin yemesi gereken şekil.",
+            "Çoğu insan zaten aşırıda yaşıyor, sadece yanlış yönde. Tohum yağları, şeker, tahıllar ve hapları normal gibi yerken benim alışkanlıklarımı yoğun diye adlandırıyorlar.",
+            "<span class=\"strong-text\">Yıllarca onlar gibiydim.</span> Kilo vermeye veya sağlıklı olmaya çalıştığımda bile, ve yaptım da, birkaç kez, ama sürekli acıydı. Hep açtım, hep yemekle savaştım. Çünkü hep arka kapıyı açık bıraktım. Çünkü prensipleri anlamadım:"
+          ],
+          "principlesList": [
+            "\"Şey... biraz ekmek tamam\"",
+            "\"Burada orada sadece bir ısırık\"",
+            "\"Çoğunlukla temizim, sadece tamamen değil\""
+          ],
+          "content2": [
+            "Ama o <em>\"sadece biraz\"</em> beni tuzağa düşüren şeydi. Çünkü şeker ve nişastanın insülininizi yükseltmesine izin vermeye devam ettiğiniz sürece, hala bağımlılık döngüsündesiniz, yükseliş, çöküş, açlık. Tekrar tekrar."
+          ],
+          "quote": "Bana \"Ah bıraktım, şimdi günde sadece birkaç shot içiyorum\" diyen bir alkolikle konuşmayı hatırlatıyor",
+          "content3": [
+            "Yıllarca sıkıştığım yer orasıydı. Ama çöpten tamamen uzaklaştığım anda, o zaman nihayet özgür oldum.",
+            "<span class=\"strong-text\">Sadece zayıf değil. Berrak.</span>",
+            "Ve o berraklıkla beklemediğim bir şey geldi: <span class=\"strong-text\">gerçek doygunluk.</span> Kendini tıkamaktan gelen türden değil, sadece... iyi olduğun türden. Memnun. Dengeli. <span class=\"strong-text\">Her zaman aç değil.</span>",
+            "Önceden, hep yemekle savaşıyordum. Hep bir sonraki lokmayı düşünüyordum. Şimdi? Acı çekmiyorum. Aç değilim. Yaşıyorum ve hala kilo almıyorum.",
+            "<span class=\"strong-text\">Vücudun hala büyümek istiyor.</span> Sadece onu zehirlemeyi bırakıp inşa edildiği amaç için beslemeye başlaman gerekiyor.",
+            "40 veya 50'ye ulaştığın anda her şeyin yokuş aşağı gittiğini söylüyorlar. \"Artık kas yapamazsın.\" \"Çok geç.\" \"Sadece korumaya odaklan.\"",
+            "<span class=\"strong-text\">BU SAÇMALIK!</span>",
+            "Son 18-24 ayda sırtımda, kollarımda ve göğsümde son 20 yıldan daha fazla kas yaptım."
+          ]
+        },
+        "rage": {
+          "title": "🔥 Bunu Ateşleyen Öfke",
+          "content": [
+            "<span class=\"strong-text\">Sonunda bu şarkıyı yazmaya iten şey teori değildi. Acıydı.</span>",
+            "<span class=\"strong-text\">Ebeveynlerimin solup gitmesini izlemek.</span>",
+            "İkisi de 70'li yaşlarında. Babam aşırı kilolu, tip 2 diyabet, kolon kanseri hayatta kalanı. Annem aynı yola gidiyor.",
+            "<span class=\"strong-text\">On hap, günde üç kez. Her biri.</span>",
+            "Bunun sadece yaşlanmak olduğuna inanıyorlar, hala benim aşırı olan olduğumu düşünüyorlar, ama ben yürüyen, hareket eden, yaşayan kişiyim.",
+            "<span class=\"strong-text\">Annem yakın zamanda yaklaşık 40 pound verdi, beni koçluk ettiğim için değil, dikkat etmeye başladığı için. İkisi de öyle yaptı. Yavaş yavaş, söylediklerimi dinlemeye başladılar, nasıl yaşadığımı görmeye başladılar ve kendileri küçük değişiklikler yapmaya başladılar. İkisini de bir blok arabayla gitmek yerine yürümeye başlattım. Ama daha önemlisi, ağızlarına koydukları şeyleri izlemeye başladılar.</span> Mükemmel değil. Tamamen değil. Ama bir başlangıç. Ve bu her şey. Sadece <span class=\"strong-text\">yemeğin temel olduğunu fark etmek - ne yediğinizin diğer her şeyden daha önemli olduğunu - bu zaten büyük bir zafer.</span> Sonuna kadar takip edip etmemelerine bakılmaksızın, en azından şimdi görüyorlar.",
+            "<span class=\"strong-text\">Ama gerçek?</span> Bu hala zaten boğulmayı kabul etmiş birini batan gemiden çıkarmaya çalışmak gibi.",
+            "<span class=\"strong-text\">Sonunda ateşi yakan şey buydu.</span> Çünkü sadece kendim için kızgın değilim. Yalan söylenmiş herkes için kızgınım.",
+            "Milyonlarca insana söyleniyor: <em>\"Yaşlanmak böyle görünür.\"</em>",
+            "<span class=\"strong-text\">Hayır. Değil.</span>",
+            "Bu yüzden şarkıyı yazdım. Bir planım olduğu için değil. Dikkat çekmek istediğim için değil. Lanet olası kızgın olduğum ve ateşi koyacak başka yerim olmadığı için."
+          ]
+        },
+        "whyDeposition": {
+          "title": "⚖️ Bu Şarkı Neden Şarkı Değil, Tanıklık",
+          "content": [
+            "<span class=\"strong-text\">Bunu her şey hakkında yapabilirdim.</span>",
+            "Ve büyük ihtimalle yapacağım.",
+            "Bu dünyada, bu sistemde, kendimde - söylenmesi gereken çok şey var.",
+            "Ama bu beni seçti.",
+            "<span class=\"strong-text\">Çünkü sadece bilimi alıntılamıyorum. Ben onun sonucuyum.</span>",
+            "Bu şarkının her satırı yaşadığım bir şey. Her iddia test ettiğim bir şey. Bahsettiğim her doktor gerçekten hayatımı değiştiren biri.",
+            "<span class=\"strong-text\">Bu eğlence değil. Bu tanıklık.</span>"
+          ]
+        },
+        "whatsNext": {
+          "title": "🚀 Sırada Ne Var",
+          "content": [
+            "<span class=\"strong-text\">Buraya kadar geldiysen, zaten doğru soruları soruyorsun.</span>",
+            "Belki de onlarca yıl inandığım aynı yalanlarla boğuşuyorsun. Belki kendi vücudunla savaşmaktan yoruldun. Belki sevdiğin birinin ilaçlarla solup gittiğini görüyorsun ve başka bir yol olup olmadığını merak ediyorsun.",
+            "<span class=\"strong-text\">Var.</span>",
+            "<span class=\"strong-text\">Videoda bahsettiğim ve gösterdiğim doktorlar ve kitaplarla başla.</span> Çünkü söylüyorum diye değil, çünkü hayatımı kurtardılar. Sözleri kafesten çıkış yol haritam oldu.",
+            "<span class=\"strong-text\">Ve işte bunu gördüğün diğer tüm dönüşüm hikayelerinden farklı kılan şey:</span>",
+            "<span class=\"strong-text\">Sana hiçbir şey satmıyorum. Program yok, takviye yok, koçluk yok, yemek planı yok. Sadece gerçek ve hayatımı değiştiren kitaplar.</span>",
+            "<span class=\"strong-text\">Böyle diğer tüm siteler \"297 dolarlık programıma kaydol\" veya \"takviye yığınımı satın al\" ile bitiyor. Ben size bunu yıllardır söyleyen doktorların kitaplarını okuyun diyorum.</span>",
+            "<span class=\"strong-text\">Bu kadar. Tüm iş modeli bu. Birkaç kitap satın al. Öğrenmeye başla. Yaşamaya başla.</span>",
+            "<span class=\"strong-text\">Saçmalık yok. Hile yok. Acınızdan kâr yok.</span>",
+            "<span class=\"strong-text\">Bu gerçek ve otantik.</span>",
+            "<span class=\"strong-text\">Kitapları okuyun. Podcast'leri dinleyin. Yemek, sağlık ve yaşlanma hakkında size söylenenlerin hepsini sorgulayın.</span>",
+            "Ve unutmayın: <span class=\"strong-text\">vücudunuz hala iyileşmek istiyor.</span> Sadece onu zehirlemeyi bırakıp gerçekle beslemeye başlamanız gerekiyor.",
+            "<span class=\"strong-text\">Kanıtları yeniden ziyaret edin. Kanıt hepsi orada.</span>",
+            "<span class=\"strong-text\">Fotoğraflar. Dönüşüm. Sonuçlar.</span>",
+            "<span class=\"strong-text\">Bu teori değil. Bu kanıt.</span>"
+          ]
+        },
+        "closing": {
+          "title": "💖 Kapanış Mesajı",
+          "content": [
+            "<span class=\"strong-text\">Bu hiç viral olmasa bile, milyonlara ulaşmasa bile, bir gerçek etki yaparsa, bu yeterli.</span>",
+            "Bir kişi bu videoyu görüp şöyle düşünürse: <em>\"Bekle... bu adam 50'li yaşlarında ve bunu yaptı?\"</em> ve sonra daha derine gidip Lustig, Hyman, Bikman'ı keşfederse, hatta yazdıkları kitapları okumaya başlarsa...",
+            "O zaman fark yarattı. O zaman sadece gürültü yapmadım. <span class=\"strong-text\">Değişim yarattım.</span>",
+            "Ve bu yüzden bu şarkıyı bu şekilde yapmak benim için çok kolaydı, çünkü zorlanmamıştı. Gerçek bir şeyden geldi.",
+            "<span class=\"strong-text\">Ve eğer seni sert vurursa, beklediğinden daha fazla yankılanırsa, özellikle bu gerçeği zaten bilenler için... bu yüzden. Çünkü bir senaryodan gelmedi. Benden geldi. Kalbimden. Yaşayan ateşten.</span>",
+            "<span class=\"strong-text\">Bu sadece bir parça değil. Bu lanet olası dönüşüm tanıklığı!</span>",
+            "<span class=\"strong-text\">Gerçek seni bekliyor. Tek soru şu: %100 gitmeye hazır mısın?</span>"
+          ],
+          "signature": [
+            "<em>IronRUST</em>",
+            "<em>Asla Çok Geç Olmadığının Yaşayan Kanıtı</em>"
+          ]
+        }
+      }
+    },
+    "exhibits": {
+      "exhibitA": {
+        "title": "KANIT A: ÖNCEDEN FOTOĞRAFLAR",
+        "subtitle": "47 Fotoğraf - Düşüş",
+        "photoLabel": "Önceden Fotoğraf",
+        "ageLabel": "(Genç Yıllarım)"
+      },
+      "exhibitB": {
+        "title": "KANIT B: SONRADAN FOTOĞRAFLAR",
+        "subtitle": "32 Fotoğraf - İyileşme",
+        "photoLabel": "Sonradan Fotoğraf",
+        "ageLabel": "(49-50 Yaş)"
+      },
+      "exhibitC": {
+        "title": "KANIT C: GİZLİ TEDAVİ",
+        "subtitle": "958 Fotoğraf – Görmeni İstemedikleri",
+	    "label": {
+		"shop": "🛒 Nasıl Alışveriş Yaparım",
+		"storeWalk": "📷 Market Turu",
+		"meat": "🥩 Aldığım Gerçek Et",
+		"seafood": "🐟 Temiz Deniz Ürünleri Seçimlerim",
+		"cheese": "🧀 Güvendiğim Peynir",
+		"yogurt": "🥛 Bulduğum En İyi Yoğurt",
+		"eggs": "🥚 Her Zaman Yediğim Yumurtalar",
+		"oils": "🛢️ Kullandığım İyi Yağlar",
+		"butter": "🧈 Margarin Yerine Tereyağı",
+		"fruit": "🍎 Doğal Meyve",
+		"berries": "🫐 Taze Böğürtlenler",
+		"nuts": "🥜 Kuruyemişler ve Tohumlar",
+		"avocado": "🥑 Avokado – Sağlıklı Yağ",
+		"steak": "🍖 Biftek",
+		"100steak": "🍖 %100 Çayır Beslemesi Biftek",
+		"liver": "🩸 Ciğer - Besin Güç Merkezi",
+		"rawMilk": "🥛 Çiğ veya Tam Süt",
+		"simpleMeal": "🍽️ Basit Ev Yemeği",
+		"pantry": "📦 Mutfak Esaslarım",
+		"grill": "🔥 Izgara Mükemmelliği",
+		"breakfast": "🍳 Gerçek Kahvaltım",
+		"hydration": "💧 Günlük İçtiğim",
+		"cleanSnack": "🍗 Temiz Atıştırmalık (Ev Yapımı)",
+		"homemade": "🏡 Evde Pişirilen",
+		"saturday": "🎯 Cumartesi Market Alışverişi",
+		"tcho": "🍫 %85+ Bitter Çikolata"
+	    },        
+        "description": [
+          "İnsanlar hep sordu, \"Peki ne yiyorsun?\" Bu yüzden her şeyi belgelemeye başladım.",
+          "Tedavi hiçbir zaman haplar veya reçetelerde değildi. Gözle görülebilir yerde gizliydi - tabağınızda.",
+          "İşte bu: neredeyse iki yıllık gerçek yemekler. Filtre yok. Tahmin yok. Sadece kanıt."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Sorumluluk Reddi:</span> Bu fotoğraflarda gösterilen herhangi bir markayla bağlantım yoktur. Onlardan sıfır tazminat alıyorum. Bunlar sadece o zamanki kendi seçimlerime dayanarak kullandığım ürünler. Sponsorluk yok. Tanıtım yok. Sadece gerçek yemek ve tam şeffaflık.",
+        "photoLabel": "Yemek Fotoğrafı"
+      },
+      "exhibitD": {
+        "title": "KANIT D: ZEHİRLİ YİYECEKLER",
+        "subtitle": "323 Fotoğraf – Hasta Etmek İçin Sana Yedirdikleri",
+	    "label": {
+	      "sugarDrinks": "🥤 Şekerli İçecekler",
+	      "cereal": "🌾 Kahvaltı Gevreği (Zehirli)",
+	      "processedMeat": "🥓 İşlenmiş Etler",
+	      "candy": "🍬 Şeker ve Tatlılar",
+	      "bakery": "🧁 Fırın Çöpleri",
+	      "chips": "🍟 Cips ve Atıştırmalıklar",
+	      "seedOils": "🛢️ Tohum Yağları",
+	      "frozen": "🥶 Donmuş İşlenmiş Yiyecekler",
+	      "fastFood": "🍔 Fast Food Çöpleri",
+	      "veganFake": "🌱 Sahte Vegan Et",
+	      "fakeMeat": "🧪 Laboratuvar veya Sahte Et",
+	      "colorants": "🎨 Yapay Renkler",
+	      "additives": "⚠️ Koruyucular ve Katkılar",
+	      "bread": "🥖 Rafine Ekmek",
+	      "iceCream": "🍨 Mısır Şuruplu Dondurma",
+	      "desserts": "🍰 Aşırı Şekerli Tatlılar",
+	      "pizza": "🍕 Mağazadan Alınan Pizza",
+	      "instant": "⏱️ Hazır Yemekler",
+	      "sauces": "🥫 Gizli Şekerli Soslar",
+	      "energyBars": "🧃 Protein/Enerji Barları",
+	      "sportsDrink": "🥵 Spor İçecekleri",
+	      "baby": "🍼 Şekerle Dolu Bebek Mamaları",
+	      "marketing": "🧠 Aldatıcı Etiketler",
+	      "cafe": "☕ Şekerli Kafe İçecekleri",
+	      "lowFat": "📉 Düşük Yağlı Yalanlar",
+	      "fakeYogurt": "🍓 Şeker Dolu Yoğurt",
+	      "gmo": "🌽 GDO Mısır Bazlı Atıştırmalıklar",
+	      "diet": "🧪 Diyet Ürünleri (Sahte Bilim)",
+	      "supplements": "💊 Takviye Reklamları",
+	      "microwave": "📡 Mikrodalga Çöpleri",
+	      "barbecueSauce": "🔥 Şeker Dolu Barbekü Sosu"
+	    },        
+		  "description": [
+		    "Memorandumda bahsettiğim \"%100\" açıklama gerektiriyor — ve bu yüzden bu bölümü yarattım. Bu açlık çekmek ve acı çekmekle ilgili değil. Bu NE yemeyeceğinizi anlamakla ilgili. Birçok kişi hala zehirli olanları tutarken \"doğru\" yiyecekleri eklemeye odaklanıyor — ve bu asla işe yaramaz.<br><br>",
+		    "Bu tam olarak yediğimi kopyalamakla ilgili değil. Bu tek bir şeyle ilgili: sizi tuzağa düşüren metabolik zehiri çıkarmak. Rafine karbonhidratlar, şeker ve ultra-işlenmiş çöpleri yemeye devam ettiğiniz sürece, oltadadasınız. Hala bağımlılığı besliyorsunuz. Hala insülin döngüsünde sıkışıp kaldınız.",
+		    "Ve bir avuç yaban mersini yemenin veya üzerine \"antioksidan\" serpmenin bunu iptal edeceğini düşünmeyin. İstediğiniz kadar böğürtlen ve chia tohumu yiyebilirsiniz — zehirli olanları çıkarmazsanız, önemi yok. Hiçbir şey değişmez.",
+		    "%100 demek bunları tamamen kesmeniz demek — böylece vücudunuz nihayet sıfırlanabilir, iyileşebilir ve kurtulabilir.<br><br>Zehir gittikten sonra ancak gerçek yemek sizi iyileştirmeye başlayabilir.",
+		    "Not: Tüm bu fotoğrafları yerel marketime tek seferde çektim. 15-20 dakika süreceğini düşünüyordum. Bir saatten fazla sürdü. Bu koridorların var olduğunu unutmuştum — çünkü artık onlardan geçmiyorum. Normal yolculuğum U şeklinde: sebzeler, et, süt ürünleri, bitti. Ama mağazanın ortasından geçmek açık hale getirdi — en az %80, belki %90'ı ultra-işlenmiş, bağımlılık yapıcı çöp. Başladığımda duramadım. Her yerdeydi. Sadece gerçekte aldığım şeyleri fotoğraflasaydım, beş dakika sürerdi."
+		  ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">SORUMLULUK REDDİ:</span> Bu bölüm kişisel deneyimim, araştırmam ve sağlık yolculuğuma dayanıyor. Burada gösterilen yiyecekler öğrendiğim şeylere ve beni nasıl etkilediğine dayanarak kişisel olarak kaçınmayı seçtiğim — tamamen — ürünler. Bu tıbbi tavsiye değil. Ben doktor değilim. Size ne yapmanız gerektiğini söylemiyorum. Hayatımdan çıkardığım şeyi gösteriyorum — çünkü benim için her şeyi değiştirdi. \"Zehirli\" ve \"asla\" etiketleri bu öğelere karşı kişisel duruşumu yansıtıyor. Bu belirli markalara saldırmakla ilgili değil. Bu kalıpları ortaya çıkarmakla ilgili — beni hasta eden ve tuzağa düşüren ultra-işlenmiş, rafine, bağımlılık yapıcı yiyecekler. Bu bilgiyle ne yapmayı seçeceğiniz tamamen size bağlı.",
+        "photoLabel": "Zehirli Yiyecek",
+        "warningLabel": "☢️  ZEHİRLİ 🚫 ASLA"
+      }
+    },
+    "transcript": {
+      "title": "SAKLADIKLARI TEDAVİ",
+      "subtitle": "Tam Tanıklık Transkripti",
+      "description": "Filtresiz. Sansürsüz. \"Sakladıkları Tedavi - Uyan Lanet Olsun!\" tam sözleri",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Sorumluluk Reddi:</span> Bu sözlerde bahsedilen herhangi bir şirket veya ürün sadece daha geniş endüstri kalıplarının örneği olarak kullanılmıştır. Buradaki hiçbir şey tek bir marka veya varlığı hedef almak için değildir. Bu sistematik aldatmaya karşı bir protesto - kişisel saldırı değil.",
+      "sections": {
+        "doctorsCut": "Doktor Kesimi - Açılış Açıklaması",
+        "primaryEvidence": "Birincil Kanıt - Aldatma",
+        "declaration": "Direniş Beyanı",
+        "cancerTestimony": "Kanser Tanıklığı - Metabolik Gerçek",
+        "politicalChallenge": "Politik Meydan Okuma - MAHA Hesap Verebilirlik",
+        "finalDeclaration": "Son Savaş İlanı",
+        "closingStatement": "Kapanış Açıklaması",
+        "extendedEvidence": "Genişletilmiş Kanıt - Tahıl Aldatması",
+        "systemicCorruption": "Sistemik Yozlaşma - İş Modeli",
+        "callToAwakening": "Uyanış Çağrısı",
+        "finalEvidence": "Son Kanıt - Gerçek Yemek Beraat"
+      },
+      "lyrics": {
+        "doctorsCut": "Evet,\n\nBU BİR ŞARKI DEĞİL LANET OLASI BİR TANIKLIK!\nSahte yemek, sahte bilim ve satın alınmış doktorlar tarafından yok edilen her hayat için.\nBu onların hasta tutmaya çalıştığı insanlar için...\nBiz lanet olası uyandık ve hızla geliyoruz.",
+        "primaryEvidence": "Beşikten acil servise kadar bize yalan beslediler,\nMısır gevreğindeki şeker bombaları kavanozda tatlı ölüm.\n\"Kalori kaloridir\" evet, bunu bilime söyle,\nMetabolik şiddet üzerine milyar dolarlık tahtlar inşa ederlerken.\n\nLustig onu ilk kıran \"O bok saf zehir.\"\nFruktoz bourbon damlası gibi karaciğere çarpıyor, uyarı olmadan.\n\"Sadece koşup yakın,\" dediler yani içtin, inandın.\nŞimdi diyabetiksin, depresifsin ve yenilmişsin.\n\nHyman bayrağı kaldırdı \"yemek bizi gizlice öldürüyor,\"\nKellogg zehiri sağlıklı göstererek zengin olurken.\nBikman gerçeği attı insülin odadaki hayalet,\nAma doktorun '92'de sıkışmış, kıyamet karalıyor.",
+        "declaration": "Bağırmaktan korkmuyorum bu bir suç\nZihnini zehirlerken çek nakde çeviriyorlar!\nBu şanssızlık değil bu tasarlanmış hastalık!\nBiz lanet olası uyandık şimdi bizi çığlık atarken duy!\n\nSavaşı almaktan korkmuyorum\nHer lanet gece kanseri besleyen sisteme!\nSizin sığırınız değiliz sizin koyununuz değiliz.\nYalanlarınızla işimiz bitti şimdi sokaklarda koşuyoruz.",
+        "cancerTestimony": "Seyfried bombayı attı kanser kader değil.\nBu senin yönetmeye yardım ettiğin metabolik çöküş.\nHücrelerimizi şekerle bombaladın, mitokondriyi temiz öldürdün,\nSonra genlerimizi suçladın hayır, lanet o rutini.\n\nGlukoz. Glutamin. Bu kanserin yüksek oktanı.\nCanavarı aç bırak. Kordu kes. Alevi düşür.\nKemoterapiyi Skittles gibi satıyorsun ve buna bakım diyorsun,\nGerçek tedaviler çürürken, gömülürken, çıplak soyulurken.\n\nOruç tümörleri öldürür gerçekler, kanıtlandı.\nBunu yönetim kurulu toplantısında söyle Big Pharma'nın tütmesini izle.\nBir gün oruç tutmandan çok acı çekmeni tercih ederler,\nÇünkü iyileşen insanlar onlara ödeme yaptırmaz.",
+        "politicalChallenge": "Şimdi RFK'in sandalyesi, mikrofonu, direksiyonu var\nTrump ona güç verdi peki gerçek anlaşma ne?\nTemizliği vaad ettin, MAHA devrimini\nAma adalet nerede, sadece çözüm değil?\n\nKırmızı 40'ı \"zehir\" diye adlandırdın evet, o zaman baltayı salla!\nBasın toplantılarını bırak ve gerçekleri atmaya başla.\nBobby, takım elbise ve kravatla hayalet olma\nSavaşa oy verdik daha fazla uzlaşma yalanına değil.",
+        "finalDeclaration": "Kibrit çakmaktan korkmuyoruz!\nSahtekarlığı ifşa et grubu yak!\nLustig, Bikman, Hyman, Means\nGerçek savaşçıları kraliçelere veya krallara diz çökmez!\n\nZinciri kırmaktan korkmuyoruz\nAcıdan doğan metabolik savaşçılar!\nKanser. Diyabet. ADHD.\nSattıkları her lanet yalan özgür kırıyoruz!",
+        "closingStatement": "Sağlıklı olmanı hiç istemediler zayıf olmanı istediler.\nHasta, bağımlı, uyuşuk ve konuşamayacak kadar yorgun.\nAma şimdi görüyoruz. Her lanet hareketi.\nVe geri dönmüyoruz deliyoruz.\n\nHadi lanet olsun!",
+        "extendedEvidence": "Buna \"tam tahıl\" dediler, ama bu lanet bir hile,\nLifleri soyun, kanı yükseltin sisteminizin hastalanmasını izleyin.\nUn yemek değil bu kılık değiştirmiş nişasta,\nÖyle hızlı şekere dönüşür ki, gözlerinizi karartır.\n\nMark Hyman onu parçaladı \"Şeker ve nişasta, aynı yol,\"\nDoğruca insülin cehennemine ve diyabetik koda gidiyor.\nSadece pasta değil bu senin sandviçin, tostun,\nBunun sağlık yemeği olduğunu düşünüyor musun? Hayır, bu metabolik hayalet.\n\nLustig bilimi gösterdi rafine tahıllar tutuşuyor,\nMitokondri boğuluyor, enflamasyon havalanıyor.\nBu \"kalori kaloridir\" değil, bu lanet dolandırıcılık,\nBeyaz un şekerden daha sert vuruyor, kanseri taşıyor.\n\nYorgun hissediyor musun? Bulanık? Karnı kaybedemiyor musun?\nBu yaş değil, bu bağırsağındaki işlenmiş yemek.\nUn sadece sağlıklı yüzlü şeker,\nAçlığını kaçırıyor, seni yerinde tutuyor.",
+        "systemicCorruption": "Calley ve Casey Means dosdoğru söyledi geri çekilme yok,\n\"Doktorlar hasta olduğunda kar ediyor, yediğinde değil.\"\nOkul öğle yemeklerini floresan çöple lobiciler yaptılar,\nSonra bizim fakir insanlara \"gerçek atıştırmalığı 'karşılayamaz'\" dediler.\n\nAma şimdi takviye satıyorlar, anlaşma ne?\nSistemle mi savaşıyorsun yoksa sadece yemeğini mi yapıyorsun?\nBig Food tohum yağı çamuru satıyor ve bunun \"dengeli ve akıllı\" olduğunu söylüyor,\nÇocuklarımız genç yaşta ergenliğe girerken ve aileler dağılırken.\n\nBu sistemik, bu hileli, bu lanet saldırı,\nVe sen hala neden geri dönemediğini merak ediyorsun?\nHadi geri dönelim!",
+        "callToAwakening": "Kırık hissediyor musun? Değilsin. İhanete uğradın.\nBıçaklarla dolu laboratuvarda tanrı oynayan milyarderler tarafından.\nSatın alınmış gıda piramitleri ve çarpık politikalar tarafından,\nSponsorlu beyaz önlükler tarafından sağlığını askere aldılar.\n\nBu diyet yapmakla ilgili değil bu iradeniz için savaş,\nSahte yemeğin yavaşça öldürdüğü ve sessizliğin öldürebileceği yer.\nAma o sessizliği kırıyoruz, damarlarımızda gerçekle,\nArtık nişasta tuzağı yok, artık insülin zincirleri yok.",
+        "finalEvidence": "Annenin sana yumurta yedirmesini korkuttular,\nKolesterol öldürür dediler ama bacaklarını kırıyorlar.\nKahvaltı için statin, yaşam boyu Ozempic,\nSahte çözümler bıçağı bilerlerken.\n\nAma gerçek şimdi dışarıda sarısı kral,\nDoğanın multivitamini, kanatlarla paketlenmiş.\nBeyin için kolin, ateş için protein,\nO sarısı savaşçıları yakıtlıyor, kurumsal yalancıları değil.\n\nEti şeytanlaştırdılar, kutuda bitkileri ittiler,\nAma o soya yağları öldürüyor hisse senetlerini sıralarken.\nBen Bikman söyledi yağdan korkma,\nSopayı sallayan o lanet insülinden kork.\n\n%100 çayır beslemesi bu kod,\nİneklerin özgürce dolaştığı ve besinlerin patladığı yer.\nTahılla pompalanan beslenme sahası zehiri değil,\nAma her damarda demir, çinko, B12.\n\nProtein kas yapar bu yaşam, bu onarım,\nAma çocuklarına kırmızı etin kabus olduğunu söylüyorlar?\nHayır!... bu tabakta beyin yıkama,\n3 çocuktan 1'i şimdi kronik ağırlık taşırken.\n\nBifteğe ihtiyacımız var. Güce ihtiyacımız var. Çatal üzerinde gerçeğe ihtiyacımız var,\nKaranlıkta preslenmiş pembe madde ve tohum yağı değil.\nKırmızı et kötü adam değildi tedaviydi,\nGüç için, odak için, saf gelecek için.\n\nO yumurtaları kızart, o ribeye'ı kavur,\nÇocuklarını güçlü büyüt, saçmalığın uçmasına izin verme.\nOnlar aldatma dolu mısır gevreği iterlerken,\nSağlığımızı geri alıyoruz.\n\nŞimdi git döngüyü kır ve lanet yumurtaları geçir.\nÇünkü ben yaptım ve sen sonraki olacaksın!"
+      }
+    },
+    "ui": {
+      "navigation": {
+        "first": "⏮ İlk",
+        "previous": "◀ Önceki",
+        "next": "Sonraki ▶",
+        "last": "Son ⏭",
+        "page": "Sayfa",
+        "of": "of",
+        "photos": "Fotoğraf",
+        "subtitleNote": ""
+      },
+      "modal": {
+        "close": "×",
+        "prevArrow": "◀",
+        "nextArrow": "▶"
+      },
+      "buttons": {
+        "backToMain": "◀ Ana Sayfaya Dön"
+      }
+    }
+  }
+}

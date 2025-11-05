@@ -1,0 +1,22 @@
+{
+    "web":{
+        "rewrites":{
+            "enable":false,
+            "config":"urlrewrite.xml"
+        },
+        "welcomeFiles":"index.cfm,index.html",
+        "http":{
+            "port":"80",
+            "enable":true
+        },
+        "ssl":{
+            "port":"443",
+            "enable":true
+        },
+        "host":"0.0.0.0"
+    },
+    "app":{
+        "cfengine":"adobe@10"
+    },
+    "openbrowser":false
+}

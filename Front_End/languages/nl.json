@@ -1,0 +1,421 @@
+
+{
+  "language": {
+    "code": "nl",
+    "name": "Nederlands",
+    "emoji": "🇳🇱",
+    "image": "nl.png",
+    "order": 8
+  },
+  "content": {
+    "site": {
+      "title": "De Genezing Die Ze Verborgen Hielden",
+      "subtitle": "\"Dit is geen liedje, het is verdomme een getuigenis\"",
+      "description": "Dit is geen entertainment. Dit is een getuigenis. Dit is bewijs.",
+      "copyright": "© TheCureTheyHid.com, 2025"
+    },
+    "nav": {
+      "backToMain": "← Terug naar Main"
+    },
+    "toxicDefinition": {
+      "title": "☢️  GIFTIG: Waarom Ik Dit Woord Gebruik",
+      "content": [
+        "Deze voedingsmiddelen bevatten verbindingen die:",
+        "• Insuline herhaaldelijk laten pieken (<strong>metabolisch gif</strong>)",
+        "• Verslavende hersenchemie veranderingen creëren", 
+        "• Chronische ontsteking aandrijven",
+        "• Hormonale balans verstoren",
+        "• Kankercellen voeden",
+        "",
+        "Dit is geen hyperbool — dit is <strong>biochemie</strong>.",
+        "",
+        "Deze voedingsmiddelen zijn niet alleen leeg — ze zijn gemanipuleerd. Draai het label om en het ziet eruit als een <strong>chemie set</strong>: Natriumalginaat, maltodextrine, mono- en diglyceriden, calciumpropionaat, TBHQ, titaniumdioxide, carrageen, kunstmatige botersmaak, \"natuurlijke smaken\" — wat dat ook mag betekenen. Waarom zou je dat eten? Waar in de natuur groeide dat?",
+        "",
+        "Je lichaam behandelt deze spullen als giften:",
+        "• Je lever werkt overuren om het te verwerken",
+        "• Je cellen absorberen de stress", 
+        "• Je metabolisme valt geleidelijk uiteen",
+        "",
+        "<strong>Deze ultra-verwerkte voedingsmiddelen zijn de primaire drijvers van moderne chronische ziekte epidemieën</strong>: <span style=\"color: #e74c3c;\">Type 2 diabetes, ADHD, Alzheimer's, hart- en vaatziekten, en kankerpercentages</span> die zijn geëxplodeerd in de afgelopen 50 jaar — en nu steeds jongere generaties raken — en nu? <strong>NU RICHTEN ZE ZICH OP ONZE KINDEREN!</strong> Deze ziekten bestonden eerder, maar nooit op deze catastrofale niveaus.",
+        "",
+        "Daarom noem ik ze <span style=\"color: #e74c3c;\"><strong>GIFTIG</strong></span>. Omdat dat precies is wat ze zijn — en precies wat ze doen."
+      ]
+    },
+    "home": {
+      "videoSection": {
+        "title": "Ondersteunende Documentatie",
+        "description": "De complete getuigenis die uitlegt hoe deze transformatie werd bereikt en waarom het belangrijk is.",
+        "buttonText": "📋 LEES HET MEMORANDUM"
+      },
+      "exhibits": {
+        "title": "Documentair Bewijs",
+        "exhibitA": {
+          "title": "BEWIJS A: VOOR",
+          "subtitle": "DE ACHTERUITGANG<br>~45 FOTO'S"
+        },
+        "exhibitB": {
+          "title": "BEWIJS B: NA",
+          "subtitle": "HET HERSTEL<br>~32 FOTO'S"
+        },
+        "exhibitC": {
+          "title": "BEWIJS C: VOEDSEL BEWIJS",
+          "subtitle": "DE VERBORGEN GENEZING<br>~958 FOTO'S"
+        },
+        "exhibitD": {
+          "title": "BEWIJS D: NOOIT ETEN",
+          "subtitle": "DE LEUGEN DIE ZE JE VOEDDEN<br>~323 FOTO'S - ☢️  <span class=\"toxic-link\">GIFTIG</span> VOEDSEL"
+        },
+        "note": "Deze bewijsstukken ondersteunen de getuigenis en documenteren visueel de transformatie die werd bereikt door het volgen van de principes die zijn uiteengezet in het memorandum."
+      },
+      "transcript": {
+        "title": "LEES DE VOLLEDIGE GETUIGENIS TRANSCRIPT",
+        "description": "Ongefilterd. Ongecensureerd. Volledige teksten van \"De Genezing Die Ze Verborgen Hielden - Word Verdomme Wakker!\"",
+        "buttonText": "📄 BEKIJK TRANSCRIPT"
+      },
+"feedback": {
+  "title": "FEEDBACK",
+  "text": "Denk je dat het geweldig is? Denk je dat het bullshit is? Maakt niet uit - ik wil het horen.<br>📧 <a href=\"mailto:IronRUST@TheCureTheyHid.com\" style=\"color: #e67e22; text-decoration: none;\"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>𝕏 <a href=\"https://x.com/IronRUST_X\" target=\"_blank\" style=\"color: #e67e22; text-decoration: none;\"><strong>@IronRUST_X</strong></a>"
+}
+    },
+    "memorandum": {
+      "title": "DE GENEZING DIE ZE VERBORGEN HIELDEN",
+      "subtitle": "Een Levende Getuigenis",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Disclaimer:</span> Voor alle duidelijkheid, ik heb geen banden met enige van de genoemde auteurs of uitgevers. Ik krijg geen betaling, ben niet geëndosseerd, of op enige manier verbonden. Dit zijn simpelweg de boeken die bij mij aansloegen. Ze waren logisch. Ze hielpen mijn manier van kijken naar voedsel, gezondheid en waarheid te hervormen. Ik promoot ze niet, ik deel gewoon wat werkte, omdat het alles voor mij veranderde.",
+      "sections": {
+        "whatThis": {
+          "title": "Wat Dit Document Is",
+          "content": [
+            "Dit is geen typisch \"behind the scenes\" verhaal. Dit is context voor iedereen die de video heeft bekeken en dacht: <span class=\"strong-text\">\"Wie is deze gast, en waar komt dit vandaan?\"</span>",
+            "Wat je hoorde was niet zomaar een liedje over gezondheid en voeding. <span class=\"strong-text\">Het was een getuigenis van geleefde ervaring</span>, de waarheid verkregen door geleefde transformatie en niet alleen onderzoek, maar belichaming. Elke regel kwam van geleefde kennis, niet van Google. Elke claim werd getest in mijn eigen lichaam, niet in een lab.",
+            "Als je hier bent, wil je waarschijnlijk het echte verhaal weten. Hier is het."
+          ]
+        },
+        "truthBehind": {
+          "title": "🔍 De Waarheid Achter Het Liedje",
+          "content": [
+            "<span class=\"strong-text\">Dit liedje was niet gepland.</span>",
+            "Toen ik ongeveer 2 jaar geleden mijn transformatie begon, stond muziek niet eens op mijn radar. Ik wist niet dat ik zoiets kon creëren. Het liedje kwam later, veel later, toen ik eindelijk iets echts te zeggen had en ontdekte dat ik een manier had om het te zeggen.",
+            "<span class=\"strong-text\">Elke naam die ik in het liedje noem? Ik heb jarenlang geleefd met hun stemmen.</span>",
+            "Ik onderzocht deze dokters niet om ze te noemen. Ik las hun boeken, absorbeerde hun podcasts, en liet hun wijsheid de manier waarop ik denk over voedsel, gezondheid en waarheid hervormen. En er zou veel meer te noemen zijn, maar dit zijn de hoekstenen van mijn transformatie."
+          ],
+          "booksIntro": "De sleutelboeken die mijn transformatie vormden (allemaal gelezen lang voordat het idee van een lied ooit bij me opkwam):",
+          "books": [
+            "<span class=\"strong-text\">Metabolical</span> - Dr. Robert Lustig",
+            "<span class=\"strong-text\">Young Forever</span> - Dr. Mark Hyman",
+            "<span class=\"strong-text\">Why We Get Sick</span> - Dr. Ben Bikman",
+            "<span class=\"strong-text\">Good Energy</span> - Casey Means"
+          ],
+          "note": "Ik zal eerlijk zijn, ik heb Cancer as a Metabolic Disease van Dr. Thomas Seyfried niet gelezen, hoewel ik uren van zijn interviews heb geabsorbeerd en zijn benadering begrijp.",
+          "conclusion": [
+            "<span class=\"strong-text\">Ik heb waarschijnlijk honderden uren van al deze geweldige krijgers geluisterd.</span>",
+            "Dus toen ik eindelijk ging zitten om te schrijven, kwamen de woorden niet uit onderzoek. Ze kwamen <span class=\"strong-text\">van binnenuit. Van onderdompeling. Van geleefde waarheid.</span>"
+          ]
+        },
+        "howItBegan": {
+          "title": "🔥 Hier is hoe het allemaal begon, het moment dat alles veranderde:",
+          "content": [
+            "Het begon allemaal met één moment. Een podcast die me koud stopte.",
+            "Dr. Mark Hyman was een gast op Tucker Carlson Tonight (Seizoen 3, Aflevering 29), die ergens in maart 2023 werd uitgezonden op Fox Nation.",
+            "Hij keek Tucker in de ogen en zei zoiets als:",
+            "<em>\"Weet je wat de nummer één oorzaak van kanker is?\"</em><br><em>\"Suiker.\"</em>",
+            "En dat was het.<br>Dat ene moment brak alles open.<br>Ik zal het nooit vergeten.",
+            "Hij ging verder met uitleggen dat <span class=\"strong-text\">geraffineerde koolhydraten, zetmeel, meel, verwerkte granen niet anders zijn dan suiker.</span> Vaak zelfs erger. <span class=\"strong-text\">Voor jouw lichaam zijn ze allemaal suiker.</span>",
+            "Toen sloeg het in bij mij.<br>Ik dacht altijd dat het vermijden van brood ging over er goed uitzien.<br>Plots realiseerde ik me, dit gaat niet over ijdelheid.<br>Dit gaat over overleven.<br>Dit gaat over chronische ziekten die overal exploderen.<br>Dit gaat over kanker.",
+            "Dat ene interview leidde me naar Young Forever, waar Hyman het steeds herhaalt:",
+            "\"Zetmeel is suiker. Zetmeel is suiker. Meel is suiker.\"",
+            "Hij stopt zelfs in het boek om zich te verontschuldigen voor hoe vaak hij het zegt, maar legt dan uit dat het te belangrijk is om niet te zeggen.<br>En hij heeft gelijk.<br>Ik speelde die hoofdstukken steeds opnieuw af. Het was alsof iemand eindelijk mijn schedel had opengebroken en de waarheid erin had gegoten.",
+            "Maar er was nog een regel die net zo hard raakte: \"Voedsel is niet zoals medicijn. Voedsel IS medicijn.\"",
+            "Toen klikte alles. Dit gaat niet over diëten. Dit gaat over genezen. Dit gaat over het gebruiken van voedsel als de medicijn die het altijd zou moeten zijn.",
+            "Maar dat was nog maar het begin.",
+            "Ik werd geobsedeerd. Ik begon dieper te graven in een wereld waarvan ik niet eens wist dat die bestond.",
+            "Dat leidde me naar Dr. Lustig en zijn boek Metabolical, dat twee enorme waarheden onthulde:",
+            "Voedsel beïnvloedt niet alleen gewicht, maar drijft bijna elke chronische ziekte aan.",
+            "We zijn voorgelogen. Systematisch. Door de voedselindustrie, door bedrijven, zelfs door delen van het medische systeem.",
+            "Het zijn niet alleen slechte keuzes. Het is gemanipuleerde verwarring. Verslavend design. Winst boven waarheid.",
+            "Toen kwam Ben Bikman, de eerste persoon die me echt leerde wat insuline is.<br>Wat het doet.<br>Waarom het belangrijk is.<br>En hoe het controleren van insuline de sleutel tot alles is.<br>Er is niemand in het hele universum beter in dit onderwerp en als je het eenmaal begrijpt, ziet niets er meer hetzelfde uit.",
+            "Thomas Seyfried toonde me wat kanker echt is - niet het mysterie dat we zijn verteld, maar een metabole ineenstorting.<br>En Casey Means' Good Energy voegde nog een perspectief toe aan het begrijpen van metabole gezondheid.",
+            "Elk boek.<br>Elke dokter.<br>Elke waarheid.<br>Het was niet alleen leren, het was deprogrammeren.",
+            "Ik heb vele andere briljante stemmen in deze ruimte gehoord, maar dit zijn de hoeksteen-denkers die mijn hele wereld omgooiden.",
+            "Lustig. Hyman. Bikman.<br>Niet-onderhandelbaar.",
+            "Seyfried hoort er ook bij, simpelweg omdat kanker niet alleen pech is. Het is metabolisch.",
+            "Er zijn anderen, en ik zou meer kunnen noemen. Maar dit zijn degenen die de basis legden waarop ik nu sta."
+          ]
+        },
+        "transformation": {
+          "title": "💪 De Transformatie",
+          "content": [
+            "<span class=\"strong-text\">Ik word deze augustus 51. Deze transformatie gebeurde niet in mijn 20s of 30s, maar in mijn late 40s.</span>",
+            "<span class=\"strong-text\">De foto's spreken voor zichzelf:</span>"
+          ],
+          "bulletPoints": [
+            "<span class=\"strong-text\">Voor:</span> Gedurende mijn hele leven",
+            "<span class=\"strong-text\">Na:</span> 49+"
+          ],
+          "content2": [
+            "<span class=\"strong-text\">Dit zijn echte foto's. Onbewerkt. Geen filters, geen Photoshop. Dit ben ik.</span>",
+            "<span class=\"strong-text\">De transformatie duurde minder dan een jaar.</span>"
+          ],
+          "noBulletPoints": [
+            "Geen steroïden",
+            "Geen poeders",
+            "Geen supplementen",
+            "Geen betaalde programma's",
+            "Geen \"biohacks\""
+          ],
+          "content3": [
+            "<span class=\"strong-text\">Alleen echt voedsel, thuis gekookt en de principes die deze dokters jarenlang hebben onderwezen.</span>",
+            "<span class=\"strong-text\">Dit is de eerste keer in mijn leven dat ik zichtbare buikspieren heb.</span>",
+            "Niet de eerste sinds de universiteit, niet het beste dat ik er ooit uitzag, maar de <span class=\"strong-text\">eerste. Ooit.</span>",
+            "En ik ben in mijn 50s.",
+            "Maar het ging niet om het najagen van een sixpack. Dat was gewoon het bijeffect. Wat veranderde was mijn energie, mijn geest, mijn relatie met voedsel, mijn begrip van waarheid.",
+            "<span class=\"strong-text\">Dit was geen cosmetische verschuiving. Dit was metabole wedergeboorte.</span>"
+          ]
+        },
+        "foodLies": {
+          "title": "🍎 De Voedsel Leugens en De Echte Oplossing",
+          "content": [
+            "<span class=\"strong-text\">Hier is wat ik leerde: Je moet 100% gaan.</span>",
+            "Dat is het ding dat niemand je vertelt. Mensen zeggen dat ik naar extremen ga, en misschien doe ik dat voor hen. Maar eerlijk, dit \"extreme\" is hoe iedereen zou moeten eten.",
+            "De meeste mensen leven al in een extreem, gewoon de verkeerde kant op. Ze noemen mijn gewoonten intens terwijl ze zaadoliën, suiker, granen en pillen eten alsof het normaal is.",
+            "<span class=\"strong-text\">Jarenlang was ik zoals zij.</span> Zelfs toen ik probeerde af te vallen of gezond te worden, en dat deed ik, meerdere keren, maar het was constant lijden. Altijd hongerig, altijd vechtend tegen voedsel. Omdat ik altijd de achterdeur open liet. Omdat ik de principes niet begreep:"
+          ],
+          "principlesList": [
+            "\"Nou... een beetje brood is oké\"",
+            "\"Gewoon een hapje hier en daar\"",
+            "\"Ik ben meestal schoon, gewoon niet helemaal\""
+          ],
+          "content2": [
+            "Maar dat <em>\"gewoon een beetje\"</em> is wat me vasthield. Want zolang je suiker en zetmeel je insuline nog laat pieken, zit je nog steeds in de verslaving cyclus, de piek, de crash, de honger. Keer op keer."
+          ],
+          "quote": "Het doet me denken aan praten met een alcoholist die zegt: \"Oh ik ben gestopt, ik drink nu gewoon een paar shots per dag.\"",
+          "content3": [
+            "Daar zat ik jarenlang vast. Maar zodra ik volledig van de rommel afging, toen werd ik eindelijk vrij.",
+            "<span class=\"strong-text\">Niet alleen mager. Helder.</span>",
+            "En met die helderheid kwam iets wat ik niet verwachtte: <span class=\"strong-text\">echte verzadiging.</span> Niet het soort dat komt van jezelf volproppen, maar het soort waarbij je gewoon... goed bent. Tevreden. Gebalanceerd. <span class=\"strong-text\">Niet de hele tijd hongerig.</span>",
+            "Vroeger vocht ik altijd tegen voedsel. Dacht altijd aan de volgende hap. Nu? Ik lijd niet. Ik ben niet hongerig. Ik leef en kom nog steeds niet aan.",
+            "<span class=\"strong-text\">Je lichaam wil nog steeds groeien.</span> Je hoeft het alleen maar te stoppen met vergiftigen en het te voeden voor waarvoor het gebouwd is.",
+            "Ze vertellen je dat zodra je 40 of 50 bereikt, alles bergafwaarts gaat. \"Je kunt geen spier meer opbouwen.\" \"Het is te laat.\" \"Focus gewoon op behouden.\"",
+            "<span class=\"strong-text\">DAT IS BULLSHIT!</span>",
+            "Ik heb in de afgelopen 18-24 maanden meer spier opgebouwd in mijn rug, armen en borst dan in de afgelopen 20 jaar."
+          ]
+        },
+        "rage": {
+          "title": "🔥 De Woede Die Het Ontstak",
+          "content": [
+            "<span class=\"strong-text\">Wat me er uiteindelijk toe bracht dit liedje te schrijven was geen theorie. Het was pijn.</span>",
+            "<span class=\"strong-text\">Mijn ouders zien wegkwijnen.</span>",
+            "Beiden in hun 70s. Mijn vader is zwaarlijvig, type 2 diabetes, overlevende van darmkanker. Mijn moeder gaat dezelfde kant op.",
+            "<span class=\"strong-text\">Tien pillen, drie keer per dag. Elk.</span>",
+            "Ze geloven dat het gewoon ouder worden is, denken nog steeds dat ik de extreme ben, maar ik ben degene die loopt, die beweegt, die leeft.",
+            "<span class=\"strong-text\">Mijn moeder is recent ongeveer 40 pond afgevallen, en niet omdat ik haar coachte, maar omdat ze begon op te letten. Beiden deden dat. Langzaam begonnen ze te luisteren naar wat ik zei, te kijken hoe ik leef, en zelf kleine veranderingen aan te brengen. Ik kreeg beiden aan het lopen in plaats van een blok rijden. Maar belangrijker, ze begonnen te kijken naar wat ze in hun mond stopten.</span> Niet perfect. Niet volledig. Maar het is een begin. En dat is alles. Gewoon realiseren dat <span class=\"strong-text\">voedsel de basis is - dat wat je eet belangrijker is dan al het andere - dat is al een enorme overwinning.</span> Of ze het helemaal volhouden of niet, tenminste zien ze het nu.",
+            "<span class=\"strong-text\">Maar de waarheid?</span> Het is nog steeds alsof je iemand uit een zinkend schip probeert te trekken die het verdrinken al heeft geaccepteerd.",
+            "<span class=\"strong-text\">Dat is wat uiteindelijk het vuur ontstak.</span> Omdat ik niet alleen boos ben voor mezelf. Ik ben boos voor iedereen die voorgelogen is.",
+            "Het zijn miljoenen mensen die verteld worden: <em>\"Dit is gewoon hoe ouder worden eruitziet.\"</em>",
+            "<span class=\"strong-text\">Nee. Dat is het niet.</span>",
+            "En daarom schreef ik het liedje. Niet omdat ik een plan had. Niet omdat ik aandacht wilde. Omdat ik verdomme boos was en geen andere plek had om het vuur te leggen."
+          ]
+        },
+        "whyDeposition": {
+          "title": "⚖️ Waarom Dit Liedje Geen Liedje Is, Maar Een Getuigenis",
+          "content": [
+            "<span class=\"strong-text\">Ik had dit over van alles kunnen maken.</span>",
+            "En waarschijnlijk zal ik dat doen.",
+            "Er is zoveel meer dat ik zie in deze wereld, in dit systeem, in mezelf - dat gezegd moet worden.",
+            "Maar dit koos mij.",
+            "<span class=\"strong-text\">Omdat ik niet alleen wetenschap citeer. Ik ben het resultaat ervan.</span>",
+            "Elke regel in dit liedje is iets wat ik heb geleefd. Elke claim is iets wat ik heb getest. Elke dokter die ik noem is iemand die letterlijk mijn leven veranderde.",
+            "<span class=\"strong-text\">Dit is geen entertainment. Dit is getuigenis.</span>"
+          ]
+        },
+        "whatsNext": {
+          "title": "🚀 Wat Nu",
+          "content": [
+            "<span class=\"strong-text\">Als je het tot hier hebt geschopt, stel je al de juiste vragen.</span>",
+            "Misschien worstelde je met dezelfde leugens waarin ik decennia lang geloofde. Misschien ben je moe van vechten tegen je eigen lichaam. Misschien kijk je naar iemand die je liefhebt wegkwijnen op pillen en vraag je je af of er een andere manier is.",
+            "<span class=\"strong-text\">Die is er.</span>",
+            "<span class=\"strong-text\">Begin met de dokters en boeken die ik noem en toon in de video.</span> Niet omdat ik het zeg, maar omdat ze mijn leven redden. Hun woorden werden mijn routekaart uit de kooi.",
+            "<span class=\"strong-text\">En hier is wat dit anders maakt dan elk ander transformatie verhaal dat je hebt gezien:</span>",
+            "<span class=\"strong-text\">Ik verkoop je niets. Geen programma's, geen supplementen, geen coaching, geen maaltijdplannen. Alleen de waarheid en de boeken die mijn leven veranderden.</span>",
+            "<span class=\"strong-text\">Elke andere site zoals deze eindigt met \"Schrijf je in voor mijn $297 programma\" of \"Koop mijn supplement stack.\" Ik vertel je om boeken te lezen van dokters die dit al jaren zeggen.</span>",
+            "<span class=\"strong-text\">Dat is het. Dat is het hele businessmodel. Koop wat boeken. Begin met leren. Begin met leven.</span>",
+            "<span class=\"strong-text\">Geen bullshit. Geen gimmicks. Geen winst uit jouw pijn.</span>",
+            "<span class=\"strong-text\">Het is echt en authentiek.</span>",
+            "<span class=\"strong-text\">Lees de boeken. Luister naar de podcasts. Zet vraagtekens bij alles wat je verteld is over voedsel, gezondheid en ouder worden.</span>",
+            "En onthoud: <span class=\"strong-text\">je lichaam wil nog steeds genezen.</span> Je hoeft het alleen maar te stoppen met vergiftigen en het de waarheid te voeden.",
+            "<span class=\"strong-text\">Herbezoek de bewijsstukken. Het bewijs is er allemaal.</span>",
+            "<span class=\"strong-text\">De foto's. De transformatie. De resultaten.</span>",
+            "<span class=\"strong-text\">Dit is geen theorie. Dit is bewijs.</span>"
+          ]
+        },
+        "closing": {
+          "title": "💖 Slotbericht",
+          "content": [
+            "<span class=\"strong-text\">Zelfs als dit nooit viraal gaat, nooit miljoenen bereikt, als het één echte impact maakt, dan is dat genoeg.</span>",
+            "Als één persoon deze video ziet en denkt: <em>\"Wacht... deze gast is in zijn 50s en deed dit?\"</em> en dan dieper gaat, en Lustig, Hyman, Bikman ontdekt, of zelfs begint met het lezen van de boeken die zij schreven...",
+            "Dan maakte het een verschil. Dan maakte ik niet alleen lawaai. <span class=\"strong-text\">Ik maakte verandering.</span>",
+            "En daarom was het zo makkelijk voor me om dit liedje zo te maken, omdat het niet geforceerd was. Het kwam uit iets echts.",
+            "<span class=\"strong-text\">En als het je hard raakt, als het meer resoneert dan je verwachtte, vooral voor degenen die deze waarheid al kennen... daarom. Omdat het niet uit een script kwam. Het kwam uit mij. Uit mijn hart. Uit levend vuur.</span>",
+            "<span class=\"strong-text\">Dit is niet zomaar een track. Het is een verdomde getuigenis van transformatie!</span>",
+            "<span class=\"strong-text\">De waarheid wacht op je. De enige vraag is: ben je klaar om 100% te gaan?</span>"
+          ],
+          "signature": [
+            "<em>IronRUST</em>",
+            "<em>Levend Bewijs Dat Het Nooit Te Laat Is</em>"
+          ]
+        }
+      }
+    },
+    "exhibits": {
+      "exhibitA": {
+        "title": "BEWIJS A: VOOR FOTO'S",
+        "subtitle": "45 Foto's - De Achteruitgang",
+        "photoLabel": "Voor Foto",
+        "ageLabel": "(Mijn Jongere Jaren)"
+      },
+      "exhibitB": {
+        "title": "BEWIJS B: NA FOTO'S",
+        "subtitle": "32 Foto's - Het Herstel",
+        "photoLabel": "Na Foto",
+        "ageLabel": "(Leeftijd 49-50)"
+      },
+      "exhibitC": {
+        "title": "BEWIJS C: DE VERBORGEN GENEZING",
+        "subtitle": "958 Foto's – Wat Ze Niet Willen Dat Je Ziet",
+        "label": {
+          "shop": "🛒 Hoe Ik Winkel",
+          "storeWalk": "📷 Supermarkt Rondleiding",
+          "meat": "🥩 Echt Vlees Dat Ik Koop",
+          "seafood": "🐟 Schone Zeevruchten Keuzes",
+          "cheese": "🧀 Kaas Die Ik Vertrouw",
+          "yogurt": "🥛 Beste Yoghurt Die Ik Vond",
+          "eggs": "🥚 Eieren Die Ik Altijd Eet",
+          "oils": "🛢️ Goede Oliën Die Ik Gebruik",
+          "butter": "🧈 Boter Boven Margarine",
+          "fruit": "🍎 Natuurlijk Fruit",
+          "berries": "🫐 Verse Bessen",
+          "nuts": "🥜 Noten & Zaden",
+          "avocado": "🥑 Avocado – Gezond Vet",
+          "steak": "🍖 Biefstuk",
+          "100steak": "🍖 100% Grasgevoed Biefstuk",
+          "liver": "🩸 Lever - Voedingsstof Krachtpatser",
+          "rawMilk": "🥛 Rauwe of Volle Melk",
+          "simpleMeal": "🍽️ Eenvoudige Huismaaltijd",
+          "pantry": "📦 Mijn Voorraadkast Essentials",
+          "grill": "🔥 Gegrilde Perfectie",
+          "breakfast": "🍳 Mijn Echte Ontbijt",
+          "hydration": "💧 Wat Ik Dagelijks Drink",
+          "cleanSnack": "🍗 Schone Snack (Zelfgemaakt)",
+          "homemade": "🏡 Thuis Gekookt",
+          "saturday": "🎯 Zaterdag Boodschappen",
+          "tcho": "🍫 85%+ Pure Chocolade"
+        },
+        "description": [
+          "Mensen vroegen altijd, \"Dus wat eet je?\" Dus begon ik alles te documenteren.",
+          "De genezing zat nooit in pillen of voorschriften. Het lag verborgen in het volle zicht - op je bord.",
+          "Dit is het: bijna twee jaar echte maaltijden. Geen filters. Geen giswerk. Alleen bewijs."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Disclaimer:</span> Ik ben niet geaffilieerd met enig van de merken getoond in deze foto's. Ik ontvang nul compensatie van hen. Dit zijn gewoon producten die ik toevallig gebruikte, gebaseerd op mijn eigen keuzes op dat moment. Geen sponsorships. Geen promoties. Alleen echt voedsel en volledige transparantie.",
+        "photoLabel": "Voedsel Foto"
+      },
+      "exhibitD": {
+        "title": "BEWIJS D: GIFTIG VOEDSEL",
+        "subtitle": "323 Foto's – Wat Ze Je Voedden Om Je Ziek Te Houden",
+        "label": {
+          "sugarDrinks": "🥤 Suikerhoudende Dranken",
+          "cereal": "🌾 Ontbijtgranen (Giftig)",
+          "processedMeat": "🥓 Verwerkt Vlees",
+          "candy": "🍬 Snoep & Zoetigheden",
+          "bakery": "🧁 Bakkerij Troep",
+          "chips": "🍟 Chips & Snacks",
+          "seedOils": "🛢️ Zaadoliën",
+          "frozen": "🥶 Bevroren Verwerkte Voedingsmiddelen",
+          "fastFood": "🍔 Fast Food Troep",
+          "veganFake": "🌱 Nep Veganistisch Vlees",
+          "fakeMeat": "🧪 Lab-Gekweekt of Nep Vlees",
+          "colorants": "🎨 Kunstmatige Kleurstoffen",
+          "additives": "⚠️ Conserveermiddelen & Additieven",
+          "bread": "🥖 Geraffineerd Brood",
+          "iceCream": "🍨 IJs met Maïssiroop",
+          "desserts": "🍰 Ultra-Zoete Nagerechten",
+          "pizza": "🍕 Winkel-Gekochte Pizza",
+          "instant": "⏱️ Instant Maaltijden",
+          "sauces": "🥫 Verborgen Suiker Sauzen",
+          "energyBars": "🧃 Proteïne/Energie Repen",
+          "sportsDrink": "🥵 Sportdranken",
+          "baby": "🍼 Suiker-Beladen Babyvoeding",
+          "marketing": "🧠 Misleidende Labels",
+          "cafe": "☕ Suikerige Café Dranken",
+          "lowFat": "📉 Vetarm Leugens",
+          "fakeYogurt": "🍓 Yoghurt Vol Suiker",
+          "gmo": "🌽 GMO Maïs-Gebaseerde Snacks",
+          "diet": "🧪 Dieetproducten (Nep Wetenschap)",
+          "supplements": "💊 Supplement Hype",
+          "microwave": "📡 Magnetron Troep",
+          "barbecueSauce": "🔥 BBQ Saus Geladen met Suiker"
+        },
+        "description": [
+          "De \"100%\" die ik noemde in het memorandum heeft verduidelijking nodig — en daarom maakte ik deze sectie. Het gaat niet om hongeren en lijden. Het gaat om begrijpen wat NIET te eten. Veel mensen proberen de \"juiste\" voedingsmiddelen toe te voegen terwijl ze nog steeds van de giftige behouden — en dat werkt nooit.<br><br>",
+          "Dit gaat niet om exact kopiëren wat ik eet. Het gaat om één ding: het verwijderen van het metabole gif dat je vasthoudt. Zolang je nog steeds geraffineerde koolhydraten, suiker, en ultra-verwerkte troep eet, hang je aan de haak. Je voedt nog steeds de verslaving. Je zit nog steeds vast in de insuline cyclus.",
+          "En denk niet dat het eten van een handvol bosbessen of wat \"antioxidanten\" erop gooien het uitbant. Je kunt alle bessen en chiazaad eten die je wilt — als je de giftige spullen niet verwijdert, maakt het niet uit. Niets verandert.",
+          "100% betekent dat je dit spul volledig wegsnijdt — zodat je lichaam eindelijk kan resetten, herstellen, en vrij breken.<br><br>Alleen nadat het gif weg is kan echt voedsel beginnen je te genezen.",
+          "Opmerking: Ik nam al deze foto's in één reis naar mijn lokale supermarkt. Ik dacht dat het misschien 15-20 minuten zou duren. Het werd meer dan een uur. Ik was vergeten dat deze gangpaden zelfs bestonden — omdat ik er nooit meer ga. Mijn gebruikelijke reis is een U-vorm: groenten, vlees, zuivel, klaar. Maar door het midden van de winkel lopen maakte het duidelijk — tenminste 80%, misschien 90%, is ultra-verwerkte, verslavende troep. Toen ik eenmaal begon, kon ik niet stoppen. Het was overal. Als ik alleen foto's had genomen van wat ik daadwerkelijk koop, zou het vijf minuten hebben geduurd."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">DISCLAIMER:</span> Deze sectie is gebaseerd op mijn persoonlijke ervaring, onderzoek, en gezondheidsreis. De voedingsmiddelen die hier getoond worden zijn producten die ik persoonlijk kies te vermijden — volledig — gebaseerd op wat ik heb geleerd en hoe ze mij beïnvloedden. Dit is geen medisch advies. Ik ben geen dokter. Ik vertel je niet wat je moet doen. Ik laat je zien wat ik uit mijn leven heb verwijderd — omdat het alles voor mij veranderde. De labels \"giftig\" en \"nooit\" reflecteren mijn persoonlijke positie over deze items. Het gaat niet om het aanvallen van specifieke merken. Het gaat om het blootleggen van patronen — ultra-verwerkte, geraffineerde, verslavende voedingsmiddelen die me ziek en vastgehouden hielden. Wat je met die informatie doet is volledig aan jou.",
+        "photoLabel": "Giftig Voedsel",
+        "warningLabel": "☢️  GIFTIG 🚫 NOOIT"
+      }
+    },
+    "transcript": {
+      "title": "DE GENEZING DIE ZE VERBORGEN HIELDEN",
+      "subtitle": "Volledige Getuigenis Transcript",
+      "description": "Ongefilterd. Ongecensureerd. Volledige teksten van \"De Genezing Die Ze Verborgen Hielden - Word Verdomme Wakker!\"",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Disclaimer:</span> Elk bedrijf of product genoemd in deze teksten wordt puur gebruikt als voorbeeld van bredere industrie patronen. Niets hier is bedoeld om één merk of entiteit uit te lichten. Dit is een protest tegen systematische misleiding - geen persoonlijke aanval.",
+      "sections": {
+        "doctorsCut": "Doctor's Cut - Openingsverklaring",
+        "primaryEvidence": "Primair Bewijs - De Misleiding",
+        "declaration": "Verklaring van Verzet",
+        "cancerTestimony": "Kanker Getuigenis - Metabole Waarheid",
+        "politicalChallenge": "Politieke Uitdaging - MAHA Verantwoording",
+        "finalDeclaration": "Finale Oorlogsverklaring",
+        "closingStatement": "Sluitende Verklaring",
+        "extendedEvidence": "Uitgebreid Bewijs - De Graan Misleiding",
+        "systemicCorruption": "Systematische Corruptie - Het Businessmodel",
+        "callToAwakening": "Oproep Tot Ontwaken",
+        "finalEvidence": "Finaal Bewijs - Echt Voedsel Vrijspraak"
+      },
+      "lyrics": {
+        "doctorsCut": "Yeah,\n\nDIT IS GEEN LIEDJE HET IS EEN VERDOMDE GETUIGENIS!\nVoor elk leven vernietigd door nep voedsel, nep wetenschap, en omgekochte artsen.\nDit is voor degenen die ze ziek probeerden te houden...\nWe zijn verdomme wakker en we komen snel.",
+        "primaryEvidence": "Ze voedden ons leugens van de wieg tot de eerste hulp,\nSuikerbommen in je cornflakes zoete dood in een pot.\n\"Een calorie is een calorie\" ja, vertel dat aan de wetenschap,\nTerwijl ze miljard dollar tronen bouwden op metabole geweld.\n\nLustig brak het eerst \"Die shit is pure gif.\"\nFructose raakt de lever als een bourbon druppel, zonder waarschuwing.\n\"Ren het er gewoon af,\" zeiden ze dus je dronk het, geloofde het.\nNu ben je diabetisch, depressief, en verslagen.\n\nHyman hees de vlag \"voedsel doodt ons stiekem,\"\nTerwijl Kellogg rijk werd door gif gezond te laten lijken.\nBikman gooide de waarheid insuline is de geest in de kamer,\nMaar je dokter zit vast in '92, krabbelt ondergang.",
+        "declaration": "Ik ben niet bang om te schreeuwen het is een misdaad\nZe innen cheques terwijl ze je geest vergiftigen!\nDit is geen pech dit is gemanipuleerde ziekte!\nWe zijn verdomme wakker nu hoor ons schreeuwen!\n\nIk ben niet bang om de strijd aan te gaan\nTegen het systeem dat elke verdomde nacht kanker voedt!\nWe zijn je vee niet we zijn je schapen niet.\nWe zijn klaar met je leugens nu rennen we door de straten.",
+        "cancerTestimony": "Seyfried liet de bom vallen kanker is geen lot.\nHet is een metabole ineenstorting die jij hielp orkestreren.\nJe bombardeerde onze cellen met suiker, doodde de mitochondria schoon,\nDan gaf je onze genen de schuld nee, fuck die routine.\n\nGlucose. Glutamine. Dat is kankers high-octane.\nLaat het beest verhongeren. Knip het koord door. Laat de vlam vallen.\nJe verkoopt chemo als Skittles en noemt het zorg,\nTerwijl echte genezing rot, begraven, kaal gestript.\n\nVasten doodt tumoren feiten, het is bewezen.\nZeg dat in de boardroom zie Big Pharma roken.\nZe willen liever dat je lijdt dan een dag vast,\nWant genezen mensen laten hen niet betalen.",
+        "politicalChallenge": "Nu heeft RFK de stoel, de mic, het stuur\nTrump gaf hem macht dus wat is de echte deal?\nJe beloofde de zuivering, de MAHA revolutie\nMaar waar is de gerechtigheid, niet alleen oplossing?\n\nNoemde Red 40 \"gif\" ja, dus zwaai de bijl!\nStop persconferenties en begin feiten te droppen.\nBobby, word geen geest in een pak en das\nWe stemden voor oorlog niet meer compromis leugens.",
+        "finalDeclaration": "We zijn niet bang om de lucifer aan te steken!\nOnthul de fraude verbrand de batch!\nLustig, Bikman, Hyman, Means\nWaarheids krijgers knielen niet voor koninginnen of koningen!\n\nWe zijn niet bang om de keten te breken\nMetabole krijgers geboren uit pijn!\nKanker. Diabetes. ADHD.\nElke verdomde leugen die ze verkochten we breken vrij!",
+        "closingStatement": "Ze wilden nooit dat je gezond was ze wilden dat je zwak was.\nZiek, verslaafd, verdoofd, en te moe om te spreken.\nMaar we zien het nu. Elke verdomde zet.\nEn we gaan niet terug we breken door.\n\nLaten we verdomme gaan!",
+        "extendedEvidence": "Ze noemden het \"volkoren,\" maar het is een verdomde truc,\nStrip de vezels, laat het bloed pieken zie je systeem ziek worden.\nMeel is geen voedsel het is zetmeel in vermomming,\nWordt zo snel suiker, het zal je ogen laten uitvallen.\n\nMark Hyman brak het neer \"Suiker en zetmeel, zelfde weg,\"\nLeidend recht naar insuline hel en een diabetische code.\nHet is niet alleen cake het is je boterham, je toast,\nJe denkt dat het gezond voedsel is? Nee, het is de metabole geest.\n\nLustig toonde de wetenschap geraffineerde granen ontbranden,\nMitochondria stikken, ontsteking neemt de vlucht.\nHet is niet \"een calorie is een calorie,\" dat is een verdomde oplichting,\nWitte meel slaat harder dan suiker, draagt kanker mee.\n\nVoel je je moe? Wazig? Kan de buik niet kwijt?\nDat is geen leeftijd, dat is verwerkt voedsel in je darmen.\nMeel is gewoon suiker met een gezond gezicht,\nKaapt je honger, houdt je op je plaats.",
+        "systemicCorruption": "Calley & Casey Means zeiden het recht geen terugtrekking,\n\"Dokters profiteren als je ziek bent, niet als je eet.\"\nZe lobbieden schoollunches met fluorescerende troep,\nDan vertelden ze ons arme mensen \"kunnen zich geen\" echte snack veroorloven.\n\nMaar nu verkopen ze supplementen, wat is de deal?\nVecht je het systeem of maak je gewoon je maaltijd?\nBig Food verkoopt zaadolie modder en zegt het is \"gebalanceerd en slim,\"\nTerwijl onze kinderen jong de puberteit raken, en families uit elkaar vallen.\n\nHet is systematisch, het is gemanipuleerd, het is een verdomde aanval,\nEn je vraagt je nog steeds af waarom je niet kunt terugkomen?\nLaten we terugkomen!",
+        "callToAwakening": "Voel je je gebroken? Je bent het niet. Je bent verraden.\nDoor miljardairs die god spelen in een lab vol messen.\nDoor gekochte voedselpiramides en verdraaide beleid,\nDoor witte jassen met sponsors ze wierven je gezondheid aan.\n\nDit gaat niet over diëten dit is oorlog voor je wil,\nWaar nep voedsel langzaam doodt en stilte kan doden.\nMaar we breken die stilte, met waarheid in onze aderen,\nGeen zetmeel vallen meer, geen insuline ketenen meer.",
+        "finalEvidence": "Ze maakten je moeder bang om je eieren te voeren,\nZeiden cholesterol doodt maar ze breken je benen.\nStatines voor ontbijt, Ozempic voor het leven,\nNep oplossingen terwijl ze het mes slijpen.\n\nMaar de waarheid is nu uit dooiers zijn koningen,\nNatuurs multivitamine, verpakt met vleugels.\nCholine voor de hersenen, eiwit voor het vuur,\nDie dooier brandstoffen krijgers, geen corporate leugenaars.\n\nZe demoniseerden vlees, duwden planten in een doos,\nMaar die soja oliën doden terwijl ze aandelen op een rij zetten.\nBen Bikman zei het wees niet bang voor vet,\nWees bang voor die verdomde insuline die de knuppel zwaait.\n\n100% grasgevoed dat is de code,\nWaar koeien vrij rondlopen, en voedingsstoffen exploderen.\nGeen feedlot gif opgepompt met graan,\nMaar ijzer, zink, B12 in elke ader.\n\nEiwit bouwt spier het is leven, het is reparatie,\nMaar ze vertellen je kinderen rood vlees is een nachtmerrie?\nNee!... dat is hersenspoeling op een bord,\nTerwijl 1 op de 3 kinderen nu chronisch gewicht draagt.\n\nWe hebben steak nodig. We hebben kracht nodig. We hebben waarheid op een vork nodig,\nGeen roze goedje en zaadolie geperst in het donker.\nRood vlees was niet de schurk het was de genezing,\nVoor kracht, voor focus, voor een pure toekomst.\n\nDus bak die eieren, schroei die ribeye,\nVoed je kinderen sterk, laat de bullshit niet vliegen.\nWant terwijl zij bedrog-doordrenkte cornflakes pushen,\nClaimen wij onze gezondheid terug.\n\nGa nu de cyclus breken en geef de verdomde eieren door.\nWant ik heb het gedaan en jij wordt de volgende!"
+      }
+    },
+    "ui": {
+      "navigation": {
+        "first": "⏮ Eerste",
+        "previous": "◀ Vorige",
+        "next": "Volgende ▶",
+        "last": "Laatste ⏭",
+        "page": "Pagina",
+        "of": "van",
+        "photos": "Foto's",
+        "subtitleNote": "Wat Ze Niet Willen Dat Je Ziet"
+      },
+      "modal": {
+        "close": "×",
+        "prevArrow": "◀",
+        "nextArrow": "▶"
+      },
+      "buttons": {
+        "backToMain": "◀ Terug naar Main"
+      }
+    }
+  }
+}

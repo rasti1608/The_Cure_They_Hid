@@ -1,0 +1,420 @@
+{
+	"language": {
+	  "code": "it",
+	  "name": "Italiano",
+	  "emoji": "🇮🇹",
+	  "image": "it.png",
+	  "order": 6
+	},
+  "content": {
+    "site": {
+      "title": "La Cura Che Hanno Nascosto",
+      "subtitle": "\"Questa non è una canzone, è una fottuta deposizione\"",
+      "description": "Questo non è intrattenimento. Questa è testimonianza. Queste sono prove.",
+      "copyright": "© TheCureTheyHid.com, 2025"
+    },
+    "nav": {
+      "backToMain": "← TORNA ALL'INIZIO"
+    },
+    "toxicDefinition": {
+      "title": "☢️ TOSSICO: Perché Uso Questa Parola",
+      "content": [
+        "Questi cibi contengono composti che:",
+        "• Fanno impennare l'insulina ripetutamente (<strong>veleno metabolico</strong>)",
+        "• Creano cambiamenti chimici nel cervello che causano dipendenza", 
+        "• Guidano l'infiammazione cronica",
+        "• Disturbano l'equilibrio ormonale",
+        "• Nutrono le cellule cancerogene",
+        "",
+        "Questa non è iperbole — è <strong>biochimica</strong>.",
+        "",
+        "Questi cibi non sono solo vuoti — sono ingegnerizzati. Gira l'etichetta e sembra un <strong>set di chimica</strong>: Alginato di sodio, maltodestrina, mono- e digliceridi, propionato di calcio, TBHQ, biossido di titanio, carragenina, aroma artificiale di burro, \"aromi naturali\" — qualunque cosa significhi. Perché mangereste questo? Dove cresce in natura?",
+        "",
+        "Il vostro corpo tratta queste cose come tossine:",
+        "• Il vostro fegato fa gli straordinari per processarle",
+        "• Le vostre cellule assorbono lo stress", 
+        "• Il vostro metabolismo gradualmente si rompe",
+        "",
+        "<strong>Questi cibi ultra-processati sono i motori primari delle epidemie di malattie croniche moderne</strong>: <span style=\"color: #e74c3c;\">Diabete tipo 2, ADHD, Alzheimer, malattie cardiovascolari, e tassi di cancro</span> che sono esplosi negli ultimi 50 anni — e ora stanno colpendo generazioni sempre più giovani — e ora? <strong>ORA STANNO PRENDENDO DI MIRA I NOSTRI BAMBINI!</strong> Queste malattie esistevano prima, ma mai a questi livelli catastrofici.",
+        "",
+        "Ecco perché li chiamo <span style=\"color: #e74c3c;\"><strong>TOSSICI</strong></span>. Perché è esattamente quello che sono — ed esattamente quello che fanno."
+      ]
+    },
+    "home": {
+      "videoSection": {
+        "title": "Documentazione di Supporto",
+        "description": "La deposizione completa che spiega come questa trasformazione è stata raggiunta e perché è importante.",
+        "buttonText": "📋 LEGGI IL MEMORANDUM"
+      },
+      "exhibits": {
+        "title": "Prove Documentali",
+        "exhibitA": {
+          "title": "PROVA A: PRIMA",
+          "subtitle": "IL DECLINO<br>~45 FOTO"
+        },
+        "exhibitB": {
+          "title": "PROVA B: DOPO", 
+          "subtitle": "LA GUARIGIONE<br>~32 FOTO"
+        },
+        "exhibitC": {
+          "title": "PROVA C: PROVE ALIMENTARI",
+          "subtitle": "LA CURA NASCOSTA<br>~958 FOTO"
+        },
+        "exhibitD": {
+          "title": "PROVA D: MAI MANGIARE",
+          "subtitle": "LA BUGIA CHE VI HANNO FATTO MANGIARE<br>~323 FOTO - ☢️ <span class=\"toxic-link\">TOSSICI</span> CIBI"
+        },
+        "note": "Queste prove supportano la deposizione e documentano visivamente la trasformazione ottenuta seguendo i principi descritti nel memorandum."
+      },
+      "transcript": {
+        "title": "LEGGI LA TRASCRIZIONE COMPLETA DELLA DEPOSIZIONE",
+        "description": "Senza filtri. Senza censure. Testo completo di \"La Cura Che Hanno Nascosto - Svegliatevi Cazzo!\"",
+        "buttonText": "📄 VEDI TRASCRIZIONE"
+      },
+"feedback": {
+  "title": "FEEDBACK",
+  "text": "Pensi che sia fantastico? Pensi che sia una stronzata? Comunque sia - voglio sentirlo.<br>📧 <a href=\"mailto:IronRUST@TheCureTheyHid.com\" style=\"color: #e67e22; text-decoration: none;\"><strong>IronRUST@TheCureTheyHid.com</strong></a><br>𝕏 <a href=\"https://x.com/IronRUST_X\" target=\"_blank\" style=\"color: #e67e22; text-decoration: none;\"><strong>@IronRUST_X</strong></a>"
+}
+    },
+    "memorandum": {
+      "title": "LA CURA CHE HANNO NASCOSTO",
+      "subtitle": "Una Deposizione Vivente",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Disclaimer:</span> Per essere chiaro, non ho alcuna affiliazione con nessuno degli autori o editori menzionati. Non sono pagato, sponsorizzato, o collegato in alcun modo. Questi sono semplicemente i libri che hanno fatto clic con me. Avevano senso. Mi hanno aiutato a riprogrammare come vedo il cibo, la salute e la verità. Non li sto promuovendo, sto solo condividendo quello che ha funzionato, perché ha cambiato tutto per me.",
+      "sections": {
+        "whatThis": {
+          "title": "Cos'è Questo Documento",
+          "content": [
+            "Questa non è una tipica storia \"dietro le quinte\". Questo è il contesto per chiunque abbia visto il video e pensato: <span class=\"strong-text\">\"Chi è questo tipo, e da dove è uscito fuori?\"</span>",
+            "Quello che avete sentito non era solo una canzone su salute e nutrizione. <span class=\"strong-text\">Era una deposizione di esperienza vissuta</span>, la verità guadagnata attraverso trasformazione vissuta e non solo ricerca, ma incarnazione. Ogni riga veniva da conoscenza vissuta, non da Google. Ogni affermazione è stata testata nel mio corpo, non in un laboratorio.",
+            "Se siete qui, probabilmente volete conoscere la storia vera. Eccola."
+          ]
+        },
+        "truthBehind": {
+          "title": "🔍 La Verità Dietro la Canzone",
+          "content": [
+            "<span class=\"strong-text\">Questa canzone non era pianificata.</span>",
+            "Quando ho iniziato la mia trasformazione circa 2 anni fa, la musica non era nemmeno nel mio radar. Non sapevo di poter creare qualcosa del genere. La canzone è venuta dopo, molto dopo, quando finalmente ho avuto qualcosa di reale da dire e ho scoperto di avere un modo per dirlo.",
+            "<span class=\"strong-text\">Ogni nome che menziono nella canzone? Ho vissuto con le loro voci per anni.</span>",
+            "Non ho fatto ricerche su questi dottori per citarli. Ho letto i loro libri, assorbito i loro podcast, e lasciato che la loro saggezza rimodellasse il mio modo di pensare su cibo, salute e verità. E ce ne potrebbero essere molti altri da elencare, ma questi sono la pietra angolare della mia trasformazione."
+          ],
+          "booksIntro": "I libri chiave che hanno plasmato la mia trasformazione (tutti letti molto prima che l'idea di una canzone mi passasse per la mente):",
+          "books": [
+            "<span class=\"strong-text\">Metabolical</span> - Dr. Robert Lustig",
+            "<span class=\"strong-text\">Young Forever</span> - Dr. Mark Hyman",
+            "<span class=\"strong-text\">Why We Get Sick</span> - Dr. Ben Bikman",
+            "<span class=\"strong-text\">Good Energy</span> - Casey Means"
+          ],
+          "note": "Sarò onesto, non ho letto Cancer as a Metabolic Disease del Dr. Thomas Seyfried, anche se ho assorbito ore delle sue interviste e capisco il suo approccio.",
+          "conclusion": [
+            "<span class=\"strong-text\">Ho ascoltato probabilmente centinaia di ore di tutti questi grandi guerrieri.</span>",
+            "Quindi quando mi sono finalmente seduto a scrivere, le parole non venivano dalla ricerca. Venivano <span class=\"strong-text\">da dentro di me. Dall'immersione. Dalla verità vissuta.</span>"
+          ]
+        },
+        "howItBegan": {
+          "title": "🔥 Ecco come è iniziato tutto, il momento che ha cambiato tutto:",
+          "content": [
+            "Tutto è iniziato con un momento. Un podcast che mi ha fermato di colpo.",
+            "Il Dr. Mark Hyman era ospite a <em>Tucker Carlson Tonight</em> (Stagione 3, Episodio 29), che è andato in onda su Fox Nation verso marzo 2023.",
+            "Ha guardato Tucker negli occhi e ha detto qualcosa tipo:",
+            "<em>\"Sapete qual è il fattore numero uno del cancro?\"</em><br><em>\"Lo zucchero.\"</em>",
+            "E quello era tutto.<br>Quel singolo momento ha incrinato tutto.<br>Non lo dimenticherò mai.",
+            "Ha continuato spiegando che <span class=\"strong-text\">i carboidrati raffinati, gli amidi, la farina, i cereali processati non sono diversi dallo zucchero.</span> Infatti, spesso peggio. <span class=\"strong-text\">Per il vostro corpo, è tutto zucchero.</span>",
+            "Lì mi ha colpito.<br>Pensavo che evitare il pane fosse per apparire bene.<br>Improvvisamente ho capito, questo non riguarda la vanità.<br>Questo riguarda la sopravvivenza.<br>Questo riguarda le malattie croniche che esplodono ovunque.<br>Questo riguarda il cancro.",
+            "Quella singola intervista mi ha portato a Young Forever, dove Hyman lo ripete ancora e ancora:",
+            "\"L'amido è zucchero. L'amido è zucchero. La farina è zucchero.\"",
+            "Si ferma persino nel libro per scusarsi di dirlo così spesso, ma poi spiega che è troppo importante per non dirlo.<br>E ha ragione.<br>Ho riascoltato quei capitoli ancora e ancora. Era come se qualcuno avesse finalmente spaccato il mio cranio e versato dentro la verità.",
+            "Ma c'era un'altra frase che ha colpito altrettanto forte: \"Il cibo non è come una medicina. Il cibo È medicina.\"",
+            "Lì tutto ha fatto clic. Questo non riguarda fare la dieta. Questo riguarda guarire. Questo riguarda usare il cibo come la medicina che doveva sempre essere.",
+            "Ma quello era solo l'inizio.",
+            "Sono diventato ossessionato. Ho iniziato a scavare più a fondo in un mondo di cui non sapevo nemmeno esistesse.",
+            "Questo mi ha portato al Dr. Lustig e al suo libro Metabolical, che ha esposto due verità enormi:",
+            "Il cibo non influenza solo il peso, ma guida quasi ogni malattia cronica.",
+            "Ci hanno mentito. Sistematicamente. Dall'industria alimentare, dalle corporazioni, persino da parti del sistema medico.",
+            "Non sono solo scelte sbagliate. È confusione ingegnerizzata. Design che crea dipendenza. Profitto sopra la verità.",
+            "Poi è arrivato Ben Bikman, la prima persona che mi ha davvero insegnato cos'è l'insulina.<br>Cosa fa.<br>Perché è importante.<br>E come controllare l'insulina è la chiave di tutto.<br>Non c'è nessuno in tutto l'universo migliore su questo argomento e una volta che lo capisci, niente sembra più lo stesso.",
+            "Thomas Seyfried mi ha mostrato cos'è veramente il cancro - non il mistero che ci hanno raccontato, ma un collasso metabolico.<br>E Good Energy di Casey Means ha aggiunto un'altra prospettiva sulla comprensione della salute metabolica.",
+            "Ogni libro.<br>Ogni dottore.<br>Ogni verità.<br>Non era solo imparare, era deprogrammare.",
+            "Ho ascoltato molte altre voci brillanti in questo spazio, ma questi sono i pensatori fondamentali che hanno ribaltato tutto il mio mondo.",
+            "Lustig. Hyman. Bikman.<br>Non negoziabile.",
+            "Anche Seyfried appartiene lì, semplicemente perché il cancro non è solo sfortuna. È metabolico.",
+            "Ce ne sono altri, e potrei nominarne di più. Ma questi sono quelli che hanno costruito le fondamenta su cui ora sto."
+          ]
+        },
+        "transformation": {
+          "title": "💪 La Trasformazione",
+          "content": [
+            "<span class=\"strong-text\">Compirò 51 anni ad agosto. Questa trasformazione non è avvenuta nei miei 20 o 30 anni, ma piuttosto è avvenuta verso la fine dei 40.</span>",
+            "<span class=\"strong-text\">Le foto parlano da sole:</span>"
+          ],
+          "bulletPoints": [
+            "<span class=\"strong-text\">Prima:</span> Per tutta la mia vita",
+            "<span class=\"strong-text\">Dopo:</span> 49+"
+          ],
+          "content2": [
+            "<span class=\"strong-text\">Queste sono foto vere. Non modificate. Niente filtri, niente Photoshop. Questo sono io.</span>",
+            "<span class=\"strong-text\">La trasformazione ha richiesto meno di un anno.</span>"
+          ],
+          "noBulletPoints": [
+            "Niente steroidi",
+            "Niente polveri", 
+            "Niente integratori",
+            "Niente programmi a pagamento",
+            "Niente \"biohack\""
+          ],
+          "content3": [
+            "<span class=\"strong-text\">Solo cibo vero, cucinato a casa e i principi che questi dottori insegnano da anni.</span>",
+            "<span class=\"strong-text\">Questa è la prima volta nella mia vita che ho addominali visibili.</span>",
+            "Non la prima volta dall'università, non il meglio che sia mai apparso, ma la <span class=\"strong-text\">prima. Mai.</span>",
+            "E ho più di 50 anni.",
+            "Ma non si trattava di inseguire una tartaruga. Quello era solo l'effetto collaterale. Quello che è cambiato è stata la mia energia, la mia mente, il mio rapporto con il cibo, la mia comprensione della verità.",
+            "<span class=\"strong-text\">Questo non è stato un cambiamento cosmetico. È stata una rinascita metabolica.</span>"
+          ]
+        },
+        "foodLies": {
+          "title": "🍎 Le Bugie del Cibo e la Vera Soluzione",
+          "content": [
+            "<span class=\"strong-text\">Ecco quello che ho imparato: Devi andare al 100%.</span>",
+            "Questo è quello che nessuno ti dice. La gente dice che vado agli estremi, e forse per loro sì. Ma onestamente, questo \"estremo\" è come tutti dovrebbero mangiare.",
+            "La maggior parte delle persone vive già in un estremo, solo nella direzione sbagliata. Chiamano le mie abitudini intense mentre mangiano oli di semi, zucchero, cereali e pillole come se fosse normale.",
+            "<span class=\"strong-text\">Per anni, ero come loro.</span> Anche quando cercavo di perdere peso o essere in salute, e l'ho fatto, più volte, ma era sofferenza costante. Sempre affamato, sempre in battaglia con il cibo. Perché lasciavo sempre la porta sul retro aperta. Perché non capivo i principi:"
+          ],
+          "principlesList": [
+            "\"Beh... un po' di pane va bene\"",
+            "\"Solo un boccone qua e là\"",
+            "\"Sono per lo più pulito, solo non completamente\""
+          ],
+          "content2": [
+            "Ma quel <em>\"solo un po'\"</em> è quello che mi teneva bloccato. Perché finché lasci ancora che zucchero e amido facciano salire la tua insulina, sei ancora nel ciclo di dipendenza - la salita, la caduta, la fame. Ancora e ancora."
+          ],
+          "quote": "Mi ricorda parlare con un alcolista che dice: \"Oh ho smesso, ora prendo solo qualche drink al giorno.\"",
+          "content3": [
+            "Lì sono rimasto bloccato per anni. Ma una volta che me ne sono andato completamente da quella spazzatura, è lì che finalmente mi sono liberato.",
+            "<span class=\"strong-text\">Non solo magro. Chiaro.</span>",
+            "E con quella chiarezza è arrivato qualcosa che non mi aspettavo mai: <span class=\"strong-text\">vera sazietà.</span> Non il tipo che viene dal riempirsi, ma il tipo dove sei semplicemente... bene. Soddisfatto. Bilanciato. <span class=\"strong-text\">Non affamato tutto il tempo.</span>",
+            "Prima, stavo sempre combattendo con il cibo. Sempre pensando al prossimo boccone. Ora? Non sto soffrendo. Non sto morendo di fame. Sto vivendo e ancora non prendo peso.",
+            "<span class=\"strong-text\">Il tuo corpo vuole ancora crescere.</span> Devi solo smettere di avvelenarlo e iniziare a nutrirlo per quello per cui è veramente fatto.",
+            "Ti dicono che una volta raggiunti i 40 o 50, è tutto in discesa. \"Non puoi più guadagnare muscolo.\" \"È troppo tardi.\" \"Concentrati solo sul mantenere.\"",
+            "<span class=\"strong-text\">QUESTA È MERDA!</span>",
+            "Ho costruito più muscolo nella mia schiena, braccia e petto negli ultimi 18-24 mesi che negli ultimi 20 anni."
+          ]
+        },
+        "rage": {
+          "title": "🔥 La Rabbia Che L'ha Scatenata",
+          "content": [
+            "<span class=\"strong-text\">Quello che finalmente mi ha fatto scrivere questa canzone non era teoria. Era dolore.</span>",
+            "<span class=\"strong-text\">Vedere i miei genitori svanire.</span>",
+            "Entrambi sui 70. Mio padre è in sovrappeso, diabete tipo 2, sopravvissuto al cancro al colon. Mia madre stava andando per la stessa strada.",
+            "<span class=\"strong-text\">Dieci pillole, tre volte al giorno. Ognuno.</span>",
+            "Credono che sia solo invecchiare, pensano ancora che io sia quello estremo, ma sono io quello che cammina, che si muove, che vive.",
+            "<span class=\"strong-text\">Mia madre ha perso circa 40 libbre recentemente, e non perché l'abbia allenata, ma perché ha iniziato a fare attenzione. Entrambi l'hanno fatto. Lentamente, hanno iniziato ad ascoltare quello che dico, vedere come vivo, e fare i loro piccoli cambiamenti. Li ho fatti camminare entrambi invece di guidare per un isolato. Ma più importante, hanno iniziato a guardare quello che si mettevano in bocca.</span> Non perfettamente. Non completamente. Ma sta iniziando. E questo è tutto. Solo rendersi conto che <span class=\"strong-text\">il cibo è la fondazione - che quello che mangi conta più di qualsiasi altra cosa - è già una vittoria enorme.</span> Che lo seguano completamente o no, almeno ora lo vedono.",
+            "<span class=\"strong-text\">Ma la verità?</span> È ancora come cercare di tirare qualcuno fuori da una barca che affonda che ha già accettato di annegare.",
+            "<span class=\"strong-text\">Quello ha finalmente acceso il fuoco.</span> Perché non sono solo arrabbiato per me. Sono arrabbiato per tutti a cui hanno mentito.",
+            "Sono milioni di persone a cui viene detto: <em>\"Ecco come appare invecchiare.\"</em>",
+            "<span class=\"strong-text\">No. Non è così.</span>",
+            "E per questo ho scritto la canzone. Non perché avevo un piano. Non perché volevo attenzione. Perché ero fottutamente furioso e non avevo altro posto dove mettere il fuoco."
+          ]
+        },
+        "whyDeposition": {
+          "title": "⚖️ Perché Questa Canzone Non È una Canzone, Ma È una Deposizione",
+          "content": [
+            "<span class=\"strong-text\">Avrei potuto fare questo su qualsiasi cosa.</span>",
+            "E molto probabilmente, lo farò.",
+            "C'è così tanto di più che vedo in questo mondo, in questo sistema, in me stesso - che ha bisogno di essere detto.",
+            "Ma questo mi ha scelto.",
+            "<span class=\"strong-text\">Perché non sto solo citando la scienza. Sono il suo risultato.</span>",
+            "Ogni riga in questa canzone è qualcosa che ho vissuto. Ogni affermazione è qualcosa che ho testato. Ogni dottore che menziono è qualcuno che ha letteralmente cambiato la mia vita.",
+            "<span class=\"strong-text\">Questo non è intrattenimento. È testimonianza.</span>"
+          ]
+        },
+        "whatsNext": {
+          "title": "🚀 Cosa Succede Dopo",
+          "content": [
+            "<span class=\"strong-text\">Se siete arrivati fin qui, state già facendo le domande giuste.</span>",
+            "Forse avete lottato con le stesse bugie in cui ho creduto per decenni. Forse siete stanchi di combattere contro il vostro stesso corpo. Forse state guardando qualcuno che amate svanire con le pillole e vi chiedete se c'è un altro modo.",
+            "<span class=\"strong-text\">C'è.</span>",
+            "<span class=\"strong-text\">Iniziate con i dottori e i libri che menziono e mostro nel video.</span> Non perché ve lo dico io, ma perché hanno salvato la mia vita. Le loro parole sono diventate la mia roadmap per uscire dalla gabbia.",
+            "<span class=\"strong-text\">E questo è quello che rende questo diverso da ogni altra storia di trasformazione che abbiate visto:</span>",
+            "<span class=\"strong-text\">Non vi sto vendendo niente. Niente programmi, niente integratori, niente coaching, niente piani alimentari. Solo la verità e i libri che hanno cambiato la mia vita.</span>",
+            "<span class=\"strong-text\">Ogni altro sito come questo finisce con \"Iscriviti al mio programma da 297$\" o \"Compra il mio pacchetto di integratori.\" Vi sto dicendo di andare a leggere libri di dottori che lo dicono da anni.</span>",
+            "<span class=\"strong-text\">Questo è tutto. Questo è tutto il modello di business. Comprate qualche libro. Iniziate a imparare. Iniziate a vivere.</span>",
+            "<span class=\"strong-text\">Niente stronzate. Niente trucchi. Niente profitto dal vostro dolore.</span>",
+            "<span class=\"strong-text\">È vero e autentico.</span>",
+            "<span class=\"strong-text\">Leggete i libri. Ascoltate i podcast. Mettete in discussione tutto quello che vi hanno detto su cibo, salute e invecchiamento.</span>",
+            "E ricordate: <span class=\"strong-text\">il vostro corpo vuole ancora guarire.</span> Dovete solo smettere di avvelenarlo e iniziare a nutrirlo con la verità.",
+            "<span class=\"strong-text\">Revisitate le prove. La prova è tutta lì.</span>",
+            "<span class=\"strong-text\">Le foto. La trasformazione. I risultati.</span>",
+            "<span class=\"strong-text\">Questa non è teoria. Questa è evidenza.</span>"
+          ]
+        },
+        "closing": {
+          "title": "💖 Messaggio di Chiusura",
+          "content": [
+            "<span class=\"strong-text\">Anche se questo non diventa mai virale, non raggiunge mai milioni, se fa un impatto reale, è abbastanza.</span>",
+            "Se una persona vede questo video e pensa: <em>\"Aspetta... questo tipo ha più di 50 e ha fatto questo?\"</em> e poi va più a fondo, e scopre Lustig, Hyman, Bikman, o anche inizia a leggere i libri che hanno scritto...",
+            "Allora ha fatto la differenza. Allora non ho solo fatto rumore. <span class=\"strong-text\">Ho fatto cambiamento.</span>",
+            "E per questo è stato così facile per me creare questa canzone in questo modo, perché non era forzata. Veniva da qualcosa di vero.",
+            "<span class=\"strong-text\">E se vi colpisce forte, se risuona più di quanto vi aspettavate, specialmente per quelli che già conoscono questa verità... ecco perché. Perché non veniva da un copione. Veniva da me. Dal mio cuore. Dal fuoco vissuto.</span>",
+            "<span class=\"strong-text\">Questa non è solo una traccia. È una FOTTUTA DEPOSIZIONE di trasformazione!</span>",
+            "<span class=\"strong-text\">La verità vi sta aspettando. L'unica domanda è: siete pronti ad andare al 100%?</span>"
+          ],
+          "signature": [
+            "<em>IronRUST</em>",
+            "<em>Prova Vivente Che Non È Mai Troppo Tardi</em>"
+          ]
+        }
+      }
+    },
+    "exhibits": {
+      "exhibitA": {
+        "title": "PROVA A: FOTO PRIMA",
+        "subtitle": "45 Foto - Il Declino",
+        "photoLabel": "Foto Prima",
+        "ageLabel": "(I Miei Anni Giovani)"
+      },
+      "exhibitB": {
+        "title": "PROVA B: FOTO DOPO", 
+        "subtitle": "32 Foto - La Guarigione",
+        "photoLabel": "Foto Dopo",
+        "ageLabel": "(Età 49-50)"
+      },
+      "exhibitC": {
+        "title": "PROVA C: LA CURA NASCOSTA",
+        "subtitle": "958 Foto – Quello Che Non Vogliono Che Vediate",
+        "label": {
+          "shop": "🛒 Come Faccio la Spesa",
+          "storeWalk": "📷 Passeggiata al Supermercato",
+          "meat": "🥩 Carne Vera Che Compro",
+          "seafood": "🐟 Scelte di Pesce Pulito",
+          "cheese": "🧀 Formaggio di Cui Mi Fido",
+          "yogurt": "🥛 Miglior Yogurt Che Ho Trovato",
+          "eggs": "🥚 Uova Che Mangio Sempre",
+          "oils": "🛢️ Oli Buoni Che Uso",
+          "butter": "🧈 Burro Invece di Margarina",
+          "fruit": "🍎 Frutta Naturale",
+          "berries": "🫐 Frutti di Bosco Freschi",
+          "nuts": "🥜 Noci e Semi",
+          "avocado": "🥑 Avocado – Grasso Sano",
+          "steak": "🍖 Bistecca",
+          "100steak": "🍖 Bistecca 100% Nutrita a Erba",
+          "liver": "🩸 Fegato - Centrale Nutrizionale",
+          "rawMilk": "🥛 Latte Crudo o Intero",
+          "simpleMeal": "🍽️ Pasto Casalingo Semplice",
+          "pantry": "📦 Essenziali della Mia Dispensa",
+          "grill": "🔥 Perfezione alla Griglia",
+          "breakfast": "🍳 La Mia Vera Colazione",
+          "hydration": "💧 Cosa Bevo Quotidianamente",
+          "cleanSnack": "🍗 Spuntino Pulito (Fatto in Casa)",
+          "homemade": "🏡 Cucinato a Casa",
+          "saturday": "🎯 Spesa del Sabato",
+          "tcho": "🍫 Cioccolato Fondente 85%+"
+        },
+        "description": [
+          "La gente chiedeva sempre, \"Allora cosa mangi?\" Così ho iniziato a documentare tutto.",
+          "La cura non è mai stata nelle pillole o nelle prescrizioni. Si nascondeva in bella vista — nel vostro piatto.",
+          "Questo è: quasi due anni di pasti veri. Niente filtri. Niente supposizioni. Solo prove."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Disclaimer:</span> Non sono affiliato con nessuno dei marchi mostrati in queste foto. Non ricevo compensi da loro. Questi sono solo prodotti che ho usato, basati sulle mie scelte in quel momento. Niente sponsorizzazioni. Niente promozioni. Solo cibo vero e totale trasparenza.",
+        "photoLabel": "Foto Cibo"
+      },
+      "exhibitD": {
+        "title": "PROVA D: CIBI TOSSICI",
+        "subtitle": "323 Foto – Quello Che Vi Hanno Fatto Mangiare Per Tenervi Malati",
+        "label": {
+          "sugarDrinks": "🥤 Bevande Zuccherine",
+          "cereal": "🌾 Cereali per Colazione (Tossici)",
+          "processedMeat": "🥓 Carni Processate",
+          "candy": "🍬 Caramelle e Dolci",
+          "bakery": "🧁 Spazzatura da Panetteria",
+          "chips": "🍟 Patatine e Snack",
+          "seedOils": "🛢️ Oli di Semi",
+          "frozen": "🥶 Cibi Surgelati Processati",
+          "fastFood": "🍔 Spazzatura Fast Food",
+          "veganFake": "🌱 Carne Vegana Falsa",
+          "fakeMeat": "🧪 Carne da Laboratorio o Falsa",
+          "colorants": "🎨 Coloranti Artificiali",
+          "additives": "⚠️ Conservanti e Additivi",
+          "bread": "🥖 Pane Raffinato",
+          "iceCream": "🍨 Gelato con Sciroppo di Mais",
+          "desserts": "🍰 Dessert Ultra-Dolci",
+          "pizza": "🍕 Pizza Comprata al Negozio",
+          "instant": "⏱️ Pasti Istantanei",
+          "sauces": "🥫 Salse con Zucchero Nascosto",
+          "energyBars": "🧃 Barrette Proteiche/Energetiche",
+          "sportsDrink": "🥵 Bevande Sportive",
+          "baby": "🍼 Cibi per Bambini Pieni di Zucchero",
+          "marketing": "🧠 Etichette Ingannevoli",
+          "cafe": "☕ Bevande Dolci da Caffetteria",
+          "lowFat": "📉 Bugie sui Grassi Bassi",
+          "fakeYogurt": "🍓 Yogurt Pieno di Zucchero",
+          "gmo": "🌽 Snack a Base di Mais OGM",
+          "diet": "🧪 Prodotti Dietetici (Scienza Falsa)",
+          "supplements": "💊 Hype degli Integratori",
+          "microwave": "📡 Spazzatura da Microonde",
+          "barbecueSauce": "🔥 Salsa BBQ Carica di Zucchero"
+        },
+        "description": [
+          "Il \"100%\" che ho menzionato nel memorandum ha bisogno di chiarimenti — ed è per questo che ho creato questa sezione. Non si tratta di morire di fame e soffrire. Si tratta di capire cosa NON mangiare. Molte persone si concentrano nel cercare di aggiungere i cibi \"giusti\" mentre mantengono ancora alcuni di quelli tossici — e questo non funziona mai.<br><br>",
+          "Non si tratta di copiare esattamente quello che mangio io. Si tratta di una cosa: rimuovere il veleno metabolico che vi tiene intrappolati. Finché state ancora mangiando carboidrati raffinati, zucchero, e spazzatura ultra-processata, siete ancora all'amo. State ancora alimentando la dipendenza. Siete ancora intrappolati nel ciclo dell'insulina.",
+          "E non pensate che mangiare una manciata di mirtilli o mettere alcuni \"antiossidanti\" sopra lo annullerà. Potete mangiare tutti i frutti di bosco e semi di chia che volete — se non rimuovete le cose tossiche, non importa. Niente cambia.",
+          "100% significa che tagliate completamente questa roba — così il vostro corpo può finalmente resettarsi, recuperare, e liberarsi.<br><br>Solo quando il veleno se ne va, il cibo vero può iniziare a curarvi.",
+          "Nota: Ho scattato tutte queste foto in un viaggio al mio supermercato locale. Pensavo potesse richiedere 15-20 minuti. È diventato più di un'ora. Avevo dimenticato che questi corridoi esistevano anche — perché non ci vado mai più. Il mio viaggio abituale è a forma di U: verdure, carne, latticini, fatto. Ma camminare attraverso il centro del negozio l'ha reso chiaro — almeno l'80%, forse il 90%, è spazzatura ultra-processata che crea dipendenza. Una volta iniziato, non riuscivo a fermarmi. Era ovunque. Se avessi fotografato solo quello che compro davvero, avrebbe richiesto cinque minuti."
+        ],
+        "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">DISCLAIMER:</span> Questa sezione è basata sulla mia esperienza personale, ricerca, e viaggio di salute. I cibi mostrati qui sono prodotti che personalmente scelgo di evitare — completamente — basato su quello che ho imparato e come mi hanno influenzato. Questo non è consiglio medico. Non sono un dottore. Non vi sto dicendo cosa dovete fare. Vi sto mostrando cosa ho rimosso dalla mia vita — perché ha cambiato tutto per me. Le etichette \"tossico\" e \"mai\" riflettono la mia posizione personale su questi articoli. Non si tratta di attaccare marchi specifici. Si tratta di esporre pattern — cibi ultra-processati, raffinati, che creano dipendenza che mi tenevano malato e intrappolato. Quello che fate con questa informazione dipende completamente da voi.",
+        "photoLabel": "Cibo Tossico",
+        "warningLabel": "☢️ TOSSICO 🚫 MAI"
+      }
+    },
+    "transcript": {
+      "title": "LA CURA CHE HANNO NASCOSTO",
+      "subtitle": "Trascrizione Completa della Deposizione", 
+      "description": "Senza filtri. Senza censure. Testo completo di \"La Cura Che Hanno Nascosto - Svegliatevi Cazzo!\"",
+      "disclaimer": "⚠️ <span style=\"color: #f9ca24;\">Disclaimer:</span> Qualsiasi azienda o prodotto menzionato in questi testi è usato unicamente come esempio di pattern industriali più ampi. Niente qui è inteso per puntare il dito contro un marchio o entità. Questa è una protesta contro l'inganno sistemico — non un attacco personale.",
+      "sections": {
+        "doctorsCut": "Versione Dottore - Dichiarazione di Apertura",
+        "primaryEvidence": "Prova Primaria - L'Inganno", 
+        "declaration": "Dichiarazione di Resistenza",
+        "cancerTestimony": "Testimonianza Cancro - Verità Metabolica",
+        "politicalChallenge": "Sfida Politica - Responsabilità MAHA",
+        "finalDeclaration": "Dichiarazione Finale di Guerra",
+        "closingStatement": "Dichiarazione di Chiusura",
+        "extendedEvidence": "Prova Estesa - L'Inganno dei Cereali",
+        "systemicCorruption": "Corruzione Sistemica - Il Modello di Business",
+        "callToAwakening": "Chiamata al Risveglio",
+        "finalEvidence": "Prova Finale - Rivendicazione del Cibo Vero"
+      },
+      "lyrics": {
+        "doctorsCut": "Sì,\n\nQUESTA NON È UNA CANZONE È UNA FOTTUTA DEPOSIZIONE!\nPer ogni vita distrutta da cibo falso, scienza falsa, e medici comprati.\nQuesto è per quelli che hanno cercato di tenere malati...\nCi siamo fottutamente svegliati e stiamo arrivando veloci.",
+        "primaryEvidence": "Ci hanno nutrito bugie dalla culla al pronto soccorso,\nBombe di zucchero nei vostri cereali, dolce morte in un barattolo.\n\"Una caloria è una caloria\" sì, dillo alla scienza,\nMentre costruivano troni miliardari sulla violenza metabolica.\n\nLustig l'ha spezzato per primo \"Quella merda è puro veleno.\"\nIl fruttosio colpisce il fegato come una flebo di bourbon, senza avvertire.\n\"Corri via,\" hanno detto così l'hai bevuto, ci hai creduto.\nOra sei diabetico, depresso, e sconfitto.\n\nHyman ha alzato la bandiera \"il cibo ci sta uccidendo di nascosto,\"\nMentre Kellogg's si arricchiva facendo sembrare sano il veleno.\nBikman ha fatto cadere la verità, l'insulina è il fantasma nella stanza,\nMa il tuo dottore è bloccato nel '92, scarabocchiando rovina.",
+        "declaration": "Non ho paura di urlare che è un crimine\nIncassano assegni mentre avvelenano la tua mente!\nQuesta non è sfortuna è malattia ingegnerizzata!\nSiamo svegli cazzo ora sentiteci urlare!\n\nNon ho paura di prendere la lotta\nContro il sistema che nutre il cancro ogni fottuta notte!\nNon siamo il vostro bestiame non siamo le vostre pecore.\nAbbiamo finito con le vostre bugie ora corriamo per le strade.",
+        "cancerTestimony": "Seyfried ha fatto cadere la bomba il cancro non è destino.\nÈ un collasso metabolico che avete aiutato a orchestrare.\nAvete bombardato le nostre cellule con zucchero, ucciso i mitocondri pulito,\nPoi avete incolpato i nostri geni no, fanculo quella routine.\n\nGlucosio. Glutammina. Questo è l'alto ottanaggio del cancro.\nAffamare la bestia. Tagliare il cordone. Far cadere la fiamma.\nVendete chemio come Skittles e lo chiamate cura,\nMentre vere cure marciscono, sepolte, spogliate.\n\nIl digiuno uccide i tumori fatti, è provato.\nDitelo nella sala riunioni guardate Big Pharma fumare.\nPreferirebbero che soffriate piuttosto che digiunare per un giorno,\nPerché la gente guarita non li fa pagare.",
+        "politicalChallenge": "Ora RFK ha la sedia, il microfono, il volante\nTrump gli ha dato potere quindi qual è il vero affare?\nAvete promesso la purga, la rivoluzione MAHA\nMa dov'è la giustizia, non solo risoluzione?\n\nChiamato Red 40 \"veleno\" sì, quindi oscillate l'ascia!\nSmettete di fare conferenze stampa e iniziate a far cadere fatti.\nBobby, non diventate fantasma in giacca e cravatta\nAbbiamo votato per la guerra non più bugie di compromesso.",
+        "finalDeclaration": "Non abbiamo paura di accendere il fiammifero!\nEsporre la frode bruciare il lotto!\nLustig, Bikman, Hyman, Means\nGuerrieri della verità non si inginocchiano davanti a regine o re!\n\nNon abbiamo paura di spezzare la catena\nGuerrieri metabolici nati dal dolore!\nCancro. Diabete. ADHD.\nOgni fottuta bugia che hanno venduto ci LIBERIAMO!",
+        "closingStatement": "Non hanno mai voluto che steste bene volevano che foste deboli.\nMalati, dipendenti, intorpiditi, e troppo stanchi per parlare.\nMa lo vediamo ora. Ogni fottuta mossa.\nE non torniamo indietro stiamo sfondando.\n\nANDIAMO!",
+        "extendedEvidence": "L'hanno chiamato \"integrale,\" ma è un fottuto trucco,\nTogliere la fibra, far salire il sangue guardare il vostro sistema ammalarsi.\nLa farina non è cibo è amido travestito,\nSi trasforma in zucchero così veloce, vi farà annerire gli occhi.\n\nMark Hyman l'ha scomposto \"Zucchero e amido, stessa strada,\"\nPortando dritto all'inferno dell'insulina e codice diabetico.\nNon è solo torta è il vostro panino, il vostro toast,\nPensate che sia cibo salutare? No, è il fantasma metabolico.\n\nLustig ha mostrato la scienza i cereali raffinati si accendono,\nI mitocondri soffocano, l'infiammazione prende volo.\nNon è \"una caloria è una caloria,\" quella è una fottuta truffa,\nLa farina bianca colpisce più forte dello zucchero, portando cancro avanti.\n\nVi sentite stanchi? Annebbiati? Non riuscite a perdere la pancia?\nQuesta non è età, quello è cibo processato nelle vostre viscere.\nLa farina è solo zucchero che indossa una faccia sana,\nDirottando la vostra fame, tenendovi al posto.",
+        "systemicCorruption": "Calley & Casey Means l'hanno detto dritto senza ritirata,\n\"I dottori traggono profitto quando siete malati, non quando mangiate.\"\nHanno fatto lobbying per pranzi scolastici con spazzatura fluorescente,\nPoi ci hanno detto poveri \"non possono permettersi\" uno spuntino vero.\n\nMa ora vendono integratori, qual è l'affare?\nState combattendo il sistema o solo facendo il vostro pasto?\nI grandi alimentari vendono melma di olio di semi e dicono che è \"bilanciato e intelligente,\"\nMentre i nostri bambini raggiungono la pubertà giovani, e le famiglie si sgretolano.\n\nÈ sistemico, è truccato, è un fottuto attacco,\nE vi state ancora chiedendo perché non riuscite a rimbalzare?\nFacciamo RIMBALZARE!",
+        "callToAwakening": "Vi sentite rotti? Non lo siete. Siete stati traditi.\nDa miliardari che giocano a Dio in un laboratorio pieno di lame.\nDa piramidi alimentari comprate e politiche distorte,\nDa camici bianchi con sponsor hanno arruolato la vostra salute.\n\nQuesto non riguarda la dieta è guerra per la vostra volontà,\nDove il cibo falso uccide lentamente e il silenzio può uccidere.\nMa stiamo rompendo quel silenzio, con verità nelle nostre vene,\nNiente più trappole di amido, niente più catene di insulina.",
+        "finalEvidence": "Hanno spaventato vostra madre dal nutrirvi con uova,\nHanno detto che il colesterolo uccide ma vi stanno spezzando le gambe.\nStatina per colazione, Ozempic a vita,\nSoluzioni false mentre affilano il coltello.\n\nMa la verità è uscita ora i tuorli sono re,\nMultivitaminico della natura, confezionato con ali.\nColina per il cervello, proteine per il fuoco,\nQuei tuorli alimentano guerrieri, non bugiardi aziendali.\n\nHanno demonizzato la carne, spinto piante in una scatola,\nMa quegli oli di soia uccidono mentre allineano azioni.\nBen Bikman l'ha detto non temete il grasso,\nTemete la fottuta insulina che sta oscillando la mazza.\n\n100% nutrito a erba quello è il codice,\nDove le mucche vagano libere, e i nutrienti esplodono.\nNon veleno da allevamento pompato con cereali,\nMa ferro, zinco, B12 in ogni vena.\n\nLe proteine costruiscono muscolo è vita, è riparazione,\nMa dicono ai vostri bambini che la carne rossa è un incubo?\nNo!... quello è lavaggio del cervello su un piatto,\nMentre 1 bambino su 3 ora porta peso cronico.\n\nAbbiamo bisogno di bistecca. Abbiamo bisogno di potere. Abbiamo bisogno di verità su una forchetta,\nNon melma rosa e olio di semi pressato al buio.\nLa carne rossa non è il cattivo è stata la cura,\nPer forza, per focus, per un futuro puro.\n\nQuindi friggete quelle uova, scottate quella ribeye,\nCrescete i vostri bambini forti, non lasciate volare le stronzate.\nPerché mentre spingono cereali infarciti di inganno,\nStiamo reclamando la nostra salute.\n\nOra rompete il ciclo e passate le fottute uova.\nPerché l'ho fatto io e voi sarete i prossimi!"
+      }
+    },
+    "ui": {
+      "navigation": {
+        "first": "⏮ Primo",
+        "previous": "◀ Precedente", 
+        "next": "Successivo ▶",
+        "last": "Ultimo ⏭",
+        "page": "Pagina",
+        "of": "di",
+        "photos": "Foto",
+        "subtitleNote": "Quello che non vogliono che vediate"
+      },
+      "modal": {
+        "close": "×",
+        "prevArrow": "◀",
+        "nextArrow": "▶"
+      },
+      "buttons": {
+        "backToMain": "◀ Torna all'Inizio"
+      }
+    }
+  }
+}
