@@ -6,7 +6,7 @@ Everything below was verified against the code, the git log and the recovered CL
 
 The project was parked on 2026-11-10.
 
-**The GitHub repo is public. Push only when Rasti says so.** Before any push, run `git ls-files v2.0` and check that nothing from `Knowleage*\`, `chroma_db\`, `.playwright-mcp\`, `Docs\_private\` or any `.env` is tracked.
+**The GitHub repo is public. Push only when Rasti says so.** Before any push, run `git ls-files v2.0` and check that nothing from `Knowleage*\`, `chroma_db\`, `.playwright-mcp\`, `Docs\_private\` or any `.env` is tracked, then run `gitleaks git --log-opts="--all"` from the repo root.
 
 **This file overrides the older docs.** `Docs\_private\TheCureTheyHid_v2_CLI_Resume_Brief.md` and `Docs\_private\v2.0_Master_Handoff.md` were written from memory and contain the errors listed in the first 2026-11-10 session log entry (last work date, citation fix status, key location, URL format, routing/RTL status, React versions, DB size, port). Do not act on them where they differ from this file. `Docs\_private\v2.0_STATUS_Parked.md` is a short summary that agrees with this file.
 
@@ -30,10 +30,10 @@ v1 note: four files in `..\Front_End\` (`data\text-to-speech.js`, `deposition-tr
 
 TheCureTheyHid.com is Rasti's (IronRUST) health-transformation testimony site, built around his protest song "The Cure They Hid" and framed as a legal deposition against the food industry. It holds the song transcript (11 sections), a memorandum (9 sections), four photo exhibits (A before 45, B after 32, C real food 958, D toxic foods 323; 1,358 photos) and 30+ languages.
 
-- **v1.0** is the live site: static HTML/JS in `..\Front_End\`, the only thing committed to git.
+- **v1.0** is the live site: static HTML/JS in `..\Front_End\`.
 - **v2.0** (this folder) is a rebuild: a React frontend plus a FastAPI RAG chatbot that answers health questions in any language from an English knowledge base of the featured doctors' YouTube transcripts and books (Lustig, Hyman, Bikman, Seyfried, Casey & Calley Means) and the song.
 
-v2.0 is local only. Nothing in it is committed, pushed or deployed.
+v2.0 source and docs are on GitHub (`main`, pushed 2026-11-10). Nothing in v2.0 is deployed, and the knowledge base, vector DB and keys are not in git.
 
 ## Stack & hosting
 
@@ -62,9 +62,9 @@ Safe health check without touching the real DB: copy `chroma_db\` somewhere, set
 
 ```
 C:\projects\GitHub\The_Cure_They_Hid\        git repo, public on GitHub (rasti1608/The_Cure_They_Hid)
-├── Front_End\          v1 live site. 1,599 of the repo's 1,607 tracked files. Images in Git LFS
+├── Front_End\          v1 live site. 1,599 of the repo's 1,693 tracked files. Images in Git LFS
 ├── shared\  logs\      v1 leftovers (logs\ ignored)
-└── v2.0\               UNTRACKED, all of it
+└── v2.0\               86 tracked files; the rest is ignored (see the list below the tree)
     ├── CLAUDE.md
     ├── Docs\           BRDs (v3_0 is current), older Implementation Guides, handouts 04 and 06, recovery playbook
     │   └── _private\   IGNORED: resume brief, master handoff, parked status, Implementation Guide v1.7,
@@ -234,6 +234,24 @@ Decided
 
 Next
 - Push when Rasti approves, then confirm `v2.0\` is visible on GitHub.
+- On return: RESUME HERE.
+
+### 2026-11-10 (final): published
+Done
+- Reworded five lines in three tracked docs (`06_SESSION_HANDOUT_ReactFrontend.md`, `BRD_Section_8_UPDATE_v2.9.md`, `TheCureTheyHid_BRD_v3_0.md`) to say "book chapters", and folded the change into the v2.0 commit. No app code was changed.
+- Removed the earlier unpushed local commits from this machine's git history (`git reflog expire --expire=now --all`, `git gc --prune=now`). `git log --all` shows five commits and `git fsck` reports nothing unreachable.
+- Path check on `git ls-files` and `git log --all --name-only`: nothing from the ignored folders, no `.env` other than the two `.env.example` files, no audio, PDF or database files. Largest pushed file is `React\package-lock.json` (135 KB).
+- Secret scan of the full history, including the three 2025 commits: gitleaks 8.30.1 (`gitleaks git --log-opts="--all"`) found no leaks; a manual pattern search of every added line found only placeholders (`YOUR_ELEVENLABS_API_KEY`, `OPENAI_API_KEY=sk-...`, `sk-your-key-here`, `DB_PASS=your_db_password`) and code that reads the key from settings.
+- Pushed to `origin main`: `fd09cde` "v2.0: first commit, project parked (recovery Nov 2026)" (87 files) and `2f2f0eb` "v1: read-aloud/TTS work in progress (late 2025, not deployed)" (4 files). Confirmed without a login that `v2.0/` is on GitHub with `.gitignore`, `CLAUDE.md`, `Docs`, `React`, `backend`, `scripts`, `vectorize_kb.py` and nothing else.
+
+Decided
+- The three docs stay public with reworded lines rather than moving to `Docs\_private\`, so the current BRD stays in the repo.
+- The parked-status note stays in `Docs\_private\`.
+- gitleaks is now installed on this machine (winget). Run it over `--all` before every push.
+
+Next
+- Revoke the old ElevenLabs key in the ElevenLabs account if that has not been done; it was never pushed, but it sat in a working file.
+- Back up `Knowleage\`, `chroma_db\`, the `.env` files and `Docs\_private\`; they exist only on this machine.
 - On return: RESUME HERE.
 
 At the end of every session, append a dated entry to the Session log: what was done, what was decided and why, what is next. Update Open items and Hard-won rules if anything changed.
