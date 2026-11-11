@@ -4,3 +4,7 @@ logs/
 *.log 
 ~$*.docx 
 Untitled_cfm.cfm 
+
+# Claude Code machine-local settings
+.claude/settings.local.json
+**/.claude/settings.local.json

@@ -1,0 +1,24 @@
+# v2.0 .gitignore
+# This repo is public. Source material and keys are never committed.
+
+# Source material, not for publication
+Knowleage*/
+chroma_db/
+.playwright-mcp/
+Docs/_private/
+
+# Secrets: every .env, but keep the examples
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Stray file with a reserved Windows name
+nul
