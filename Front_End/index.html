@@ -480,6 +480,57 @@
       transform: translateY(0);
     }
 
+    /* Index Page Audio Player Styles */
+    #index-audio-player {
+      background: rgba(0,0,0,0.7);
+      padding: 20px;
+      border-radius: 15px;
+      margin: 20px auto;
+      max-width: 900px;
+      border: 2px solid rgba(230, 126, 34, 0.3);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    #index-audio-player .tts-btn {
+      background: linear-gradient(135deg, #ff8c42, #e67e22);
+      color: white;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      min-width: 50px;
+    }
+
+    #index-audio-player .tts-btn:hover {
+      background: linear-gradient(135deg, #ff9f5a, #ff8c42);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(255, 140, 66, 0.5);
+    }
+
+    #index-audio-player .tts-btn-primary {
+      font-size: 18px;
+      padding: 10px 24px;
+    }
+
+    #index-audio-player .tts-btn-secondary {
+      background: linear-gradient(135deg, #555, #333);
+    }
+
+    #index-audio-player .playback-status {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 14px;
+      font-weight: 500;
+    }
+
     .footer {
       background: rgba(0,0,0,0.8);
       padding: 20px;
@@ -765,6 +816,23 @@
         </a>
         <button id="listen-memorandum" class="listen-button">🔊 Listen</button>
       </div>
+    </div>
+
+    <!-- INDEX PAGE AUDIO PLAYER -->
+    <div id="index-audio-player">
+      <button id="index-tts-play-pause" class="tts-btn tts-btn-primary">▶</button>
+      <button id="index-tts-stop" class="tts-btn tts-btn-secondary">⏹</button>
+      <div class="speed-control">
+        <label for="index-tts-speed" class="speed-label">Speed:</label>
+        <select id="index-tts-speed" class="speed-select">
+          <option value="0.75">0.75x</option>
+          <option value="1" selected>1x</option>
+          <option value="1.25">1.25x</option>
+          <option value="1.5">1.5x</option>
+          <option value="2">2x</option>
+        </select>
+      </div>
+      <div class="playback-status" id="index-playback-status">Ready</div>
     </div>
 
     <!-- EXHIBITS SECTION -->
@@ -1152,30 +1220,159 @@
     });
 
     // Initialize Listen buttons for Memorandum and Transcript
-    document.addEventListener('DOMContentLoaded', () => {
-      if (TextToSpeechPlayer.isSupported()) {
-        // Memorandum Listen button
-        const memorandumBtn = document.getElementById('listen-memorandum');
-        if (memorandumBtn) {
-          memorandumBtn.addEventListener('click', () => {
-            window.location.href = 'the-cure-memorandum.html';
-          });
-        }
+    let indexTTSPlayer = null;
 
-        // Transcript Listen button
-        const transcriptBtn = document.getElementById('listen-transcript');
-        if (transcriptBtn) {
-          transcriptBtn.addEventListener('click', () => {
-            window.location.href = 'deposition-transcript.html';
+    document.addEventListener('DOMContentLoaded', () => {
+      // Wait for ElevenLabsTTSPlayer to be available
+      setTimeout(() => {
+        const currentLang = document.body.getAttribute('data-lang') || 'en';
+
+        // Check if current language is supported
+        if (typeof ElevenLabsTTSPlayer !== 'undefined' && ElevenLabsTTSPlayer.isSupported(currentLang)) {
+          // Initialize the TTS player for index page
+          indexTTSPlayer = new ElevenLabsTTSPlayer({
+            playPauseBtn: 'index-tts-play-pause',
+            stopBtn: 'index-tts-stop',
+            speedSelect: 'index-tts-speed',
+            statusDisplay: 'index-playback-status'
           });
+
+          // Memorandum Listen button
+          const memorandumBtn = document.getElementById('listen-memorandum');
+          if (memorandumBtn) {
+            memorandumBtn.addEventListener('click', async () => {
+              try {
+                memorandumBtn.disabled = true;
+                memorandumBtn.textContent = '⏳ Loading...';
+
+                // Fetch the language JSON
+                const response = await fetch(`languages/${currentLang}.json`);
+                const langData = await response.json();
+
+                // Extract memorandum content
+                let memorandumText = '';
+                if (langData.memorandum && langData.memorandum.sections) {
+                  memorandumText = langData.memorandum.title + '. ';
+                  langData.memorandum.sections.forEach(section => {
+                    memorandumText += section.title + '. ';
+                    if (section.content) {
+                      if (Array.isArray(section.content)) {
+                        memorandumText += section.content.join(' ') + ' ';
+                      } else {
+                        memorandumText += section.content + ' ';
+                      }
+                    }
+                  });
+                }
+
+                // Show the player
+                const player = document.getElementById('index-audio-player');
+                if (player) {
+                  player.style.display = 'flex';
+                  // Scroll to player
+                  player.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+
+                // Play the text
+                await indexTTSPlayer.playText(memorandumText);
+
+                memorandumBtn.disabled = false;
+                memorandumBtn.textContent = '🔊 Listen';
+              } catch (error) {
+                console.error('Error playing memorandum:', error);
+                alert('Failed to load audio. Please try again.');
+                memorandumBtn.disabled = false;
+                memorandumBtn.textContent = '🔊 Listen';
+              }
+            });
+          }
+
+          // Transcript Listen button
+          const transcriptBtn = document.getElementById('listen-transcript');
+          if (transcriptBtn) {
+            transcriptBtn.addEventListener('click', async () => {
+              try {
+                transcriptBtn.disabled = true;
+                transcriptBtn.textContent = '⏳ Loading...';
+
+                // Fetch the language JSON
+                const response = await fetch(`languages/${currentLang}.json`);
+                const langData = await response.json();
+
+                // Extract transcript content
+                let transcriptText = '';
+                if (langData.transcript && langData.transcript.verses) {
+                  transcriptText = langData.transcript.title + '. ';
+                  langData.transcript.verses.forEach(verse => {
+                    if (verse.title) {
+                      transcriptText += verse.title + '. ';
+                    }
+                    if (verse.lines) {
+                      transcriptText += verse.lines.join(' ') + ' ';
+                    }
+                  });
+                }
+
+                // Show the player
+                const player = document.getElementById('index-audio-player');
+                if (player) {
+                  player.style.display = 'flex';
+                  // Scroll to player
+                  player.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+
+                // Play the text
+                await indexTTSPlayer.playText(transcriptText);
+
+                transcriptBtn.disabled = false;
+                transcriptBtn.textContent = '🔊 Listen';
+              } catch (error) {
+                console.error('Error playing transcript:', error);
+                alert('Failed to load audio. Please try again.');
+                transcriptBtn.disabled = false;
+                transcriptBtn.textContent = '🔊 Listen';
+              }
+            });
+          }
+        } else {
+          // Hide buttons if TTS not supported for this language
+          const memorandumBtn = document.getElementById('listen-memorandum');
+          const transcriptBtn = document.getElementById('listen-transcript');
+          if (memorandumBtn) memorandumBtn.style.display = 'none';
+          if (transcriptBtn) transcriptBtn.style.display = 'none';
         }
-      } else {
-        // Hide buttons if TTS not supported
-        const memorandumBtn = document.getElementById('listen-memorandum');
-        const transcriptBtn = document.getElementById('listen-transcript');
-        if (memorandumBtn) memorandumBtn.style.display = 'none';
-        if (transcriptBtn) transcriptBtn.style.display = 'none';
-      }
+      }, 500); // Wait for TTS system to load
+
+      // Listen for language changes
+      const observer = new MutationObserver((mutations) => {
+        mutations.forEach((mutation) => {
+          if (mutation.type === 'attributes' && mutation.attributeName === 'data-lang') {
+            const newLang = document.body.getAttribute('data-lang');
+            const memorandumBtn = document.getElementById('listen-memorandum');
+            const transcriptBtn = document.getElementById('listen-transcript');
+
+            // Show/hide buttons based on language support
+            if (typeof ElevenLabsTTSPlayer !== 'undefined' && ElevenLabsTTSPlayer.isSupported(newLang)) {
+              if (memorandumBtn) memorandumBtn.style.display = 'inline-block';
+              if (transcriptBtn) transcriptBtn.style.display = 'inline-block';
+            } else {
+              if (memorandumBtn) memorandumBtn.style.display = 'none';
+              if (transcriptBtn) transcriptBtn.style.display = 'none';
+            }
+
+            // Hide player when language changes
+            const player = document.getElementById('index-audio-player');
+            if (player) player.style.display = 'none';
+
+            // Stop playback
+            if (indexTTSPlayer) {
+              indexTTSPlayer.stop();
+            }
+          }
+        });
+      });
+
+      observer.observe(document.body, { attributes: true });
     });
   </script>
 </body>

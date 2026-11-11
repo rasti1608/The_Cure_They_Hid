@@ -243,23 +243,15 @@ body[data-lang="pk"] .language-selector {
             margin-top: 30px;
         }
 
-        /* Audio Player Bar Styles */
-        .audio-player-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            background: rgba(0, 0, 0, 0.85);
-            backdrop-filter: blur(10px);
-            border-bottom: 2px solid rgba(255, 140, 66, 0.5);
-            padding: 12px 20px;
-            z-index: 9999;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
-        }
-
-        .audio-player-container {
+        /* Integrated Audio Player Styles */
+        .integrated-audio-player {
+            background: rgba(0,0,0,0.7);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px auto 30px auto;
             max-width: 900px;
-            margin: 0 auto;
+            border: 2px solid rgba(230, 126, 34, 0.3);
+            backdrop-filter: blur(10px);
             display: flex;
             align-items: center;
             gap: 15px;
@@ -344,9 +336,10 @@ body[data-lang="pk"] .language-selector {
             box-shadow: 0 0 10px rgba(255, 140, 66, 0.5);
         }
 
-        /* Adjust body padding when audio player is present */
-        body.has-audio-player {
-            padding-top: 80px;
+        .playback-status {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 14px;
+            font-weight: 500;
         }
 
         @media (max-width: 768px) {
@@ -371,11 +364,8 @@ body[data-lang="pk"] .language-selector {
                 font-size: 1.1em;
             }
 
-            .audio-player-bar {
-                padding: 10px 15px;
-            }
-
-            .audio-player-container {
+            .integrated-audio-player {
+                padding: 15px;
                 gap: 10px;
             }
 
@@ -399,8 +389,8 @@ body[data-lang="pk"] .language-selector {
                 font-size: 12px;
             }
 
-            body.has-audio-player {
-                padding-top: 70px;
+            .playback-status {
+                font-size: 12px;
             }
         }
     </style>
@@ -527,9 +517,36 @@ body[data-lang="pk"] .language-selector {
 
         // Initialize Text-to-Speech Audio Player
         document.addEventListener('DOMContentLoaded', () => {
-            if (TextToSpeechPlayer.isSupported()) {
-                createAudioPlayerBar();
-                document.body.classList.add('has-audio-player');
+            if (ElevenLabsTTSPlayer.isSupported()) {
+                // Create integrated audio player (only if language is supported)
+                createIntegratedAudioPlayer();
+
+                // Wait for content to load before preparing TTS
+                let contentCheckAttempts = 0;
+                const maxAttempts = 30; // 3 seconds max (30 * 100ms)
+
+                const waitForContent = setInterval(() => {
+                    contentCheckAttempts++;
+                    const contentArea = document.querySelector('#lyrics-content');
+
+                    if (contentArea && contentArea.children.length > 0) {
+                        clearInterval(waitForContent);
+                        ttsPlayer.prepareText();
+                        console.log('✅ TTS ready with', ttsPlayer.textQueue.length, 'text segments');
+
+                        // Check for auto-play flag from index.html
+                        if (sessionStorage.getItem('autoPlayTTS') === 'true') {
+                            sessionStorage.removeItem('autoPlayTTS');
+                            setTimeout(() => {
+                                ttsPlayer.play();
+                                console.log('🎵 Auto-playing from index.html trigger');
+                            }, 500);
+                        }
+                    } else if (contentCheckAttempts >= maxAttempts) {
+                        clearInterval(waitForContent);
+                        console.warn('⚠️ Content did not load within timeout period');
+                    }
+                }, 100);
 
                 // Re-initialize TTS when language changes
                 const originalApplyTranslations = window.applyTranslations;
